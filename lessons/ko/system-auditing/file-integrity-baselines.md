@@ -56,7 +56,7 @@ File                      Property  Previous  Current
 ::option[설명되지 않은 site.conf 변경을 조사합니다.]{#file-integrity-baselines-update-timing-c .correct explanation="현재 상태를 검토한 뒤 새 기준선을 승인해야 합니다."}
 :::
 
-실습 환경에서 무결성 기준을 만들고 비교하려면 [파일 무결성 모니터링](https://labex.io/tutorials/linux-file-integrity-monitoring-fim-656122)을 해 보세요.
+실습 환경에서 무결성 기준을 만들고 비교하려면 [파일 무결성 모니터링](https://labex.io/ko/tutorials/linux-file-integrity-monitoring-fim-656122)을 해 보세요.
 
 ## 요약
 

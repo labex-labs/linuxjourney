@@ -113,7 +113,7 @@ $ sudo visudo -f /etc/sudoers.d/application-admins
 
 管理された環境で権限委任を練習するには、次のハンズオンラボを利用してください。
 
-1. **[Linux でユーザーアカウントと sudo 権限を設定する](https://labex.io/labs/comptia-configure-user-accounts-and-sudo-privileges-in-linux-590856)** - パスワードポリシーの適用、アカウントのロックと解除、root アカウントの保護、管理権限の付与を練習します。
+1. **[Linux でユーザーアカウントと sudo 権限を設定する](https://labex.io/ja/labs/comptia-configure-user-accounts-and-sudo-privileges-in-linux-590856)** - パスワードポリシーの適用、アカウントのロックと解除、root アカウントの保護、管理権限の付与を練習します。
 
 ## まとめ
 

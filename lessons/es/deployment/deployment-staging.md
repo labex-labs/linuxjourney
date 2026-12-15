@@ -53,7 +53,7 @@ Lee el nombre y la dirección de destino antes de aplicar un despliegue. Luego u
 ::option[Hacer una prueba desde otro navegador después de desplegar.]{#deployment-staging-correct-target-b explanation="El destino debe corregirse antes de iniciar el cambio."}
 :::
 
-Para ver un ejemplo práctico de CI/CD, consulta [Despliegue continuo en preproducción](https://labex.io/tutorials/cd-deployment-to-staging-636593).
+Para ver un ejemplo práctico de CI/CD, consulta [Despliegue continuo en preproducción](https://labex.io/es/tutorials/cd-deployment-to-staging-636593).
 
 ## Resumen
 

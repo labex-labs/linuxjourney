@@ -161,8 +161,8 @@ Outras opções comuns incluem:
 
 Para praticar a cópia de arquivos e árvores de diretórios, experimente estes laboratórios:
 
-1. **[Comando cp do Linux: Cópia de Arquivos](https://labex.io/labs/linux-linux-cp-command-file-copying-209744)** — Pratique o uso básico, opções avançadas como cópia recursiva e preservação de atributos, além de curingas para copiar arquivos e diretórios com eficiência.
-2. **[Organização de Arquivos e Diretórios](https://labex.io/labs/linux-organizing-files-and-directories-387877)** — Pratique habilidades essenciais de gerenciamento de arquivos usando `cp`, `mv` e `rm` para organizar uma estrutura de projeto, mover arquivos e remover diretórios desnecessários.
+1. **[Comando cp do Linux: Cópia de Arquivos](https://labex.io/pt/labs/linux-linux-cp-command-file-copying-209744)** — Pratique o uso básico, opções avançadas como cópia recursiva e preservação de atributos, além de curingas para copiar arquivos e diretórios com eficiência.
+2. **[Organização de Arquivos e Diretórios](https://labex.io/pt/labs/linux-organizing-files-and-directories-387877)** — Pratique habilidades essenciais de gerenciamento de arquivos usando `cp`, `mv` e `rm` para organizar uma estrutura de projeto, mover arquivos e remover diretórios desnecessários.
 
 ## Resumo
 

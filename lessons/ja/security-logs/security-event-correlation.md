@@ -75,7 +75,7 @@ t=09:15:18Z source=sudo host=web-02 account=alex session=42 decision=allowed
 ::option[その要求で指定されたコマンドの結果の記録。]{#security-event-correlation-completion-result .correct explanation="該当する結果の記録から、コマンドがどう終わったかが分かります。"}
 :::
 
-別の認証記録や sudo の記録を絞り込んで比べるには、[システムログ分析](https://labex.io/tutorials/linux-system-log-analysis-656124)を試してください。
+別の認証記録や sudo の記録を絞り込んで比べるには、[システムログ分析](https://labex.io/ja/tutorials/linux-system-log-analysis-656124)を試してください。
 
 ## まとめ
 

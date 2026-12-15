@@ -149,8 +149,8 @@ Esto solicita fragmentos de 10 mebibytes, salvo un posible fragmento final más 
 
 Para practicar uniones mediante claves y el procesamiento de datos estructurados, prueba estos laboratorios prácticos:
 
-1. **[Orden join de Linux: unión de archivos](https://labex.io/labs/linux-linux-join-command-file-joining-219193)** - Este laboratorio ofrece una introducción práctica directa a `join`, para que practiques la combinación de líneas de dos archivos de texto ordenados mediante un campo común, tal como se explica en la lección.
-2. **[Procesamiento de datos de empleados](https://labex.io/labs/linux-processing-employees-data-388132)** - Aplica tus conocimientos de `join` y otras potentes utilidades de la línea de órdenes de Linux, como `awk`, para combinar y procesar datos de varias fuentes en un caso de análisis de datos realista.
+1. **[Orden join de Linux: unión de archivos](https://labex.io/es/labs/linux-linux-join-command-file-joining-219193)** - Este laboratorio ofrece una introducción práctica directa a `join`, para que practiques la combinación de líneas de dos archivos de texto ordenados mediante un campo común, tal como se explica en la lección.
+2. **[Procesamiento de datos de empleados](https://labex.io/es/labs/linux-processing-employees-data-388132)** - Aplica tus conocimientos de `join` y otras potentes utilidades de la línea de órdenes de Linux, como `awk`, para combinar y procesar datos de varias fuentes en un caso de análisis de datos realista.
 
 ## Resumen
 

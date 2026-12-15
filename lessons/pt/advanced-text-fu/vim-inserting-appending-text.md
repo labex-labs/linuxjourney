@@ -78,7 +78,7 @@ O Vim aplica o recuo conforme as configurações atuais e as regras do tipo de a
 
 Para praticar a alternância entre os modos Normal e de Inserção, experimente este laboratório:
 
-1. **[Edição de Arquivos de Texto no Linux com Vim e Nano](https://labex.io/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** — Pratique a criação, edição, gravação e navegação de arquivos com vi/vim e nano e domine os fundamentos dos modos Normal e de Inserção.
+1. **[Edição de Arquivos de Texto no Linux com Vim e Nano](https://labex.io/pt/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** — Pratique a criação, edição, gravação e navegação de arquivos com vi/vim e nano e domine os fundamentos dos modos Normal e de Inserção.
 
 ## Resumo
 

@@ -96,7 +96,7 @@ $ lsblk -o NAME,TYPE,SIZE,MODEL,SERIAL,TRAN,FSTYPE,MOUNTPOINTS
 ::option[그렇습니다. `lspci`가 적합한 드라이버를 자동으로 설치합니다.]{#listing-devices-installs-driver explanation="이 명령은 장치 목록 도구이며 드라이버 패키지를 설치하지 않습니다."}
 :::
 
-[리눅스 하드웨어 장치 살펴보기](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861)에서 한 제어된 호스트의 여러 하위 시스템 뷰를 비교해 보십시오.
+[리눅스 하드웨어 장치 살펴보기](https://labex.io/ko/labs/comptia-explore-hardware-devices-in-linux-590861)에서 한 제어된 호스트의 여러 하위 시스템 뷰를 비교해 보십시오.
 
 ## 요약
 

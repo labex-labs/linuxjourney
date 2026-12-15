@@ -96,7 +96,7 @@ Os utilitários podem ser distribuídos separadamente, normalmente em pacotes co
 ::option[Sim; `lspci` instala automaticamente um driver adequado.]{#listing-devices-installs-driver explanation="O comando é uma ferramenta de inventário e não instala pacotes de drivers."}
 :::
 
-Use o laboratório [Exploração de Dispositivos de Hardware no Linux](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861) para comparar essas visualizações de subsistemas em um único host controlado.
+Use o laboratório [Exploração de Dispositivos de Hardware no Linux](https://labex.io/pt/labs/comptia-explore-hardware-devices-in-linux-590861) para comparar essas visualizações de subsistemas em um único host controlado.
 
 ## Resumo
 

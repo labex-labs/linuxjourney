@@ -61,7 +61,7 @@ $ grep -F 'request=r17 ' requests.log
 ::option[Отказал конкретный диск сервера базы данных.]{#service-logs-evidence-limit-b explanation="В записях нет сведений о дисках."}
 :::
 
-Чтобы попрактиковаться в поиске записей сервиса на хосте Linux, пройдите урок [Анализ журналов для реагирования на инциденты](https://labex.io/labs/linux-monitoring-and-incident-response-log-analysis-594586).
+Чтобы попрактиковаться в поиске записей сервиса на хосте Linux, пройдите урок [Анализ журналов для реагирования на инциденты](https://labex.io/ru/labs/linux-monitoring-and-incident-response-log-analysis-594586).
 
 ## Итоги
 

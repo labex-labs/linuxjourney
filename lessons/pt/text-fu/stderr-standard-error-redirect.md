@@ -115,7 +115,7 @@ Isso não faz o comando ter sucesso nem altera seu status de saída; apenas ocul
 
 Para praticar o gerenciamento dos três fluxos padrão, experimente este laboratório:
 
-1. **[Redirecionamento de Entrada e Saída no Linux](https://labex.io/labs/comptia-redirecting-input-and-output-in-linux-590840)** — Neste laboratório, você aprenderá a redirecionar entrada e saída no shell do Linux. Você praticará o controle do fluxo de dados dos comandos manipulando a saída padrão (stdout), o erro padrão (stderr) e a entrada padrão (stdin) com operadores como `>`, `>>`, `2>` e o comando `tee`.
+1. **[Redirecionamento de Entrada e Saída no Linux](https://labex.io/pt/labs/comptia-redirecting-input-and-output-in-linux-590840)** — Neste laboratório, você aprenderá a redirecionar entrada e saída no shell do Linux. Você praticará o controle do fluxo de dados dos comandos manipulando a saída padrão (stdout), o erro padrão (stderr) e a entrada padrão (stdin) com operadores como `>`, `>>`, `2>` e o comando `tee`.
 
 ## Resumo
 

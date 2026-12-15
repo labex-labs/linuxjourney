@@ -40,7 +40,7 @@ Fedora は企業向けディストリビューションより早く新しい Lin
 
 Fedora は Red Hat エコシステムで重要な役割を持ちます。新技術や変更は Fedora に先に入り、その一部が後に Red Hat Enterprise Linux へ影響します。この関係により、Fedora はより新しく、RHEL はより保守的で企業向けになります。
 
-企業向けの選択肢との比較は [Red Hat Enterprise Linux](https://labex.io/lesson/red-hat-enterprise-linux)、ディストロ系統の概要は [Linux ディストリビューションの選び方](https://labex.io/lesson/choosing-a-linux-distribution) を参照してください。
+企業向けの選択肢との比較は [Red Hat Enterprise Linux](https://labex.io/ja/lesson/red-hat-enterprise-linux)、ディストロ系統の概要は [Linux ディストリビューションの選び方](https://labex.io/ja/lesson/choosing-a-linux-distribution) を参照してください。
 
 :::single-choice{#explain-fedora-upstream-role} Fedora が RHEL の上流であるとは、どういう意味ですか？
 
@@ -88,9 +88,9 @@ Fedora は開発者のワークステーション、技術者向けデスクト�
 - [Fedora のリリースライフサイクル](https://docs.fedoraproject.org/en-US/releases/lifecycle/)
 - [Fedora Workstation Working Group](https://docs.fedoraproject.org/en-US/workstation-working-group/)
 
-1. **[Linux クイックスタート](https://labex.io/courses/quick-start-with-linux)** - 多くのディストリビューションへ応用できる Linux の基礎を学びます。
-2. **[Linux コマンドのオンライン練習](https://labex.io/courses/linux-basic-commands-practice-online)** - 日常の Linux 作業に必要なコマンドライン習慣を伸ばします。
-3. **[RPM と DNF のパッケージ管理](https://labex.io/courses/rpm-and-dnf-package-management)** - RPM と DNF の概念を練習します。
+1. **[Linux クイックスタート](https://labex.io/ja/courses/quick-start-with-linux)** - 多くのディストリビューションへ応用できる Linux の基礎を学びます。
+2. **[Linux コマンドのオンライン練習](https://labex.io/ja/courses/linux-basic-commands-practice-online)** - 日常の Linux 作業に必要なコマンドライン習慣を伸ばします。
+3. **[RPM と DNF のパッケージ管理](https://labex.io/ja/courses/rpm-and-dnf-package-management)** - RPM と DNF の概念を練習します。
 
 ## まとめ
 

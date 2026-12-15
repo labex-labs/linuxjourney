@@ -113,7 +113,7 @@ Bearbeite sudoers nicht mit einer gewöhnlichen Umleitung oder einem Editor-Arbe
 
 Probiere dieses praktische Lab aus, um die delegierte Administration in einer kontrollierten Umgebung zu üben:
 
-1. **[Benutzerkonten und sudo-Berechtigungen unter Linux konfigurieren](https://labex.io/labs/comptia-configure-user-accounts-and-sudo-privileges-in-linux-590856)** - Übe das Durchsetzen von Passwortrichtlinien, das Sperren und Entsperren von Benutzerkonten, das Absichern des root-Kontos und das Gewähren administrativer Rechte – alles unmittelbar mit der Verwaltung des Superuser-Zugriffs verbunden.
+1. **[Benutzerkonten und sudo-Berechtigungen unter Linux konfigurieren](https://labex.io/de/labs/comptia-configure-user-accounts-and-sudo-privileges-in-linux-590856)** - Übe das Durchsetzen von Passwortrichtlinien, das Sperren und Entsperren von Benutzerkonten, das Absichern des root-Kontos und das Gewähren administrativer Rechte – alles unmittelbar mit der Verwaltung des Superuser-Zugriffs verbunden.
 
 ## Zusammenfassung
 

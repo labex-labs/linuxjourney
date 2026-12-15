@@ -96,7 +96,7 @@ $ ls -la >> directory-list.txt
 
 Para praticar o redirecionamento dos fluxos padrão, experimente este laboratório:
 
-1. **[Redirecionamento de Entrada e Saída no Linux](https://labex.io/labs/comptia-redirecting-input-and-output-in-linux-590840)** — Pratique o controle do fluxo de dados dos comandos manipulando saída padrão (stdout), erro padrão (stderr) e entrada padrão (stdin) com operadores como `>`, `>>`, `2>` e o comando `tee`.
+1. **[Redirecionamento de Entrada e Saída no Linux](https://labex.io/pt/labs/comptia-redirecting-input-and-output-in-linux-590840)** — Pratique o controle do fluxo de dados dos comandos manipulando saída padrão (stdout), erro padrão (stderr) e entrada padrão (stdin) com operadores como `>`, `>>`, `2>` e o comando `tee`.
 
 ## Resumo
 

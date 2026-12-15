@@ -73,7 +73,7 @@ Das Vertrauen hängt weiterhin von der Konfiguration der Paketquellen und den Si
 ::option[Alle Pakete sämtlicher Distributionen werden austauschbar.]{#software-distribution-universal-compatibility explanation="Native Pakete bleiben an Formate, Veröffentlichungen, Architekturen und Abhängigkeitsumgebungen gebunden."}
 :::
 
-Nutze das Lab [Pakete mit RPM verwalten](https://labex.io/labs/rhel-managing-packages-with-rpm-in-linux-590868), um Paketmetadaten und Integrität zu prüfen, oder das Lab [Software aus Quellcode erstellen](https://labex.io/labs/comptia-build-software-from-source-code-in-linux-590853), um einen Quellcode-Arbeitsablauf mit verwalteten Paketen zu vergleichen.
+Nutze das Lab [Pakete mit RPM verwalten](https://labex.io/de/labs/rhel-managing-packages-with-rpm-in-linux-590868), um Paketmetadaten und Integrität zu prüfen, oder das Lab [Software aus Quellcode erstellen](https://labex.io/de/labs/comptia-build-software-from-source-code-in-linux-590853), um einen Quellcode-Arbeitsablauf mit verwalteten Paketen zu vergleichen.
 
 ## Zusammenfassung
 

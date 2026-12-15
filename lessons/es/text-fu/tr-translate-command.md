@@ -179,7 +179,7 @@ Redirige la salida estándar a otro archivo si necesitas guardar el resultado. N
 
 Para practicar transformaciones de flujos carácter por carácter, prueba este laboratorio práctico:
 
-1. **[Orden tr de Linux: traducción de caracteres](https://labex.io/labs/linux-linux-tr-command-character-translating-219198)** - Aprende a usar `tr` para transformar caracteres en flujos de texto. Practicarás la traducción y eliminación de caracteres concretos, las clases de caracteres y la compresión de caracteres repetidos.
+1. **[Orden tr de Linux: traducción de caracteres](https://labex.io/es/labs/linux-linux-tr-command-character-translating-219198)** - Aprende a usar `tr` para transformar caracteres en flujos de texto. Practicarás la traducción y eliminación de caracteres concretos, las clases de caracteres y la compresión de caracteres repetidos.
 
 ## Resumen
 

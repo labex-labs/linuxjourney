@@ -78,7 +78,7 @@ Vim richtet die neue Zeile entsprechend den aktuellen Einstellungen und den Rege
 
 Mit diesem praktischen Lab kannst du den Wechsel zwischen Normal- und Einfügemodus üben:
 
-1. **[Textdateien unter Linux mit Vim und Nano bearbeiten](https://labex.io/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** – Übe, Dateien anzulegen, Text zu bearbeiten und zu speichern sowie mit vi/vim und nano zu navigieren. Das Lab hilft dir, die grundlegende Arbeit mit Vims Normal- und Einfügemodus zu beherrschen.
+1. **[Textdateien unter Linux mit Vim und Nano bearbeiten](https://labex.io/de/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** – Übe, Dateien anzulegen, Text zu bearbeiten und zu speichern sowie mit vi/vim und nano zu navigieren. Das Lab hilft dir, die grundlegende Arbeit mit Vims Normal- und Einfügemodus zu beherrschen.
 
 ## Zusammenfassung
 

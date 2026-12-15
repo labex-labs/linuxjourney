@@ -91,7 +91,7 @@ APT は署名されたリポジトリのリリースメタデータを検証し�
 ::option[すべてのネイティブパッケージをソースアーカイブへ変換するから。]{#package-repositories-convert-source explanation="リポジトリの追加は利用可能なパッケージソースを変えますが、既存パッケージの基本形式は変えません。"}
 :::
 
-[Linux でのソフトウェアインストール](https://labex.io/labs/linux-software-installation-on-linux-18005)でリポジトリを使うインストールを練習するか、[YUM でパッケージを照会・更新する](https://labex.io/labs/rhel-query-and-update-packages-with-yum-in-linux-590869)で Red Hat 系のワークフローと比較してください。APT の正確な構文は、ローカルの `sources.list(5)` マニュアルを参照します。
+[Linux でのソフトウェアインストール](https://labex.io/ja/labs/linux-software-installation-on-linux-18005)でリポジトリを使うインストールを練習するか、[YUM でパッケージを照会・更新する](https://labex.io/ja/labs/rhel-query-and-update-packages-with-yum-in-linux-590869)で Red Hat 系のワークフローと比較してください。APT の正確な構文は、ローカルの `sources.list(5)` マニュアルを参照します。
 
 ## まとめ
 

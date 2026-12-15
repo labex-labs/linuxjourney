@@ -61,7 +61,7 @@ Le dépassement de délai situe l’échec observé pour cette requête. Il rest
 ::option[Un disque précis de la base de données est tombé en panne.]{#service-logs-evidence-limit-b explanation="Les entrées ne contiennent aucune observation sur les disques."}
 :::
 
-Pour vous entraîner à interroger les journaux de service sur un hôte Linux, essayez [Analyser les journaux pour répondre à un incident](https://labex.io/labs/linux-monitoring-and-incident-response-log-analysis-594586).
+Pour vous entraîner à interroger les journaux de service sur un hôte Linux, essayez [Analyser les journaux pour répondre à un incident](https://labex.io/fr/labs/linux-monitoring-and-incident-response-log-analysis-594586).
 
 ## Résumé
 

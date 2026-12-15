@@ -95,7 +95,7 @@ Nomes como `/dev/null`, `/dev/zero` e `/dev/urandom` descrevem pseudodispositivo
 ::option[Fim de arquivo imediato, como na leitura de `/dev/null`.]{#device-names-zero-eof explanation="`/dev/zero` continua produzindo bytes, enquanto as leituras de `/dev/null` retornam fim de arquivo."}
 :::
 
-Use o laboratório [Exploração de Dispositivos de Hardware no Linux](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861) para comparar nomes, links persistentes e relações exibidas por `lsblk` antes de tentar trabalhar com partições.
+Use o laboratório [Exploração de Dispositivos de Hardware no Linux](https://labex.io/pt/labs/comptia-explore-hardware-devices-in-linux-590861) para comparar nomes, links persistentes e relações exibidas por `lsblk` antes de tentar trabalhar com partições.
 
 ## Resumo
 

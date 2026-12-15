@@ -68,7 +68,7 @@ $ curl -i http://127.0.0.1:8094/health.txt
 ::option[Результат станет известен после запроса к /welcome.]{#web-http-requests-responses-health-scope-c .correct explanation="Два пути могут давать разные результаты."}
 :::
 
-Чтобы попрактиковаться в проверке заголовков ответа и доступности сервера, пройдите урок [Как проверить подключение к серверу с помощью curl в Linux](https://labex.io/tutorials/linux-how-to-test-server-connectivity-with-curl-in-linux-415082).
+Чтобы попрактиковаться в проверке заголовков ответа и доступности сервера, пройдите урок [Как проверить подключение к серверу с помощью curl в Linux](https://labex.io/ru/tutorials/linux-how-to-test-server-connectivity-with-curl-in-linux-415082).
 
 ## Итоги
 

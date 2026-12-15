@@ -40,7 +40,7 @@ openSUSE は、柔軟性、強力な管理ツール、複数のリリース選�
 
 openSUSE は RPM パッケージ形式と `zypper` などのツールを使い、ソフトウェアを導入、更新、削除します。`.deb` と APT を使う Debian・Ubuntu とは異なるパッケージ系統です。
 
-系統の比較には [Linux ディストリビューションの選び方](https://labex.io/lesson/choosing-a-linux-distribution) を参照してください。
+系統の比較には [Linux ディストリビューションの選び方](https://labex.io/ja/lesson/choosing-a-linux-distribution) を参照してください。
 
 :::single-choice{#identify-zypper-role} openSUSE で `zypper` は何に使いますか？
 
@@ -77,9 +77,9 @@ openSUSE の代表的な機能 **YaST** は、ソフトウェア、サービス�
 - [Leap](https://get.opensuse.org/leap/)
 - [YaST](https://yast.opensuse.org/)
 
-1. **[Linux クイックスタート](https://labex.io/courses/quick-start-with-linux)** - ガイド付き演習で Linux の基礎を学びます。
-2. **[Linux コマンドのオンライン練習](https://labex.io/courses/linux-basic-commands-practice-online)** - Linux コマンドラインに慣れます。
-3. **[ジュニアシステム管理者になる](https://labex.io/courses/become-a-junior-system-administrator)** - より幅広い Linux 管理へ進みます。
+1. **[Linux クイックスタート](https://labex.io/ja/courses/quick-start-with-linux)** - ガイド付き演習で Linux の基礎を学びます。
+2. **[Linux コマンドのオンライン練習](https://labex.io/ja/courses/linux-basic-commands-practice-online)** - Linux コマンドラインに慣れます。
+3. **[ジュニアシステム管理者になる](https://labex.io/ja/courses/become-a-junior-system-administrator)** - より幅広い Linux 管理へ進みます。
 
 ## まとめ
 

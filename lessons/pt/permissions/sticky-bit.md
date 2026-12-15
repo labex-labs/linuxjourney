@@ -79,7 +79,7 @@ O sticky não concede acesso de escrita nem de busca; ele apenas restringe a rem
 ::option[Não; as permissões comuns de escrita e busca ainda controlam o acesso.]{#sticky-bit-no-write-grant .correct explanation="O sticky restringe determinadas operações de remoção e renomeação, mas não adiciona permissões comuns ausentes."}
 :::
 
-Para praticar, crie um diretório compartilhado descartável, defina um modo comum apropriado e o sticky bit e teste a remoção de entradas com dois usuários sem privilégios. O laboratório [Exclusão e Movimentação de Arquivos](https://labex.io/labs/linux-delete-and-move-files-7777) pode reforçar as operações básicas de renomeação e exclusão.
+Para praticar, crie um diretório compartilhado descartável, defina um modo comum apropriado e o sticky bit e teste a remoção de entradas com dois usuários sem privilégios. O laboratório [Exclusão e Movimentação de Arquivos](https://labex.io/pt/labs/linux-delete-and-move-files-7777) pode reforçar as operações básicas de renomeação e exclusão.
 
 ## Resumo
 

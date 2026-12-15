@@ -94,7 +94,7 @@ En el ejemplo, el triplete del propietario es `rwx`, mientras que los de grupo y
 ::option[Lectura y ejecución.]{#file-permissions-group-read-execute .correct explanation="El triplete central es `r-x`, que concede lectura y ejecución, pero no escritura."}
 :::
 
-Para reforzar estos conceptos en un entorno aislado, prueba el laboratorio [Usuarios, grupos y permisos de archivos en Linux](https://labex.io/labs/linux-linux-user-group-and-file-permissions-18002). Permite practicar la lectura de modos y el cambio de propiedad y permisos.
+Para reforzar estos conceptos en un entorno aislado, prueba el laboratorio [Usuarios, grupos y permisos de archivos en Linux](https://labex.io/es/labs/linux-linux-user-group-and-file-permissions-18002). Permite practicar la lectura de modos y el cambio de propiedad y permisos.
 
 ## Resumen
 

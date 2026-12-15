@@ -68,7 +68,7 @@ $ curl -i http://127.0.0.1:8094/health.txt
 ::option[需要实际请求 /welcome，才能知道它的结果。]{#web-http-requests-responses-health-scope-c .correct explanation="两条路径可以表现不同。"}
 :::
 
-要练习检查响应头和连通性，可以参阅 [在 Linux 中用 curl 测试服务器连通性](https://labex.io/tutorials/linux-how-to-test-server-connectivity-with-curl-in-linux-415082)。
+要练习检查响应头和连通性，可以参阅 [在 Linux 中用 curl 测试服务器连通性](https://labex.io/zh/tutorials/linux-how-to-test-server-connectivity-with-curl-in-linux-415082)。
 
 ## 总结
 

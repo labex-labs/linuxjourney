@@ -90,7 +90,7 @@ Andere Signale sind nur gemäß dem Vertrag des empfangenden Programms sinnvoll.
 ::option[Es gibt dem Programm keine Gelegenheit zur Bereinigung auf Anwendungsebene.]{#killing-processes-kill-no-cleanup .correct explanation="Der Kernel erzwingt die Beendigung, ohne einen Signalhandler im User-Space aufzurufen."}
 :::
 
-Übe die Signalauswahl ausschließlich an Prozessen, die du selbst in einer isolierten Umgebung gestartet hast. Das Lab [Linux-Prozesse verwalten und überwachen](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) bietet einen kontrollierten Arbeitsablauf für Prüfung und Beendigung.
+Übe die Signalauswahl ausschließlich an Prozessen, die du selbst in einer isolierten Umgebung gestartet hast. Das Lab [Linux-Prozesse verwalten und überwachen](https://labex.io/de/labs/comptia-manage-and-monitor-linux-processes-590864) bietet einen kontrollierten Arbeitsablauf für Prüfung und Beendigung.
 
 ## Zusammenfassung
 

@@ -105,7 +105,7 @@ Lade auf systemd-basierten Systemen nach der Bearbeitung von fstab die Manager-K
 ::option[Er liest nur den Shell-Verlauf und ignoriert fstab.]{#fstab-mount-a-history explanation="Der Befehl berücksichtigt fstab für zulässige Einträge."}
 :::
 
-Übe im Lab [Linux-Partitionen und Dateisysteme verwalten](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845) mit dem wiederherstellungssicheren zweiten Speicher des Labs.
+Übe im Lab [Linux-Partitionen und Dateisysteme verwalten](https://labex.io/de/labs/comptia-manage-linux-partitions-and-filesystems-590845) mit dem wiederherstellungssicheren zweiten Speicher des Labs.
 
 ## Zusammenfassung
 

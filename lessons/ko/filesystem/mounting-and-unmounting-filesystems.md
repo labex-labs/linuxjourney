@@ -122,7 +122,7 @@ $ sudo fuser -vm /mnt/mydrive
 ::option[파일 시스템 UUID가 장치 이름보다 깁니다.]{#mount-umount-uuid-length explanation="식별자 문자열 길이는 사용 중 상태 확인과 관련이 없습니다."}
 :::
 
-[리눅스 파티션과 파일 시스템 관리하기](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845)에서 지정된 폐기 가능한 저장 장치를 사용해 연습하십시오.
+[리눅스 파티션과 파일 시스템 관리하기](https://labex.io/ko/labs/comptia-manage-linux-partitions-and-filesystems-590845)에서 지정된 폐기 가능한 저장 장치를 사용해 연습하십시오.
 
 ## 요약
 

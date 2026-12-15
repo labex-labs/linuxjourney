@@ -66,7 +66,7 @@ meta_keywords: "사고 보고서, 사고 대응, 사이버 보안, Linux Journey
 ::option[롤백 후 홈페이지 검사는 성공했으며 영향을 받은 총 요청 건수는 아직 모릅니다.]{#incident-reports-final-application-a .correct explanation="검사로 확인한 복구 결과와 현재 기록에서 알 수 없는 건수를 구분했습니다."}
 :::
 
-패킷과 호스트 증거를 살펴보는 연습을 마쳤다면 [SOC 기초 복습](https://labex.io/courses/project-soc-foundations-review)에서 좀 더 긴 실습을 해 보세요.
+패킷과 호스트 증거를 살펴보는 연습을 마쳤다면 [SOC 기초 복습](https://labex.io/ko/courses/project-soc-foundations-review)에서 좀 더 긴 실습을 해 보세요.
 
 ## 요약
 

@@ -89,7 +89,7 @@ Essa variedade de casos de uso ajuda a explicar a reputação duradoura do Debia
 
 O Debian também é importante porque muitas outras distribuições Linux são construídas a partir de seu trabalho. Estas são frequentemente chamadas de **distribuições baseadas no Debian**. O Ubuntu é o exemplo mais famoso, e outros sistemas na família Debian baseiam-se na mesma tradição de empacotamento e repositórios.
 
-Isso significa que o Debian não é apenas uma distribuição Linux por si só, mas também uma base para uma grande parte do mundo Linux. Quando você aprende conceitos do Debian, como APT, pacotes `.deb` ou ramificações de versão, esse conhecimento geralmente é transferido para sistemas baseados no Debian também. Se você deseja uma opção baseada no Debian mais focada em iniciantes, veja o [Ubuntu](https://labex.io/lesson/ubuntu).
+Isso significa que o Debian não é apenas uma distribuição Linux por si só, mas também uma base para uma grande parte do mundo Linux. Quando você aprende conceitos do Debian, como APT, pacotes `.deb` ou ramificações de versão, esse conhecimento geralmente é transferido para sistemas baseados no Debian também. Se você deseja uma opção baseada no Debian mais focada em iniciantes, veja o [Ubuntu](https://labex.io/pt/lesson/ubuntu).
 
 :::single-choice{#transfer-debian-knowledge} Por que o conhecimento sobre pacotes Debian pode ser aproveitado em algumas outras distribuições?
 
@@ -102,7 +102,7 @@ Isso significa que o Debian não é apenas uma distribuição Linux por si só, 
 
 O Debian pode ser amigável para iniciantes, mas depende de que tipo de iniciante você é. Se você deseja uma experiência de desktop altamente polida e pronta para uso com muitos padrões de conveniência, outro sistema baseado no Debian, como o Ubuntu, pode parecer mais fácil no início. No entanto, se você deseja aprender uma distribuição Linux clássica e respeitada, com documentação sólida e um design estável, o Debian é uma excelente escolha.
 
-Em outras palavras, o Debian não é apenas para especialistas. É uma opção forte para estudantes que valorizam a confiabilidade, a clareza e uma compreensão mais profunda de como os sistemas Linux são montados. Se você ainda está comparando opções, [Escolhendo uma Distribuição Linux](https://labex.io/lesson/choosing-a-linux-distribution) oferece uma visão mais ampla de onde o Debian se encaixa.
+Em outras palavras, o Debian não é apenas para especialistas. É uma opção forte para estudantes que valorizam a confiabilidade, a clareza e uma compreensão mais profunda de como os sistemas Linux são montados. Se você ainda está comparando opções, [Escolhendo uma Distribuição Linux](https://labex.io/pt/lesson/choosing-a-linux-distribution) oferece uma visão mais ampla de onde o Debian se encaixa.
 
 ## Leitura adicional
 
@@ -113,9 +113,9 @@ Em outras palavras, o Debian não é apenas para especialistas. É uma opção f
 
 Para desenvolver habilidades práticas em Linux após aprender sobre o Debian, recomendamos estes cursos do LabEx:
 
-1. **[Início Rápido com Linux](https://labex.io/courses/quick-start-with-linux)** - Aprenda os fundamentos do Linux que se aplicam claramente ao Debian e a muitas outras distribuições.
-2. **[Gerenciamento de Pacotes de Software](https://labex.io/courses/software-package-management)** - Pratique conceitos essenciais de gerenciamento de pacotes usados em ambientes Linux.
-3. **[Torne-se um Administrador de Sistemas Júnior](https://labex.io/courses/become-a-junior-system-administrator)** - Aprofunde-se em habilidades práticas de administração Linux.
+1. **[Início Rápido com Linux](https://labex.io/pt/courses/quick-start-with-linux)** - Aprenda os fundamentos do Linux que se aplicam claramente ao Debian e a muitas outras distribuições.
+2. **[Gerenciamento de Pacotes de Software](https://labex.io/pt/courses/software-package-management)** - Pratique conceitos essenciais de gerenciamento de pacotes usados em ambientes Linux.
+3. **[Torne-se um Administrador de Sistemas Júnior](https://labex.io/pt/courses/become-a-junior-system-administrator)** - Aprofunde-se em habilidades práticas de administração Linux.
 
 ## Resumo
 

@@ -68,7 +68,7 @@ $ curl -i http://127.0.0.1:8094/health.txt
 ::option[/welcome の結果は、そのパスにリクエストを送って確かめる必要があります。]{#web-http-requests-responses-health-scope-c .correct explanation="二つのパスで動作が異なる場合があります。"}
 :::
 
-レスポンスヘッダーと接続を確認する練習には、[Linux で curl を使ってサーバーへの接続を確認する方法](https://labex.io/tutorials/linux-how-to-test-server-connectivity-with-curl-in-linux-415082)を試してください。
+レスポンスヘッダーと接続を確認する練習には、[Linux で curl を使ってサーバーへの接続を確認する方法](https://labex.io/ja/tutorials/linux-how-to-test-server-connectivity-with-curl-in-linux-415082)を試してください。
 
 ## まとめ
 

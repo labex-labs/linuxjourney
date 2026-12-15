@@ -18,7 +18,7 @@ Isso não significa que todos precisem de uma. Muitos profissionais de seguranç
 
 ## Você precisa de uma distro focada em segurança?
 
-Se você está aprendendo Linux pela primeira vez, uma distro de segurança nem sempre é o melhor lugar para começar. Em muitos casos, uma distro amigável para iniciantes como o [Ubuntu](https://labex.io/lesson/ubuntu) ou uma distro estável como o [Debian](https://labex.io/lesson/debian) é um passo inicial melhor. Você sempre pode adicionar ferramentas mais tarde ou migrar para um ambiente mais especializado assim que entender o básico.
+Se você está aprendendo Linux pela primeira vez, uma distro de segurança nem sempre é o melhor lugar para começar. Em muitos casos, uma distro amigável para iniciantes como o [Ubuntu](https://labex.io/pt/lesson/ubuntu) ou uma distro estável como o [Debian](https://labex.io/pt/lesson/debian) é um passo inicial melhor. Você sempre pode adicionar ferramentas mais tarde ou migrar para um ambiente mais especializado assim que entender o básico.
 
 As distros de segurança fazem mais sentido quando você já sabe por que precisa delas. Por exemplo, você pode querer um kit de ferramentas de teste de penetração pronto para uso, um sistema live focado em privacidade ou uma grande coleção de ferramentas de segurança ofensiva sem ter que construir o ambiente manualmente.
 
@@ -93,7 +93,7 @@ Isso torna o Tails uma importante distro Linux focada em segurança, mas por um 
 
 Se você deseja a distro de teste de penetração mais reconhecida, comece com o **Kali Linux**. Se você deseja uma distro de segurança com um ângulo mais forte de privacidade e leveza, veja o **Parrot OS**. Se você já se sente confortável com o Arch e deseja um enorme repositório de ferramentas de segurança, o **BlackArch** é a opção avançada. Se você se preocupa mais com o anonimato e em não deixar rastros, escolha o **Tails**.
 
-Para a maioria dos alunos, o melhor caminho não é instalar todas as distros de segurança de uma vez. Escolha uma que corresponda ao seu objetivo real e, em seguida, desenvolva habilidades práticas em torno dela. Se você ainda está comparando opções de Linux de uso geral, [Escolhendo uma Distribuição Linux](https://labex.io/lesson/choosing-a-linux-distribution) oferece uma visão geral mais ampla.
+Para a maioria dos alunos, o melhor caminho não é instalar todas as distros de segurança de uma vez. Escolha uma que corresponda ao seu objetivo real e, em seguida, desenvolva habilidades práticas em torno dela. Se você ainda está comparando opções de Linux de uso geral, [Escolhendo uma Distribuição Linux](https://labex.io/pt/lesson/choosing-a-linux-distribution) oferece uma visão geral mais ampla.
 
 ## Leitura adicional
 
@@ -105,9 +105,9 @@ Para a maioria dos alunos, o melhor caminho não é instalar todas as distros de
 
 Para continuar aprendendo após comparar as distros Linux focadas em segurança, recomendamos estes cursos do LabEx:
 
-1. **[Kali Linux para Iniciantes](https://labex.io/courses/kali-linux-for-beginners)** - Comece com uma introdução guiada ao Kali Linux e seus casos de uso comuns.
-2. **[Testes de Penetração para Iniciantes](https://labex.io/courses/penetration-testing-for-beginners)** - Construa uma base prática em conceitos de segurança ofensiva.
-3. **[Nmap para Iniciantes](https://labex.io/courses/nmap-for-beginners)** - Aprenda uma das ferramentas mais comuns usadas em ambientes Linux focados em segurança.
+1. **[Kali Linux para Iniciantes](https://labex.io/pt/courses/kali-linux-for-beginners)** - Comece com uma introdução guiada ao Kali Linux e seus casos de uso comuns.
+2. **[Testes de Penetração para Iniciantes](https://labex.io/pt/courses/penetration-testing-for-beginners)** - Construa uma base prática em conceitos de segurança ofensiva.
+3. **[Nmap para Iniciantes](https://labex.io/pt/courses/nmap-for-beginners)** - Aprenda uma das ferramentas mais comuns usadas em ambientes Linux focados em segurança.
 
 ## Resumo
 

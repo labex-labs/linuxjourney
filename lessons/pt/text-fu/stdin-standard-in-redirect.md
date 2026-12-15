@@ -93,8 +93,8 @@ O shell realiza duas conexões independentes:
 
 Para praticar o redirecionamento de entrada e saída, experimente estes laboratórios:
 
-1. **[Redirecionamento de Entrada e Saída no Linux](https://labex.io/labs/comptia-redirecting-input-and-output-in-linux-590840)** — Pratique o controle do fluxo de dados dos comandos manipulando saída padrão (stdout), erro padrão (stderr) e entrada padrão (stdin) com operadores como `>`, `>>`, `2>` e o comando `tee`.
-2. **[Redirecionamento de Fluxos de Dados](https://labex.io/labs/linux-data-stream-redirection-17995)** — Aprenda a manipular os fluxos de entrada, saída e erro, combinar saídas e usar `/dev/null` em operações avançadas com arquivos.
+1. **[Redirecionamento de Entrada e Saída no Linux](https://labex.io/pt/labs/comptia-redirecting-input-and-output-in-linux-590840)** — Pratique o controle do fluxo de dados dos comandos manipulando saída padrão (stdout), erro padrão (stderr) e entrada padrão (stdin) com operadores como `>`, `>>`, `2>` e o comando `tee`.
+2. **[Redirecionamento de Fluxos de Dados](https://labex.io/pt/labs/linux-data-stream-redirection-17995)** — Aprenda a manipular os fluxos de entrada, saída e erro, combinar saídas e usar `/dev/null` em operações avançadas com arquivos.
 
 ## Resumo
 

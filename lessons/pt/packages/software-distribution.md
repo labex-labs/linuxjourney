@@ -73,7 +73,7 @@ A confiança depende da configuração e das chaves. Uma assinatura válida asso
 ::option[Pacotes de toda distribuição tornam-se intercambiáveis.]{#software-distribution-universal-compatibility explanation="Pacotes continuam ligados a formatos, versões, arquiteturas e dependências."}
 :::
 
-Use o laboratório [Gerenciando Pacotes com RPM no Linux](https://labex.io/labs/rhel-managing-packages-with-rpm-in-linux-590868) para inspecionar metadados e integridade de pacotes, ou o laboratório [Compilar Software a Partir do Código-Fonte no Linux](https://labex.io/labs/comptia-build-software-from-source-code-in-linux-590853) para comparar um fluxo de código-fonte com pacotes gerenciados.
+Use o laboratório [Gerenciando Pacotes com RPM no Linux](https://labex.io/pt/labs/rhel-managing-packages-with-rpm-in-linux-590868) para inspecionar metadados e integridade de pacotes, ou o laboratório [Compilar Software a Partir do Código-Fonte no Linux](https://labex.io/pt/labs/comptia-build-software-from-source-code-in-linux-590853) para comparar um fluxo de código-fonte com pacotes gerenciados.
 
 ## Resumo
 

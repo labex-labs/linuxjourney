@@ -104,8 +104,8 @@ Wenn eine lokale passwd-Datenbank tatsächlich manuell repariert werden muss, ve
 
 Probiere diese praktischen Labs aus, um Benutzer- und Gruppeneinträge in einer kontrollierten Umgebung zu üben:
 
-1. **[Linux-Benutzerkonten mit useradd, usermod und userdel verwalten](https://labex.io/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** - Übe den vollständigen Lebenszyklus der Benutzerverwaltung, vom Erstellen und Absichern neuer Konten bis zu deren Änderung und Löschung.
-2. **[Linux-Gruppen mit groupadd, usermod und groupdel verwalten](https://labex.io/labs/comptia-manage-linux-groups-with-groupadd-usermod-and-groupdel-590836)** - Sammle praktische Erfahrung mit den zentralen Befehlszeilenwerkzeugen zur Gruppenverwaltung, darunter das Erstellen neuer Gruppen und das Ändern von Benutzermitgliedschaften.
+1. **[Linux-Benutzerkonten mit useradd, usermod und userdel verwalten](https://labex.io/de/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** - Übe den vollständigen Lebenszyklus der Benutzerverwaltung, vom Erstellen und Absichern neuer Konten bis zu deren Änderung und Löschung.
+2. **[Linux-Gruppen mit groupadd, usermod und groupdel verwalten](https://labex.io/de/labs/comptia-manage-linux-groups-with-groupadd-usermod-and-groupdel-590836)** - Sammle praktische Erfahrung mit den zentralen Befehlszeilenwerkzeugen zur Gruppenverwaltung, darunter das Erstellen neuer Gruppen und das Ändern von Benutzermitgliedschaften.
 ## Zusammenfassung
 
 Du kannst nun lokale passwd-Einträge interpretieren, ohne sie mit der vollständigen Identitätsdatenbank zu verwechseln.

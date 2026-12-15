@@ -74,7 +74,7 @@ $ command > /dev/null
 ::option[리눅스가 모든 장치 쓰기를 읽기 전용 목록으로 변환하기 때문입니다.]{#dev-directory-write-listing explanation="쓰기의 의미는 드라이버가 결정하며 커널이 모든 쓰기를 목록으로 변환하지는 않습니다."}
 :::
 
-제어된 환경에서 [리눅스 하드웨어 장치 살펴보기](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861)를 이용해 읽기 전용 검사를 연습해 보십시오.
+제어된 환경에서 [리눅스 하드웨어 장치 살펴보기](https://labex.io/ko/labs/comptia-explore-hardware-devices-in-linux-590861)를 이용해 읽기 전용 검사를 연습해 보십시오.
 
 ## 요약
 

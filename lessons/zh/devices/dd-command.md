@@ -102,7 +102,7 @@ $ sudo dd if=backup.img of=/dev/sdX bs=4M status=progress conv=fsync
 ::option[进程到达正常终止路径。]{#dd-command-normal-exit explanation="零状态确实表示命令层面正常成功，但不能证明所选目标在语义上正确。"}
 :::
 
-接触原始硬件前，只能使用普通文件或可丢弃的虚拟磁盘练习。[管理 Linux 分区和文件系统](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845)中的分区与文件系统概念提供了必要背景。
+接触原始硬件前，只能使用普通文件或可丢弃的虚拟磁盘练习。[管理 Linux 分区和文件系统](https://labex.io/zh/labs/comptia-manage-linux-partitions-and-filesystems-590845)中的分区与文件系统概念提供了必要背景。
 
 ## 总结
 

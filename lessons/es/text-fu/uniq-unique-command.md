@@ -150,9 +150,9 @@ Usa una configuración regional y una política de comparación uniformes en amb
 
 Para practicar cómo agrupar, contar y filtrar duplicados, prueba estos laboratorios prácticos:
 
-1. **[Orden uniq de Linux: filtrado de duplicados](https://labex.io/labs/linux-linux-uniq-command-duplicate-filtering-219199)** - Aprende a usar `uniq` junto con `sort` para identificar, filtrar y analizar líneas duplicadas en archivos de texto.
-2. **[Orden sort de Linux: ordenación de texto](https://labex.io/labs/linux-linux-sort-command-text-sorting-219196)** - Practica el uso de `sort` para organizar líneas de archivos de texto, un paso crucial para usar `uniq` de manera eficaz.
-3. **[Recuento de palabras y ordenación](https://labex.io/labs/linux-word-count-and-sorting-388125)** - Aprende las herramientas esenciales `wc` y `sort` en este desafío práctico: cuenta líneas, palabras y caracteres, encuentra patrones frecuentes y ordena datos de forma eficiente.
+1. **[Orden uniq de Linux: filtrado de duplicados](https://labex.io/es/labs/linux-linux-uniq-command-duplicate-filtering-219199)** - Aprende a usar `uniq` junto con `sort` para identificar, filtrar y analizar líneas duplicadas en archivos de texto.
+2. **[Orden sort de Linux: ordenación de texto](https://labex.io/es/labs/linux-linux-sort-command-text-sorting-219196)** - Practica el uso de `sort` para organizar líneas de archivos de texto, un paso crucial para usar `uniq` de manera eficaz.
+3. **[Recuento de palabras y ordenación](https://labex.io/es/labs/linux-word-count-and-sorting-388125)** - Aprende las herramientas esenciales `wc` y `sort` en este desafío práctico: cuenta líneas, palabras y caracteres, encuentra patrones frecuentes y ordena datos de forma eficiente.
 
 ## Resumen
 

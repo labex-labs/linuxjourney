@@ -66,7 +66,7 @@ Um relatório pode precisar registrar o que foi observado na recuperação e ind
 ::option[A verificação da página inicial voltou a funcionar após o rollback, e o total de requisições afetadas ainda é desconhecido.]{#incident-reports-final-application-a .correct explanation="O relato distingue a recuperação verificada de uma contagem que os registros disponíveis não fornecem."}
 :::
 
-Para um exercício mais longo depois de praticar a análise de evidências em pacotes e hosts, veja [Revisão dos fundamentos de SOC](https://labex.io/courses/project-soc-foundations-review).
+Para um exercício mais longo depois de praticar a análise de evidências em pacotes e hosts, veja [Revisão dos fundamentos de SOC](https://labex.io/pt/courses/project-soc-foundations-review).
 
 ## Resumo
 

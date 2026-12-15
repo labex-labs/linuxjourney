@@ -53,7 +53,7 @@ Un service interne destiné au personnel peut être réservé à un réseau. Vé
 ::option[Envoyer une requête autorisée depuis le réseau du personnel.]{#linux-listening-services-verify-from-client-c .correct explanation="Ce contrôle emprunte le chemin prévu."}
 :::
 
-Pour vérifier quels services écoutent sur un hôte Linux, commencez par la leçon Audit Listening Services (auditer les services à l’écoute) dans [Sécurité Linux pour le DevSecOps](https://labex.io/courses/linux-security-for-devsecops).
+Pour vérifier quels services écoutent sur un hôte Linux, commencez par la leçon Audit Listening Services (auditer les services à l’écoute) dans [Sécurité Linux pour le DevSecOps](https://labex.io/fr/courses/linux-security-for-devsecops).
 
 ## Résumé
 

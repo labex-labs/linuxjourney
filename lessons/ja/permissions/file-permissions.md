@@ -94,7 +94,7 @@ d | rwx | r-x | r-x
 ::option[読み取りと実行。]{#file-permissions-group-read-execute .correct explanation="中央のトリプレットは `r-x` で、読み取りと実行を許可し、書き込みは許可しません。"}
 :::
 
-隔離された環境で概念を定着させるには、[Linux のユーザー、グループ、ファイルパーミッション](https://labex.io/labs/linux-linux-user-group-and-file-permissions-18002)ラボを利用してください。モードの読み取り、所有権と権限の変更を練習できます。
+隔離された環境で概念を定着させるには、[Linux のユーザー、グループ、ファイルパーミッション](https://labex.io/ja/labs/linux-linux-user-group-and-file-permissions-18002)ラボを利用してください。モードの読み取り、所有権と権限の変更を練習できます。
 
 ## まとめ
 

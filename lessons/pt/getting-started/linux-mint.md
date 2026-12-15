@@ -27,13 +27,13 @@ Sua reputação vem de decisões práticas, e não de complexidade técnica. O L
 
 O Linux Mint é popular porque mantém a experiência de desktop direta. Os usuários geralmente o escolhem quando querem que o Linux pareça familiar, estável e pronto para uso sem muita configuração extra.
 
-Ele também se beneficia de uma reputação de ser acessível. Isso torna o Mint uma recomendação natural em qualquer guia mais amplo sobre como [escolher uma distribuição Linux](https://labex.io/lesson/choosing-a-linux-distribution).
+Ele também se beneficia de uma reputação de ser acessível. Isso torna o Mint uma recomendação natural em qualquer guia mais amplo sobre como [escolher uma distribuição Linux](https://labex.io/pt/lesson/choosing-a-linux-distribution).
 
 ## Linux Mint e Ubuntu
 
 As principais edições do Linux Mint usam o Ubuntu LTS como base de pacotes, o que oferece um grande ecossistema de software e gerenciamento maduro. O Linux Mint também mantém a Linux Mint Debian Edition (LMDE), baseada diretamente no Debian. Nos dois casos, o Mint apresenta sua própria experiência de desktop sobre uma base da família Debian.
 
-Se você quiser entender melhor essa relação familiar, veja [Ubuntu](https://labex.io/lesson/ubuntu) e [Debian](https://labex.io/lesson/debian).
+Se você quiser entender melhor essa relação familiar, veja [Ubuntu](https://labex.io/pt/lesson/ubuntu) e [Debian](https://labex.io/pt/lesson/debian).
 
 :::single-choice{#identify-main-mint-base} Qual distribuição fornece a base de pacotes das principais edições do Linux Mint?
 
@@ -85,9 +85,9 @@ Sim. O Linux Mint é uma das distribuições Linux mais amigáveis para iniciant
 
 Para continuar aprendendo após esta visão geral do Linux Mint, recomendamos estes cursos do LabEx:
 
-1. **[Início Rápido com Linux](https://labex.io/courses/quick-start-with-linux)** - Aprenda os fundamentos de Linux com prática guiada.
-2. **[Linux para Iniciantes](https://labex.io/courses/linux-for-noobs)** - Siga um curso de Linux amigável para iniciantes com prática prática.
-3. **[Fundamentos do Terminal Linux](https://labex.io/courses/linux-terminal-basics)** - Construa confiança com o terminal mantendo um ritmo amigável para iniciantes.
+1. **[Início Rápido com Linux](https://labex.io/pt/courses/quick-start-with-linux)** - Aprenda os fundamentos de Linux com prática guiada.
+2. **[Linux para Iniciantes](https://labex.io/pt/courses/linux-for-noobs)** - Siga um curso de Linux amigável para iniciantes com prática prática.
+3. **[Fundamentos do Terminal Linux](https://labex.io/pt/courses/linux-terminal-basics)** - Construa confiança com o terminal mantendo um ritmo amigável para iniciantes.
 
 ## Resumo
 

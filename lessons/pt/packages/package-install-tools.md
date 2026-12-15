@@ -93,7 +93,7 @@ Para uma inspeção direcionada, prefira um nome de pacote específico e um form
 ::option[`dpkg-deb --contents`]{#package-install-tools-deb-contents explanation="Esse comando inspeciona a carga útil de um arquivo Debian, não o banco de dados RPM instalado."}
 :::
 
-Use [Gerenciamento de Pacotes com RPM](https://labex.io/labs/rhel-managing-packages-with-rpm-in-linux-590868) para praticar consultas de arquivos e verificações de integridade em um sistema isolado.
+Use [Gerenciamento de Pacotes com RPM](https://labex.io/pt/labs/rhel-managing-packages-with-rpm-in-linux-590868) para praticar consultas de arquivos e verificações de integridade em um sistema isolado.
 
 ## Resumo
 

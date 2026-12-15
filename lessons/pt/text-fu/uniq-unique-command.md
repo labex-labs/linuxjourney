@@ -150,9 +150,9 @@ Use um locale e uma política de comparação consistentes nas duas etapas. `sor
 
 Para praticar o agrupamento, a contagem e a filtragem de duplicatas, experimente estes laboratórios:
 
-1. **[Comando uniq do Linux: Filtragem de Duplicatas](https://labex.io/labs/linux-linux-uniq-command-duplicate-filtering-219199)** — Aprenda a combinar `uniq` com `sort` para identificar, filtrar e analisar linhas duplicadas.
-2. **[Comando sort do Linux: Ordenação de Texto](https://labex.io/labs/linux-linux-sort-command-text-sorting-219196)** — Pratique a organização de linhas com `sort`, uma etapa importante antes do uso eficaz de `uniq`.
-3. **[Contagem e Ordenação de Palavras](https://labex.io/labs/linux-word-count-and-sorting-388125)** — Aprenda as ferramentas essenciais de processamento de texto do Linux `wc` (contagem de palavras) e `sort` neste desafio prático. Aprenda a contar linhas, palavras e caracteres, encontrar padrões frequentes e ordenar dados com eficiência em várias tarefas de análise de texto.
+1. **[Comando uniq do Linux: Filtragem de Duplicatas](https://labex.io/pt/labs/linux-linux-uniq-command-duplicate-filtering-219199)** — Aprenda a combinar `uniq` com `sort` para identificar, filtrar e analisar linhas duplicadas.
+2. **[Comando sort do Linux: Ordenação de Texto](https://labex.io/pt/labs/linux-linux-sort-command-text-sorting-219196)** — Pratique a organização de linhas com `sort`, uma etapa importante antes do uso eficaz de `uniq`.
+3. **[Contagem e Ordenação de Palavras](https://labex.io/pt/labs/linux-word-count-and-sorting-388125)** — Aprenda as ferramentas essenciais de processamento de texto do Linux `wc` (contagem de palavras) e `sort` neste desafio prático. Aprenda a contar linhas, palavras e caracteres, encontrar padrões frequentes e ordenar dados com eficiência em várias tarefas de análise de texto.
 
 ## Resumo
 

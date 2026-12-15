@@ -100,7 +100,7 @@ Cuando está activado el resaltado de búsquedas, `:nohlsearch` borra los resalt
 
 Para practicar la navegación y las búsquedas de Vim en un archivo controlado, prueba este laboratorio práctico:
 
-1. **[Editar archivos de texto en Linux con Vim y Nano](https://labex.io/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** - Practica la creación, edición, guardado y navegación de archivos de texto con Vim y Nano.
+1. **[Editar archivos de texto en Linux con Vim y Nano](https://labex.io/es/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** - Practica la creación, edición, guardado y navegación de archivos de texto con Vim y Nano.
 
 ## Resumen
 

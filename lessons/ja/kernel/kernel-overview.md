@@ -73,7 +73,7 @@ user-space root は policy 上大きな権限を持ちますが、通常は proc
 ::option[device driver を含む package archive。]{#kernel-overview-package-archive explanation="package は software を配布できますが、syscall は実行時 interface です。"}
 :::
 
-管理された環境でカーネルの modular な部分を観察するには、[Linux でカーネルモジュールを管理する](https://labex.io/labs/comptia-manage-kernel-modules-in-linux-590865)を利用できます。
+管理された環境でカーネルの modular な部分を観察するには、[Linux でカーネルモジュールを管理する](https://labex.io/ja/labs/comptia-manage-kernel-modules-in-linux-590865)を利用できます。
 
 ## まとめ
 

@@ -141,9 +141,9 @@ $ cd -
 
 Para reforçar sua compreensão sobre a navegação em diretórios no Linux, experimente estes laboratórios práticos:
 
-1. **[Comando cd do Linux: Mudança de Diretórios](https://labex.io/labs/linux-linux-cd-command-directory-changing-209733)** — Aprenda a usar `cd` para navegar com eficiência pelo sistema de arquivos, incluindo diferentes técnicas para mudar de diretório, compreender caminhos e explorar a estrutura de arquivos.
-2. **[Navegação em Diretórios no Linux](https://labex.io/labs/linux-directory-navigation-387844)** — Teste suas habilidades básicas na linha de comando navegando por diretórios com comandos essenciais.
-3. **[Configuração da Estrutura de um Novo Projeto](https://labex.io/labs/linux-setting-up-a-new-project-structure-387859)** — Pratique o gerenciamento de diretórios criando uma estrutura de projeto específica e navegando por ela com comandos essenciais como `mkdir` e `cd`.
+1. **[Comando cd do Linux: Mudança de Diretórios](https://labex.io/pt/labs/linux-linux-cd-command-directory-changing-209733)** — Aprenda a usar `cd` para navegar com eficiência pelo sistema de arquivos, incluindo diferentes técnicas para mudar de diretório, compreender caminhos e explorar a estrutura de arquivos.
+2. **[Navegação em Diretórios no Linux](https://labex.io/pt/labs/linux-directory-navigation-387844)** — Teste suas habilidades básicas na linha de comando navegando por diretórios com comandos essenciais.
+3. **[Configuração da Estrutura de um Novo Projeto](https://labex.io/pt/labs/linux-setting-up-a-new-project-structure-387859)** — Pratique o gerenciamento de diretórios criando uma estrutura de projeto específica e navegando por ela com comandos essenciais como `mkdir` e `cd`.
 
 ## Resumo
 

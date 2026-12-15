@@ -57,7 +57,7 @@ O estilo de lançamento descreve como uma distro entrega grandes atualizações 
 
 ## Distros Linux para iniciantes
 
-Se você é novo no Linux, comece com distros que oferecem um processo de instalação suave, documentação sólida e uma experiência de desktop polida. [Ubuntu](https://labex.io/lesson/ubuntu) e [Linux Mint](https://labex.io/lesson/linux-mint) são pontos de partida comuns porque são fáceis de instalar e amplamente documentados. O openSUSE também pode ser acessível, especialmente para usuários que gostam de ferramentas de administração gráfica.
+Se você é novo no Linux, comece com distros que oferecem um processo de instalação suave, documentação sólida e uma experiência de desktop polida. [Ubuntu](https://labex.io/pt/lesson/ubuntu) e [Linux Mint](https://labex.io/pt/lesson/linux-mint) são pontos de partida comuns porque são fáceis de instalar e amplamente documentados. O openSUSE também pode ser acessível, especialmente para usuários que gostam de ferramentas de administração gráfica.
 
 Ser amigável para iniciantes nem sempre significa ser simplista. Geralmente significa que a distro tem padrões sensatos, uma grande comunidade e menos surpresas durante o uso diário.
 
@@ -70,13 +70,13 @@ Ser amigável para iniciantes nem sempre significa ser simplista. Geralmente sig
 
 ## Distros Linux para desenvolvedores e usuários avançados
 
-Alguns usuários desejam mais controle sobre o sistema, software mais novo ou uma experiência mais prática. O [Fedora](https://labex.io/lesson/fedora) é popular entre desenvolvedores porque evolui rapidamente, mantendo uma experiência polida. O [Arch Linux](https://labex.io/lesson/arch-linux) atrai usuários que desejam um lançamento contínuo e controle mais direto sobre a configuração do sistema. O [Gentoo](https://labex.io/lesson/gentoo) é ainda mais especializado, oferecendo aos usuários avançados um controle profundo por meio da compilação de pacotes a partir do código-fonte.
+Alguns usuários desejam mais controle sobre o sistema, software mais novo ou uma experiência mais prática. O [Fedora](https://labex.io/pt/lesson/fedora) é popular entre desenvolvedores porque evolui rapidamente, mantendo uma experiência polida. O [Arch Linux](https://labex.io/pt/lesson/arch-linux) atrai usuários que desejam um lançamento contínuo e controle mais direto sobre a configuração do sistema. O [Gentoo](https://labex.io/pt/lesson/gentoo) é ainda mais especializado, oferecendo aos usuários avançados um controle profundo por meio da compilação de pacotes a partir do código-fonte.
 
 Essas distros podem ser excelentes, mas geralmente fazem mais sentido quando você já sabe que tipo de fluxo de trabalho deseja.
 
 ## Distros Linux para servidores e estabilidade
 
-Se você se preocupa mais com previsibilidade e confiabilidade a longo prazo, modelos de lançamento estável importam mais do que o polimento visual. O [Debian](https://labex.io/lesson/debian) é bem conhecido por sua abordagem conservadora e forte reputação em servidores. O [Red Hat Enterprise Linux](https://labex.io/lesson/red-hat-enterprise-linux) é projetado para ambientes corporativos onde suporte, certificações e longos ciclos de vida são importantes.
+Se você se preocupa mais com previsibilidade e confiabilidade a longo prazo, modelos de lançamento estável importam mais do que o polimento visual. O [Debian](https://labex.io/pt/lesson/debian) é bem conhecido por sua abordagem conservadora e forte reputação em servidores. O [Red Hat Enterprise Linux](https://labex.io/pt/lesson/red-hat-enterprise-linux) é projetado para ambientes corporativos onde suporte, certificações e longos ciclos de vida são importantes.
 
 O Ubuntu também é amplamente utilizado em servidores, especialmente quando os usuários desejam um grande ecossistema e ferramentas familiares. A escolha certa depende se você valoriza a estabilidade orientada pela comunidade, suporte comercial ou um equilíbrio entre ambos.
 
@@ -84,12 +84,12 @@ O Ubuntu também é amplamente utilizado em servidores, especialmente quando os 
 
 Se você quer uma resposta rápida, estes são pontos de partida comuns:
 
-- **Melhor distro Linux para iniciantes**: [Ubuntu](https://labex.io/lesson/ubuntu) ou [Linux Mint](https://labex.io/lesson/linux-mint)
-- **Melhor distro Linux para desenvolvedores**: [Fedora](https://labex.io/lesson/fedora)
-- **Melhor distro Linux para estabilidade**: [Debian](https://labex.io/lesson/debian)
-- **Melhor distro Linux para controle máximo**: [Arch Linux](https://labex.io/lesson/arch-linux) ou [Gentoo](https://labex.io/lesson/gentoo)
-- **Melhor distro Linux para ambientes corporativos**: [Red Hat Enterprise Linux](https://labex.io/lesson/red-hat-enterprise-linux)
-- **Melhor distro Linux para cibersegurança**: [Best Linux Distro for Cybersecurity](https://labex.io/lesson/best-linux-distro-for-cybersecurity)
+- **Melhor distro Linux para iniciantes**: [Ubuntu](https://labex.io/pt/lesson/ubuntu) ou [Linux Mint](https://labex.io/pt/lesson/linux-mint)
+- **Melhor distro Linux para desenvolvedores**: [Fedora](https://labex.io/pt/lesson/fedora)
+- **Melhor distro Linux para estabilidade**: [Debian](https://labex.io/pt/lesson/debian)
+- **Melhor distro Linux para controle máximo**: [Arch Linux](https://labex.io/pt/lesson/arch-linux) ou [Gentoo](https://labex.io/pt/lesson/gentoo)
+- **Melhor distro Linux para ambientes corporativos**: [Red Hat Enterprise Linux](https://labex.io/pt/lesson/red-hat-enterprise-linux)
+- **Melhor distro Linux para cibersegurança**: [Best Linux Distro for Cybersecurity](https://labex.io/pt/lesson/best-linux-distro-for-cybersecurity)
 
 Estas não são respostas universais, mas são pontos de partida úteis quando você está comparando distros Linux por objetivo, em vez de apenas pela popularidade.
 
@@ -97,14 +97,14 @@ Estas não são respostas universais, mas são pontos de partida úteis quando v
 
 Algumas distros Linux são amplamente recomendadas porque resolvem bem diferentes problemas:
 
-- [Debian](https://labex.io/lesson/debian): estável, fundamental e amplamente respeitada
-- [Ubuntu](https://labex.io/lesson/ubuntu): amigável para iniciantes e amplamente adotada em sistemas desktop e servidores
-- [Fedora](https://labex.io/lesson/fedora): moderna, amigável para desenvolvedores e intimamente ligada ao ecossistema Red Hat
-- [Linux Mint](https://labex.io/lesson/linux-mint): focada em desktop e especialmente confortável para novos usuários
-- [Arch Linux](https://labex.io/lesson/arch-linux): lançamento contínuo com uma forte cultura "faça você mesmo"
-- [openSUSE](https://labex.io/lesson/opensuse): flexível, polida e conhecida pelo YaST e múltiplas opções de lançamento
-- [Gentoo](https://labex.io/lesson/gentoo): baseada em código-fonte e altamente personalizável
-- [Red Hat Enterprise Linux](https://labex.io/lesson/red-hat-enterprise-linux): focada em empresas com suporte comercial
+- [Debian](https://labex.io/pt/lesson/debian): estável, fundamental e amplamente respeitada
+- [Ubuntu](https://labex.io/pt/lesson/ubuntu): amigável para iniciantes e amplamente adotada em sistemas desktop e servidores
+- [Fedora](https://labex.io/pt/lesson/fedora): moderna, amigável para desenvolvedores e intimamente ligada ao ecossistema Red Hat
+- [Linux Mint](https://labex.io/pt/lesson/linux-mint): focada em desktop e especialmente confortável para novos usuários
+- [Arch Linux](https://labex.io/pt/lesson/arch-linux): lançamento contínuo com uma forte cultura "faça você mesmo"
+- [openSUSE](https://labex.io/pt/lesson/opensuse): flexível, polida e conhecida pelo YaST e múltiplas opções de lançamento
+- [Gentoo](https://labex.io/pt/lesson/gentoo): baseada em código-fonte e altamente personalizável
+- [Red Hat Enterprise Linux](https://labex.io/pt/lesson/red-hat-enterprise-linux): focada em empresas com suporte comercial
 
 ## Debian, Ubuntu, Fedora e outras opções
 
@@ -134,9 +134,9 @@ Depois de entender uma distro Linux, mudar para outra torna-se muito mais fácil
 
 Para continuar aprendendo após comparar as distros Linux, recomendamos estes cursos do LabEx:
 
-1. **[Quick Start with Linux](https://labex.io/courses/quick-start-with-linux)** - Construa uma base prática nos fundamentos do Linux antes de se comprometer com uma distro.
-2. **[Linux for Noobs](https://labex.io/courses/linux-for-noobs)** - Siga uma introdução amigável para iniciantes aos conceitos e fluxos de trabalho do Linux.
-3. **[Linux Commands Practice Online](https://labex.io/courses/linux-basic-commands-practice-online)** - Fortaleça as habilidades de linha de comando que são transferíveis para a maioria das distribuições Linux.
+1. **[Quick Start with Linux](https://labex.io/pt/courses/quick-start-with-linux)** - Construa uma base prática nos fundamentos do Linux antes de se comprometer com uma distro.
+2. **[Linux for Noobs](https://labex.io/pt/courses/linux-for-noobs)** - Siga uma introdução amigável para iniciantes aos conceitos e fluxos de trabalho do Linux.
+3. **[Linux Commands Practice Online](https://labex.io/pt/courses/linux-basic-commands-practice-online)** - Fortaleça as habilidades de linha de comando que são transferíveis para a maioria das distribuições Linux.
 
 ## Resumo
 

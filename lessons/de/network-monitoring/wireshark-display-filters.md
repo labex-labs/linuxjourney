@@ -59,7 +59,7 @@ Ein leeres Ergebnis bedeutet, dass der Filter in der untersuchten Datei keine pa
 ::option[Dieser Filter hat in diesem Mitschnitt keine DNS-Pakete angezeigt.]{#wireshark-display-filters-empty-capture-view-c .correct explanation="Diese Aussage bleibt innerhalb dessen, was du geprüft hast."}
 :::
 
-Um einen weiteren Mitschnitt in einer Browserübung zu untersuchen, probiere die Übung zu Anzeigefiltern in [Wireshark für Einsteiger](https://labex.io/courses/quick-start-with-wireshark) aus.
+Um einen weiteren Mitschnitt in einer Browserübung zu untersuchen, probiere die Übung zu Anzeigefiltern in [Wireshark für Einsteiger](https://labex.io/de/courses/quick-start-with-wireshark) aus.
 
 ## Zusammenfassung
 

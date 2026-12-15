@@ -79,7 +79,7 @@ Docker 会打印容器 ID，也就是刚启动的容器的一串标识符。下�
 ::option[另外启动一个名为 demo 的容器。]{#docker-run-command-second-new .correct explanation="Docker 会用这个镜像创建一个新容器，并将它命名为 demo。"}
 :::
 
-想亲手启动容器并观察输出，可以试试 [你的第一个 Docker 实验](https://labex.io/labs/docker-your-first-docker-lab-92719)。
+想亲手启动容器并观察输出，可以试试 [你的第一个 Docker 实验](https://labex.io/zh/labs/docker-your-first-docker-lab-92719)。
 
 ## 总结
 

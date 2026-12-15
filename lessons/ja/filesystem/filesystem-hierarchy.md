@@ -96,7 +96,7 @@ $ ls -ld /*
 ::option[`/opt`]{#filesystem-hierarchy-opt explanation="/opt は追加アプリケーションのツリー用です。"}
 :::
 
-[Linux でファイルシステムを移動する](https://labex.io/labs/comptia-navigate-the-filesystem-in-linux-590971) でこれらのパスを調べ、[Linux でファイルとコマンドを探す](https://labex.io/labs/comptia-find-files-and-commands-in-linux-590834) で推測した場所に頼らない方法を練習できます。
+[Linux でファイルシステムを移動する](https://labex.io/ja/labs/comptia-navigate-the-filesystem-in-linux-590971) でこれらのパスを調べ、[Linux でファイルとコマンドを探す](https://labex.io/ja/labs/comptia-find-files-and-commands-in-linux-590834) で推測した場所に頼らない方法を練習できます。
 
 ## まとめ
 

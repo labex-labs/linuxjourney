@@ -65,7 +65,7 @@ Referenziere einen Commit über seine ID, denn mehrere Commits können dieselbe 
 ::option[Anhand der Commit-ID.]{#git-commits-identify-snapshot-b .correct explanation="Mit der ID kannst du einen bestimmten Eintrag eindeutig angeben."}
 :::
 
-Zum Vormerken und Erstellen von Commits im Browser-Terminal kannst du [Dein erstes Git-Lab](https://labex.io/tutorials/git-your-first-git-lab-92739) ausprobieren.
+Zum Vormerken und Erstellen von Commits im Browser-Terminal kannst du [Dein erstes Git-Lab](https://labex.io/de/tutorials/git-your-first-git-lab-92739) ausprobieren.
 
 ## Zusammenfassung
 

@@ -85,7 +85,7 @@ Lee la ABI documentada y el valor actual, identifica cómo debe hacerse persiste
 ::option[Porque la escritura puede invocar un control activo del kernel o de un controlador.]{#sysfs-live-control .correct explanation="Los atributos que permiten escrituras son interfaces activas y pueden modificar inmediatamente el comportamiento del dispositivo."}
 :::
 
-Utiliza [Explorar dispositivos de hardware en Linux](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861) para recorrer sysfs en modo de solo lectura y relacionarlo con nodos de dispositivo.
+Utiliza [Explorar dispositivos de hardware en Linux](https://labex.io/es/labs/comptia-explore-hardware-devices-in-linux-590861) para recorrer sysfs en modo de solo lectura y relacionarlo con nodos de dispositivo.
 
 ## Resumen
 

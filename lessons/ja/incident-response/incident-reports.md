@@ -66,7 +66,7 @@ meta_keywords: "インシデント報告, 引き継ぎ, インシデント対応
 ::option[ロールバック後にトップページの確認は成功しましたが、影響を受けたリクエストの総数はまだ分かりません。]{#incident-reports-final-application-a .correct explanation="検証済みの復旧結果と、現時点の記録では分からない件数を区別しています。"}
 :::
 
-パケットとホストの証拠を扱う練習の後、さらに時間をかけて取り組む演習として [SOC 基礎の総復習](https://labex.io/courses/project-soc-foundations-review)を参照してください。
+パケットとホストの証拠を扱う練習の後、さらに時間をかけて取り組む演習として [SOC 基礎の総復習](https://labex.io/ja/courses/project-soc-foundations-review)を参照してください。
 
 ## まとめ
 

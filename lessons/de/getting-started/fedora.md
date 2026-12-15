@@ -40,7 +40,7 @@ Außerdem ist Fedora für eine aufgeräumte Standardumgebung bekannt. Fedora Wor
 
 Fedora spielt im Red-Hat-Ökosystem eine wichtige Rolle. Neue Technologien und Änderungen erscheinen häufig zuerst in Fedora, und ein Teil dieser Arbeit beeinflusst später Red Hat Enterprise Linux. Diese Beziehung erklärt, warum Fedora aktueller wirkt, während RHEL konservativer und stärker auf Unternehmen ausgerichtet ist.
 
-Wenn du Fedora mit unternehmensorientierten Optionen vergleichen möchtest, sieh dir [Red Hat Enterprise Linux](https://labex.io/lesson/red-hat-enterprise-linux) an. Wenn du noch Distributionsfamilien vergleichst, bietet [Eine Linux-Distribution auswählen](https://labex.io/lesson/choosing-a-linux-distribution) einen breiteren Überblick.
+Wenn du Fedora mit unternehmensorientierten Optionen vergleichen möchtest, sieh dir [Red Hat Enterprise Linux](https://labex.io/de/lesson/red-hat-enterprise-linux) an. Wenn du noch Distributionsfamilien vergleichst, bietet [Eine Linux-Distribution auswählen](https://labex.io/de/lesson/choosing-a-linux-distribution) einen breiteren Überblick.
 
 :::single-choice{#explain-fedora-upstream-role} Was bedeutet Fedoras vorgelagerte Beziehung zu RHEL?
 
@@ -96,9 +96,9 @@ Für Nutzer, die eine moderne Linux-Distribution möchten und bereit sind, unter
 
 Um nach dieser Einführung in Fedora praktische Linux-Kenntnisse aufzubauen, empfehlen wir diese LabEx-Kurse:
 
-1. **[Schnellstart mit Linux](https://labex.io/courses/quick-start-with-linux)** - Behandle die Linux-Grundlagen, die für viele Distributionen gelten.
-2. **[Linux-Befehle online üben](https://labex.io/courses/linux-basic-commands-practice-online)** - Festige die Gewohnheiten auf der Befehlszeile, die bei der täglichen Arbeit mit Linux wichtig sind.
-3. **[Paketverwaltung mit RPM und DNF](https://labex.io/courses/rpm-and-dnf-package-management)** - Übe Konzepte der Paketverwaltung mit RPM und DNF.
+1. **[Schnellstart mit Linux](https://labex.io/de/courses/quick-start-with-linux)** - Behandle die Linux-Grundlagen, die für viele Distributionen gelten.
+2. **[Linux-Befehle online üben](https://labex.io/de/courses/linux-basic-commands-practice-online)** - Festige die Gewohnheiten auf der Befehlszeile, die bei der täglichen Arbeit mit Linux wichtig sind.
+3. **[Paketverwaltung mit RPM und DNF](https://labex.io/de/courses/rpm-and-dnf-package-management)** - Übe Konzepte der Paketverwaltung mit RPM und DNF.
 
 ## Zusammenfassung
 

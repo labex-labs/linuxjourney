@@ -60,7 +60,7 @@ Des jobs distincts peuvent tourner en même temps. Chaque job exécuté par GitH
 ::option[En définissant needs pour que le deuxième job attende le build.]{#ci-jobs-steps-runners-separate-jobs-b explanation="Needs règle l’ordre des jobs. Le fichier doit tout de même être transféré entre les runners."}
 :::
 
-Pour rédiger et exécuter un workflow dans un dépôt GitHub, essayez [GitHub Actions pour débutants](https://labex.io/courses/github-actions-for-beginners). Ce cours pratique nécessite un compte GitHub.
+Pour rédiger et exécuter un workflow dans un dépôt GitHub, essayez [GitHub Actions pour débutants](https://labex.io/fr/courses/github-actions-for-beginners). Ce cours pratique nécessite un compte GitHub.
 
 ## Résumé
 

@@ -89,7 +89,7 @@ $ sudo blkid /dev/VERIFIED-PARTITION
 ::option[커널의 `/dev` 디렉터리를 처음부터 만듭니다.]{#creating-filesystems-create-dev explanation="장치 노드 관리는 한 대상을 포맷하는 작업과 독립적입니다."}
 :::
 
-[리눅스 파티션과 파일 시스템 관리하기](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845)는 실습의 폐기 가능한 보조 디스크에서만 사용하십시오.
+[리눅스 파티션과 파일 시스템 관리하기](https://labex.io/ko/labs/comptia-manage-linux-partitions-and-filesystems-590845)는 실습의 폐기 가능한 보조 디스크에서만 사용하십시오.
 
 ## 요약
 

@@ -70,7 +70,7 @@ Setze einen Jobsteuerungsstopp gegebenenfalls mit `SIGCONT` fort. Ein Zombie kan
 
 Zustandscodes sind Beobachtungen und keine Diagnosen. Kombiniere sie mit verstrichener Zeit, CPU-Nutzung, Wartekanälen, Elternbeziehungen, Protokollen und wiederholten Stichproben. Eine Aufgabe kann ihren Zustand zwischen dem Augenblick, in dem der Kernel ihn meldet, und dem Augenblick, in dem du den Bildschirm liest, wechseln.
 
-Das Lab [Linux-Prozesse verwalten und überwachen](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) bietet eine sichere Umgebung zum Beobachten von Vordergrund-, schlafenden, angehaltenen und beendeten Aufgaben.
+Das Lab [Linux-Prozesse verwalten und überwachen](https://labex.io/de/labs/comptia-manage-and-monitor-linux-processes-590864) bietet eine sichere Umgebung zum Beobachten von Vordergrund-, schlafenden, angehaltenen und beendeten Aufgaben.
 
 ## Zusammenfassung
 

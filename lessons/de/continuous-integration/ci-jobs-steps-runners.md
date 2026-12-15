@@ -60,7 +60,7 @@ Verschiedene Jobs können gleichzeitig laufen. Jeder von GitHub gehostete Job er
 ::option[Needs setzen, damit der zweite Job auf den Build wartet.]{#ci-jobs-steps-runners-separate-jobs-b explanation="Needs legt die Reihenfolge fest. Die Build-Datei musst du trotzdem zwischen den Runnern übertragen."}
 :::
 
-Wenn du einen Workflow in einem GitHub-Repository schreiben und ausführen möchtest, probiere [GitHub Actions für Einsteiger](https://labex.io/courses/github-actions-for-beginners) aus. Für diesen Übungskurs brauchst du ein GitHub-Konto.
+Wenn du einen Workflow in einem GitHub-Repository schreiben und ausführen möchtest, probiere [GitHub Actions für Einsteiger](https://labex.io/de/courses/github-actions-for-beginners) aus. Für diesen Übungskurs brauchst du ein GitHub-Konto.
 
 ## Zusammenfassung
 

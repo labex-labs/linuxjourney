@@ -141,8 +141,8 @@ Conserva una copia de seguridad o escribe y comprueba un resultado separado cuan
 
 Para practicar la ordenación y el análisis de datos orientados a líneas, prueba estos laboratorios prácticos:
 
-1. **[Orden sort de Linux: ordenación de texto](https://labex.io/labs/linux-linux-sort-command-text-sorting-219196)** - Este laboratorio ofrece una introducción directa a `sort` para practicar distintas formas de ordenar líneas de archivos de texto, incluidos los órdenes ascendente y descendente.
-2. **[Recuento de palabras y ordenación](https://labex.io/labs/linux-word-count-and-sorting-388125)** - En este desafío aplicarás tus conocimientos de ordenación junto con el recuento de palabras para analizar datos de texto, encontrar patrones frecuentes y ordenar datos de manera eficiente.
+1. **[Orden sort de Linux: ordenación de texto](https://labex.io/es/labs/linux-linux-sort-command-text-sorting-219196)** - Este laboratorio ofrece una introducción directa a `sort` para practicar distintas formas de ordenar líneas de archivos de texto, incluidos los órdenes ascendente y descendente.
+2. **[Recuento de palabras y ordenación](https://labex.io/es/labs/linux-word-count-and-sorting-388125)** - En este desafío aplicarás tus conocimientos de ordenación junto con el recuento de palabras para analizar datos de texto, encontrar patrones frecuentes y ordenar datos de manera eficiente.
 
 ## Resumen
 

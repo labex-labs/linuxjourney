@@ -59,7 +59,7 @@ shell 中的引号会把整个表达式保留为一个参数。可以在显示�
 ::option[这个过滤器没有从这份抓包中显示出 DNS 数据包。]{#wireshark-display-filters-empty-capture-view-c .correct explanation="这项说法没有超出你实际查看的证据范围。"}
 :::
 
-要在浏览器实验环境里查看另一份抓包，可以试试 [Wireshark 入门](https://labex.io/courses/quick-start-with-wireshark)里的显示过滤器练习。
+要在浏览器实验环境里查看另一份抓包，可以试试 [Wireshark 入门](https://labex.io/zh/courses/quick-start-with-wireshark)里的显示过滤器练习。
 
 ## 总结
 

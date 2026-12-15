@@ -83,7 +83,7 @@ Outras visualizações incluem `df -T` para contabilizar o espaço montado, `lsb
 ::option[`cat /proc/filesystems | sort --unique`]{#filesystem-types-rm-proc explanation="Isso informa os tipos de sistemas de arquivos suportados pelo kernel, não as origens e opções efetivas das montagens."}
 :::
 
-Use o laboratório [Gerenciamento de Partições e Sistemas de Arquivos Linux](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845) em um armazenamento descartável para comparar tipos, opções de montagem e visualizações de descoberta.
+Use o laboratório [Gerenciamento de Partições e Sistemas de Arquivos Linux](https://labex.io/pt/labs/comptia-manage-linux-partitions-and-filesystems-590845) em um armazenamento descartável para comparar tipos, opções de montagem e visualizações de descoberta.
 
 ## Resumo
 

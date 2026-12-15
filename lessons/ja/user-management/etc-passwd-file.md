@@ -104,8 +104,8 @@ root:x:0:0:root:/root:/bin/bash
 
 管理された環境でユーザーとグループのレコードを練習するには、次のハンズオンラボを利用できます。
 
-1. **[useradd、usermod、userdel で Linux ユーザーアカウントを管理する](https://labex.io/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** - 新規アカウントの作成と保護から変更、削除まで、ユーザー管理のライフサイクル全体を練習します。
-2. **[groupadd、usermod、groupdel で Linux グループを管理する](https://labex.io/labs/comptia-manage-linux-groups-with-groupadd-usermod-and-groupdel-590836)** - 新規グループの作成やユーザー所属の変更など、グループ管理の主要なコマンドラインユーティリティーを実践します。
+1. **[useradd、usermod、userdel で Linux ユーザーアカウントを管理する](https://labex.io/ja/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** - 新規アカウントの作成と保護から変更、削除まで、ユーザー管理のライフサイクル全体を練習します。
+2. **[groupadd、usermod、groupdel で Linux グループを管理する](https://labex.io/ja/labs/comptia-manage-linux-groups-with-groupadd-usermod-and-groupdel-590836)** - 新規グループの作成やユーザー所属の変更など、グループ管理の主要なコマンドラインユーティリティーを実践します。
 
 ## まとめ
 

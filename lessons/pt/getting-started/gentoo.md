@@ -70,7 +70,7 @@ Para usuários que valorizam esse nível de controle, o Gentoo pode ser profunda
 
 ## Quem deve usar o Gentoo?
 
-O Gentoo é mais adequado para usuários avançados e aprendizes dedicados que gostam de configuração detalhada e não se importam em gastar mais tempo na instalação e manutenção. Se você deseja um ponto de partida mais suave, uma distribuição como [Ubuntu](https://labex.io/lesson/ubuntu) ou [Linux Mint](https://labex.io/lesson/linux-mint) geralmente é mais fácil. Se você deseja uma distribuição prática com menos compilação, o [Arch Linux](https://labex.io/lesson/arch-linux) pode ser uma opção mais próxima.
+O Gentoo é mais adequado para usuários avançados e aprendizes dedicados que gostam de configuração detalhada e não se importam em gastar mais tempo na instalação e manutenção. Se você deseja um ponto de partida mais suave, uma distribuição como [Ubuntu](https://labex.io/pt/lesson/ubuntu) ou [Linux Mint](https://labex.io/pt/lesson/linux-mint) geralmente é mais fácil. Se você deseja uma distribuição prática com menos compilação, o [Arch Linux](https://labex.io/pt/lesson/arch-linux) pode ser uma opção mais próxima.
 
 ## Leitura adicional
 
@@ -81,9 +81,9 @@ O Gentoo é mais adequado para usuários avançados e aprendizes dedicados que g
 
 Para se preparar para o trabalho técnico mais profundo que o Gentoo frequentemente envolve, recomendamos estes cursos do LabEx:
 
-1. **[Prática de Comandos Linux Online](https://labex.io/courses/linux-basic-commands-practice-online)** - Fortaleça os hábitos de linha de comando que importam em um ambiente Linux prático.
-2. **[Fundamentos de Shell Scripting](https://labex.io/courses/shell-scripting-fundamentals)** - Construa mais controle sobre seu ambiente através da automação via shell.
-3. **[Torne-se um Administrador de Sistemas Júnior](https://labex.io/courses/become-a-junior-system-administrator)** - Desenvolva uma base mais ampla de administração Linux.
+1. **[Prática de Comandos Linux Online](https://labex.io/pt/courses/linux-basic-commands-practice-online)** - Fortaleça os hábitos de linha de comando que importam em um ambiente Linux prático.
+2. **[Fundamentos de Shell Scripting](https://labex.io/pt/courses/shell-scripting-fundamentals)** - Construa mais controle sobre seu ambiente através da automação via shell.
+3. **[Torne-se um Administrador de Sistemas Júnior](https://labex.io/pt/courses/become-a-junior-system-administrator)** - Desenvolva uma base mais ampla de administração Linux.
 
 ## Resumo
 

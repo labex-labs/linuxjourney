@@ -73,7 +73,7 @@ meta_keywords: "리눅스 소프트웨어 배포, 패키지 관리자, .deb, .rp
 ::option[모든 배포판의 패키지를 서로 바꾸어 사용할 수 있게 됩니다.]{#software-distribution-universal-compatibility explanation="네이티브 패키지는 여전히 형식, 릴리스, 아키텍처 및 의존성 환경에 종속됩니다."}
 :::
 
-[RPM으로 패키지 관리하기](https://labex.io/labs/rhel-managing-packages-with-rpm-in-linux-590868) 실습에서 패키지 메타데이터와 무결성을 살펴보거나, [소스 코드에서 소프트웨어 빌드하기](https://labex.io/labs/comptia-build-software-from-source-code-in-linux-590853) 실습에서 소스 기반 작업 흐름과 관리형 패키지를 비교해 보십시오.
+[RPM으로 패키지 관리하기](https://labex.io/ko/labs/rhel-managing-packages-with-rpm-in-linux-590868) 실습에서 패키지 메타데이터와 무결성을 살펴보거나, [소스 코드에서 소프트웨어 빌드하기](https://labex.io/ko/labs/comptia-build-software-from-source-code-in-linux-590853) 실습에서 소스 기반 작업 흐름과 관리형 패키지를 비교해 보십시오.
 
 ## 요약
 

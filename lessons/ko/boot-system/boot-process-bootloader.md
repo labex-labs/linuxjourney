@@ -88,7 +88,7 @@ GRUB은 일반적으로 권한이 있는 콘솔 사용자가 메뉴에 표시된
 ::option[나중에 재생성하면 수동 변경이 덮어써질 수 있기 때문입니다.]{#bootloader-regeneration-overwrites .correct explanation="영구 설정은 일반적으로 배포판의 설정 원본과 생성 작업 흐름에 둡니다."}
 :::
 
-[GRUB2 부팅 메뉴 사용자 지정하기](https://labex.io/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859)는 복구 가능한 실습 환경에서만 사용하십시오.
+[GRUB2 부팅 메뉴 사용자 지정하기](https://labex.io/ko/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859)는 복구 가능한 실습 환경에서만 사용하십시오.
 
 ## 요약
 

@@ -61,7 +61,7 @@ $ grep -F 'request=r17 ' requests.log
 ::option[データベースの特定のディスクが故障しました。]{#service-logs-evidence-limit-b explanation="記録にはディスクに関する観測結果がありません。"}
 :::
 
-Linux ホストでサービスの記録を検索する練習には、[インシデント対応のためのログ分析](https://labex.io/labs/linux-monitoring-and-incident-response-log-analysis-594586)を試してください。
+Linux ホストでサービスの記録を検索する練習には、[インシデント対応のためのログ分析](https://labex.io/ja/labs/linux-monitoring-and-incident-response-log-analysis-594586)を試してください。
 
 ## まとめ
 

@@ -65,7 +65,7 @@ Usa el identificador para referirte a un commit concreto, ya que varios commits 
 ::option[Por el identificador del commit.]{#git-commits-identify-snapshot-b .correct explanation="Cada identificador permite referirse a una entrada concreta."}
 :::
 
-Para practicar la preparación de archivos y la creación de commits en una terminal del navegador, prueba [Tu primer laboratorio de Git](https://labex.io/tutorials/git-your-first-git-lab-92739).
+Para practicar la preparación de archivos y la creación de commits en una terminal del navegador, prueba [Tu primer laboratorio de Git](https://labex.io/es/tutorials/git-your-first-git-lab-92739).
 
 ## Resumen
 

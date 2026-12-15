@@ -66,7 +66,7 @@ Puede que el informe deba recoger tanto una comprobación de recuperación como 
 ::option[La comprobación de la página de inicio salió bien tras la reversión y aún se desconoce el total de peticiones afectadas.]{#incident-reports-final-application-a .correct explanation="El informe distingue entre la comprobación de recuperación y el recuento que los registros disponibles no permiten obtener."}
 :::
 
-Si quieres un ejercicio más largo después de trabajar con pruebas de paquetes y de equipos, consulta [Repaso de los fundamentos de SOC](https://labex.io/courses/project-soc-foundations-review).
+Si quieres un ejercicio más largo después de trabajar con pruebas de paquetes y de equipos, consulta [Repaso de los fundamentos de SOC](https://labex.io/es/courses/project-soc-foundations-review).
 
 ## Resumen
 

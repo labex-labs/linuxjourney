@@ -93,7 +93,7 @@ RPM:    $ rpm -qa
 ::option[`dpkg-deb --contents`]{#package-install-tools-deb-contents explanation="これは Debian アーカイブファイルのペイロードを調べるもので、RPM のインストール済みデータベースではありません。"}
 :::
 
-[RPM でパッケージを管理する](https://labex.io/labs/rhel-managing-packages-with-rpm-in-linux-590868)で、隔離されたシステム上のアーカイブ問い合わせと整合性検査を練習してください。
+[RPM でパッケージを管理する](https://labex.io/ja/labs/rhel-managing-packages-with-rpm-in-linux-590868)で、隔離されたシステム上のアーカイブ問い合わせと整合性検査を練習してください。
 
 ## まとめ
 

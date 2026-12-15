@@ -99,7 +99,7 @@ Bevorzuge einen dieser kontrollierten Ansätze:
 ::option[Die Kompilierung zu überspringen und stattdessen unbekannte Binärdateien herunterzuladen.]{#compile-source-code-destdir-download explanation="Staging wird nach einem Build angewendet und ersetzt keinen externen Binärdownload."}
 :::
 
-Nutze [Software unter Linux aus Quellcode bauen](https://labex.io/labs/comptia-build-software-from-source-code-in-linux-590853) in einer entbehrlichen Umgebung, um den Arbeitsablauf zu üben, ohne experimentelle Dateien in ein Produktivsystem zu mischen.
+Nutze [Software unter Linux aus Quellcode bauen](https://labex.io/de/labs/comptia-build-software-from-source-code-in-linux-590853) in einer entbehrlichen Umgebung, um den Arbeitsablauf zu üben, ohne experimentelle Dateien in ein Produktivsystem zu mischen.
 
 ## Zusammenfassung
 

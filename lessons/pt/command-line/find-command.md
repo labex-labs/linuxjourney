@@ -127,8 +127,8 @@ Mensagens de permissão negada normalmente indicam que a conta atual não conseg
 
 Para praticar a criação de expressões de pesquisa, experimente estes laboratórios:
 
-1. **[Comando find do Linux: Pesquisa de Arquivos](https://labex.io/labs/linux-linux-find-command-file-searching-219191)** — Este laboratório apresenta o comando `find`, uma ferramenta versátil para pesquisar e localizar arquivos e diretórios com base em vários critérios. Você praticará o uso de `find` para localizar arquivos específicos.
-2. **[Descoberta de Recursos Críticos do Sistema](https://labex.io/labs/linux-discover-critical-system-resources-388032)** — Aprenda comandos essenciais para localizar arquivos e executáveis, inclusive `find`, e pratique a navegação eficiente pelo sistema de arquivos.
+1. **[Comando find do Linux: Pesquisa de Arquivos](https://labex.io/pt/labs/linux-linux-find-command-file-searching-219191)** — Este laboratório apresenta o comando `find`, uma ferramenta versátil para pesquisar e localizar arquivos e diretórios com base em vários critérios. Você praticará o uso de `find` para localizar arquivos específicos.
+2. **[Descoberta de Recursos Críticos do Sistema](https://labex.io/pt/labs/linux-discover-critical-system-resources-388032)** — Aprenda comandos essenciais para localizar arquivos e executáveis, inclusive `find`, e pratique a navegação eficiente pelo sistema de arquivos.
 
 ## Resumo
 

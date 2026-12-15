@@ -126,9 +126,9 @@ Otras opciones controlan el formato. Por ejemplo, `-w 3` establece la anchura de
 
 Para practicar el recuento y la numeración de texto, prueba estos laboratorios prácticos:
 
-1. **[Orden wc de Linux: recuento de texto](https://labex.io/labs/linux-linux-wc-command-text-counting-219200)** - Practica cómo contar palabras, líneas y caracteres en archivos de texto con `wc`.
-2. **[Orden nl de Linux: numeración de líneas](https://labex.io/labs/linux-linux-nl-command-line-numbering-210988)** - Aprende a numerar líneas de archivos de texto con `nl`.
-3. **[Recuento de palabras y ordenación](https://labex.io/labs/linux-word-count-and-sorting-388125)** - Aplica tus conocimientos de `wc` para contar líneas, palabras y caracteres, y combínalo con la ordenación en tareas prácticas de análisis de texto.
+1. **[Orden wc de Linux: recuento de texto](https://labex.io/es/labs/linux-linux-wc-command-text-counting-219200)** - Practica cómo contar palabras, líneas y caracteres en archivos de texto con `wc`.
+2. **[Orden nl de Linux: numeración de líneas](https://labex.io/es/labs/linux-linux-nl-command-line-numbering-210988)** - Aprende a numerar líneas de archivos de texto con `nl`.
+3. **[Recuento de palabras y ordenación](https://labex.io/es/labs/linux-word-count-and-sorting-388125)** - Aplica tus conocimientos de `wc` para contar líneas, palabras y caracteres, y combínalo con la ordenación en tareas prácticas de análisis de texto.
 
 ## Resumen
 

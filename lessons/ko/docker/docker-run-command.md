@@ -79,7 +79,7 @@ Docker는 시작한 컨테이너를 식별하는 긴 컨테이너 ID를 출력�
 ::option[demo라는 별도의 컨테이너를 시작한다.]{#docker-run-command-second-new .correct explanation="Docker는 이 이미지로 새 컨테이너를 만들고 demo라는 이름을 지정합니다."}
 :::
 
-컨테이너를 직접 시작하고 출력을 확인하려면 [첫 Docker 실습](https://labex.io/labs/docker-your-first-docker-lab-92719)을 이용해 보세요.
+컨테이너를 직접 시작하고 출력을 확인하려면 [첫 Docker 실습](https://labex.io/ko/labs/docker-your-first-docker-lab-92719)을 이용해 보세요.
 
 ## 요약
 

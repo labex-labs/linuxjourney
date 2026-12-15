@@ -110,7 +110,7 @@ Las lecciones siguientes presentan las búsquedas, la navegación, la inserción
 
 Para practicar cómo abrir, editar y guardar con Vim, prueba este laboratorio práctico:
 
-1. **[Editar archivos de texto en Linux con Vim y Nano](https://labex.io/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** - Practica la creación y edición de archivos, el guardado y la navegación con Vim y Nano en un entorno Linux real.
+1. **[Editar archivos de texto en Linux con Vim y Nano](https://labex.io/es/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** - Practica la creación y edición de archivos, el guardado y la navegación con Vim y Nano en un entorno Linux real.
 
 ## Resumen
 

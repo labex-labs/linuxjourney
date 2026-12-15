@@ -112,7 +112,7 @@ El historial de deshacer se aplica a cambios del búfer, no a simples movimiento
 
 Para practicar operadores, movimientos y recuperación sobre texto desechable, prueba este laboratorio práctico:
 
-1. **[Editar archivos de texto en Linux con Vim y Nano](https://labex.io/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** - Practica la creación y edición de archivos, el guardado y la navegación con vi/vim y nano, aplicando eliminaciones, cambios, copias e inserciones de texto.
+1. **[Editar archivos de texto en Linux con Vim y Nano](https://labex.io/es/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** - Practica la creación y edición de archivos, el guardado y la navegación con vi/vim y nano, aplicando eliminaciones, cambios, copias e inserciones de texto.
 
 ## Resumen
 

@@ -113,7 +113,7 @@ $ sudo dnf upgrade
 ::option[リポジトリメタデータ専用の圧縮器。]{#package-management-systems-yum-compressor explanation="YUM と DNF はパッケージ管理インターフェースであり、単独の圧縮形式ではありません。"}
 :::
 
-[パッケージをインストール・削除する](https://labex.io/labs/linux-installing-and-removing-packages-385380)で APT を練習し、[YUM でパッケージを照会・更新する](https://labex.io/labs/rhel-query-and-update-packages-with-yum-in-linux-590869)で DNF／YUM 系の概念を学んでください。
+[パッケージをインストール・削除する](https://labex.io/ja/labs/linux-installing-and-removing-packages-385380)で APT を練習し、[YUM でパッケージを照会・更新する](https://labex.io/ja/labs/rhel-query-and-update-packages-with-yum-in-linux-590869)で DNF／YUM 系の概念を学んでください。
 
 ## まとめ
 

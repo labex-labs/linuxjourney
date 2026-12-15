@@ -93,7 +93,7 @@ Bevorzuge für gezielte Prüfungen einen bestimmten Paketnamen und ein maschinen
 ::option[`dpkg-deb --contents`]{#package-install-tools-deb-contents explanation="Dies prüft den Nutzinhalt einer Debian-Archivdatei und nicht die installierte RPM-Datenbank."}
 :::
 
-Nutze [Pakete mit RPM verwalten](https://labex.io/labs/rhel-managing-packages-with-rpm-in-linux-590868), um Archivabfragen und Integritätsprüfungen auf einem isolierten System zu üben.
+Nutze [Pakete mit RPM verwalten](https://labex.io/de/labs/rhel-managing-packages-with-rpm-in-linux-590868), um Archivabfragen und Integritätsprüfungen auf einem isolierten System zu üben.
 
 ## Zusammenfassung
 

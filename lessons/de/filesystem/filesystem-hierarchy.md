@@ -96,7 +96,7 @@ Dies sind Konventionen und keine Berechtigungsgewährungen. Das Einhängen eines
 ::option[`/opt`]{#filesystem-hierarchy-opt explanation="`/opt` enthält optionale zusätzliche Anwendungsbäume."}
 :::
 
-Nutze das Lab [Im Linux-Dateisystem navigieren](https://labex.io/labs/comptia-navigate-the-filesystem-in-linux-590971), um diese Pfade zu untersuchen, und [Dateien und Befehle unter Linux finden](https://labex.io/labs/comptia-find-files-and-commands-in-linux-590834), damit du dich nicht auf geratene Speicherorte verlässt.
+Nutze das Lab [Im Linux-Dateisystem navigieren](https://labex.io/de/labs/comptia-navigate-the-filesystem-in-linux-590971), um diese Pfade zu untersuchen, und [Dateien und Befehle unter Linux finden](https://labex.io/de/labs/comptia-find-files-and-commands-in-linux-590834), damit du dich nicht auf geratene Speicherorte verlässt.
 
 ## Zusammenfassung
 

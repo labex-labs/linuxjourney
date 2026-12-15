@@ -76,7 +76,7 @@ Cuando un proceso termina, el kernel libera la mayoría de sus recursos privados
 ::option[El kernel ha bloqueado permanentemente su archivo ejecutable.]{#process-details-zombie-file-lock explanation="El estado zombi se refiere a la contabilidad de salida entre padre e hijo, no a un bloqueo permanente del ejecutable."}
 :::
 
-Usa el laboratorio [Gestionar y supervisar procesos de Linux](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) para iniciar varias instancias y comparar sus PID y estados. El laboratorio [Orden top de Linux](https://labex.io/labs/linux-linux-top-command-real-time-system-monitoring-388500) ofrece una vista cambiante de métricas de planificación y recursos.
+Usa el laboratorio [Gestionar y supervisar procesos de Linux](https://labex.io/es/labs/comptia-manage-and-monitor-linux-processes-590864) para iniciar varias instancias y comparar sus PID y estados. El laboratorio [Orden top de Linux](https://labex.io/es/labs/linux-linux-top-command-real-time-system-monitoring-388500) ofrece una vista cambiante de métricas de planificación y recursos.
 
 ## Resumen
 

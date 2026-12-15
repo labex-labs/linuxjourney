@@ -61,7 +61,7 @@ El tiempo de espera agotado indica dónde se observó el fallo de esta petición
 ::option[Falló un disco concreto de la base de datos.]{#service-logs-evidence-limit-b explanation="Ningún registro contiene datos sobre discos."}
 :::
 
-Para practicar la consulta de registros de servicio en un equipo Linux, prueba [Analizar registros para responder a incidentes](https://labex.io/labs/linux-monitoring-and-incident-response-log-analysis-594586).
+Para practicar la consulta de registros de servicio en un equipo Linux, prueba [Analizar registros para responder a incidentes](https://labex.io/es/labs/linux-monitoring-and-incident-response-log-analysis-594586).
 
 ## Resumen
 

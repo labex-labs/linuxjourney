@@ -64,7 +64,7 @@ PID 1에 도달했다고 해서 시스템이 완전히 준비되었다는 뜻은
 ::option[PID 1 init 프로그램을 실행합니다.]{#boot-overview-pid-one .correct explanation="루트 설정 후 첫 사용자 공간 프로세스가 설정된 시스템 상태에 필요한 서비스를 시작하거나 감독합니다."}
 :::
 
-[GRUB2 부팅 메뉴 사용자 지정하기](https://labex.io/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859) 실습은 로더 설정 경로 하나를 보여 줍니다. 복구 가능한 실습 시스템에서만 변경을 적용하십시오.
+[GRUB2 부팅 메뉴 사용자 지정하기](https://labex.io/ko/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859) 실습은 로더 설정 경로 하나를 보여 줍니다. 복구 가능한 실습 시스템에서만 변경을 적용하십시오.
 
 ## 요약
 

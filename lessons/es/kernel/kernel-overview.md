@@ -73,7 +73,7 @@ Al diagnosticar un problema, pregunta qué capa es responsable del comportamient
 ::option[Un archivo de paquete que contiene un controlador de dispositivo.]{#kernel-overview-package-archive explanation="Los paquetes pueden proporcionar software, pero una llamada al sistema es una interfaz de ejecución."}
 :::
 
-Utiliza [Gestionar módulos del kernel en Linux](https://labex.io/labs/comptia-manage-kernel-modules-in-linux-590865) para observar una parte modular del kernel en un entorno controlado.
+Utiliza [Gestionar módulos del kernel en Linux](https://labex.io/es/labs/comptia-manage-kernel-modules-in-linux-590865) para observar una parte modular del kernel en un entorno controlado.
 
 ## Resumen
 

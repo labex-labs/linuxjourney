@@ -60,7 +60,7 @@ jobs:
 ::option[设置 needs，让后续作业等构建完成。]{#ci-jobs-steps-runners-separate-jobs-b explanation="needs 能安排顺序。构建文件仍需要在运行器之间另行传递。"}
 :::
 
-想在 GitHub 仓库里编写和运行工作流，可以跟着 [GitHub Actions 入门](https://labex.io/courses/github-actions-for-beginners) 练习。这个实验课程需要 GitHub 账户。
+想在 GitHub 仓库里编写和运行工作流，可以跟着 [GitHub Actions 入门](https://labex.io/zh/courses/github-actions-for-beginners) 练习。这个实验课程需要 GitHub 账户。
 
 ## 总结
 

@@ -62,9 +62,9 @@ _Linus Torvalds em 2018. Foto de [Lf Asia](https://commons.wikimedia.org/wiki/Fi
 
 Para continuar sua **jornada Linux**, experimente estes laboratórios práticos para treinar comandos fundamentais e ganhar confiança no ambiente de linha de comando.
 
-1. **[Introdução ao Linux](https://labex.io/labs/linux-getting-started-with-linux-446315)** - Comece sua jornada no Linux aprendendo comandos essenciais do terminal, como `echo`, `date` e cálculos básicos. Ideal para iniciantes.
-2. **[Seu Primeiro Laboratório Linux](https://labex.io/labs/linux-your-first-linux-lab-270253)** - Este laboratório introdutório apresenta o clássico programa "Hello, World!" no Linux e ensina alguns comandos fundamentais.
-3. **[Crie uma Saudação de Terminal Personalizada](https://labex.io/labs/linux-create-personalized-terminal-greeting-446322)** - Um desafio rápido e divertido para usar comandos básicos do terminal Linux e criar uma mensagem de boas-vindas.
+1. **[Introdução ao Linux](https://labex.io/pt/labs/linux-getting-started-with-linux-446315)** - Comece sua jornada no Linux aprendendo comandos essenciais do terminal, como `echo`, `date` e cálculos básicos. Ideal para iniciantes.
+2. **[Seu Primeiro Laboratório Linux](https://labex.io/pt/labs/linux-your-first-linux-lab-270253)** - Este laboratório introdutório apresenta o clássico programa "Hello, World!" no Linux e ensina alguns comandos fundamentais.
+3. **[Crie uma Saudação de Terminal Personalizada](https://labex.io/pt/labs/linux-create-personalized-terminal-greeting-446322)** - Um desafio rápido e divertido para usar comandos básicos do terminal Linux e criar uma mensagem de boas-vindas.
 
 ## Resumo
 

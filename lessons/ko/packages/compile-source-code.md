@@ -99,7 +99,7 @@ $ make check
 ::option[컴파일을 건너뛰고 출처를 알 수 없는 바이너리를 대신 다운로드합니다.]{#compile-source-code-destdir-download explanation="스테이징은 빌드 후에 적용되며 외부 바이너리 다운로드를 대신하지 않습니다."}
 :::
 
-폐기 가능한 환경에서 [리눅스 소스 코드로 소프트웨어 빌드하기](https://labex.io/labs/comptia-build-software-from-source-code-in-linux-590853)를 실습해, 실험용 파일을 운영 시스템에 섞지 않고 작업 흐름을 익혀 보십시오.
+폐기 가능한 환경에서 [리눅스 소스 코드로 소프트웨어 빌드하기](https://labex.io/ko/labs/comptia-build-software-from-source-code-in-linux-590853)를 실습해, 실험용 파일을 운영 시스템에 섞지 않고 작업 흐름을 익혀 보십시오.
 
 ## 요약
 

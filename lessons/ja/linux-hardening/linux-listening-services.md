@@ -53,7 +53,7 @@ IPv4 のローカルアドレスが `0.0.0.0:8091` なら、サービスはホ�
 ::option[許可されたリクエストをスタッフ用ネットワークから送ります。]{#linux-listening-services-verify-from-client-c .correct explanation="想定するアクセス経路を検証できます。"}
 :::
 
-Linux ホストで待ち受け中のサービスを調べる練習には、[Linux Security for DevSecOps](https://labex.io/courses/linux-security-for-devsecops)の「待ち受けサービスを監査する」から始めてください。
+Linux ホストで待ち受け中のサービスを調べる練習には、[Linux Security for DevSecOps](https://labex.io/ja/courses/linux-security-for-devsecops)の「待ち受けサービスを監査する」から始めてください。
 
 ## まとめ
 

@@ -99,7 +99,7 @@ CPU とメモリの消費が変化するプロセスを見つけられますが�
 ::option[`ls -l`]{#ps-command-ls-files explanation="ファイルシステムの項目を表示し、ライブプロセスモニターではありません。"}
 :::
 
-実践には [Linux プロセスの管理と監視](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) でスナップショットと対話型モニターを比較するか、[Linux `top` コマンド](https://labex.io/labs/linux-linux-top-command-real-time-system-monitoring-388500) で並べ替えと絞り込みを試してください。
+実践には [Linux プロセスの管理と監視](https://labex.io/ja/labs/comptia-manage-and-monitor-linux-processes-590864) でスナップショットと対話型モニターを比較するか、[Linux `top` コマンド](https://labex.io/ja/labs/linux-linux-top-command-real-time-system-monitoring-388500) で並べ替えと絞り込みを試してください。
 
 ## まとめ
 

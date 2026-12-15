@@ -33,7 +33,7 @@ RHEL は、組織へ安定した支援付きの本番プラットフォームを
 
 RHEL は Red Hat エコシステムと密接です。Fedora は多くの新技術が先に登場するコミュニティプロジェクトで、RHEL はより保守的なリリース方針の企業製品です。そのため Fedora は新しさを、RHEL は制御された安定性を感じさせます。
 
-比較には [Fedora](https://labex.io/lesson/fedora)、ディストロ系統の概要には [Linux ディストリビューションの選び方](https://labex.io/lesson/choosing-a-linux-distribution) を参照してください。
+比較には [Fedora](https://labex.io/ja/lesson/fedora)、ディストロ系統の概要には [Linux ディストリビューションの選び方](https://labex.io/ja/lesson/choosing-a-linux-distribution) を参照してください。
 
 :::single-choice{#compare-fedora-and-rhel} Red Hat エコシステムで、Fedora は RHEL とどう関係しますか？
 
@@ -77,9 +77,9 @@ RHEL は専門研修や認定とも密接です。RHCSA や RHCE は Linux 管�
 - [RHEL のライフサイクル](https://www.redhat.com/en/blog/understanding-red-hat-enterprise-linux-rhel-lifecycle)
 - [Red Hat 認定](https://www.redhat.com/en/services/certification)
 
-1. **[Red Hat System Administration（RH124）認定ラボ](https://labex.io/courses/red-hat-system-administration-rh124-labs)** - RHEL に焦点を当てた管理演習を始めます。
-2. **[RHCSA 認定試験の演習](https://labex.io/courses/rhcsa-certification-exam-practice-exercises)** - RHEL 管理に関連する実用技能を強化します。
-3. **[RPM と DNF のパッケージ管理](https://labex.io/courses/rpm-and-dnf-package-management)** - RPM と DNF の概念を練習します。
+1. **[Red Hat System Administration（RH124）認定ラボ](https://labex.io/ja/courses/red-hat-system-administration-rh124-labs)** - RHEL に焦点を当てた管理演習を始めます。
+2. **[RHCSA 認定試験の演習](https://labex.io/ja/courses/rhcsa-certification-exam-practice-exercises)** - RHEL 管理に関連する実用技能を強化します。
+3. **[RPM と DNF のパッケージ管理](https://labex.io/ja/courses/rpm-and-dnf-package-management)** - RPM と DNF の概念を練習します。
 
 ## まとめ
 

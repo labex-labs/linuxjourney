@@ -113,7 +113,7 @@ Normalmente, isso sinaliza o grupo de processos da tarefa, não apenas um membro
 ::option[`%1`]{#job-control-percent-one .correct explanation="O prefixo de porcentagem identifica uma especificação de tarefa do shell."}
 :::
 
-Pratique essas operações com comandos inofensivos, como `sleep`, no laboratório [Gerenciamento e Monitoramento de Processos Linux](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864).
+Pratique essas operações com comandos inofensivos, como `sleep`, no laboratório [Gerenciamento e Monitoramento de Processos Linux](https://labex.io/pt/labs/comptia-manage-and-monitor-linux-processes-590864).
 
 ## Resumo
 

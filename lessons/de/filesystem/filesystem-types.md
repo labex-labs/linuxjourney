@@ -83,7 +83,7 @@ Alternative Ansichten sind `df -T` für die Speicherbelegung eingehängter Datei
 ::option[`cat /proc/filesystems | sort --unique`]{#filesystem-types-rm-proc explanation="Dies meldet vom Kernel unterstützte Dateisystemtypen statt tatsächlicher Einhängequellen und -optionen."}
 :::
 
-Nutze das Lab [Linux-Partitionen und Dateisysteme verwalten](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845) auf entbehrlichem Speicher, um Typen, Einhängeoptionen und Erkennungsansichten zu vergleichen.
+Nutze das Lab [Linux-Partitionen und Dateisysteme verwalten](https://labex.io/de/labs/comptia-manage-linux-partitions-and-filesystems-590845) auf entbehrlichem Speicher, um Typen, Einhängeoptionen und Erkennungsansichten zu vergleichen.
 
 ## Zusammenfassung
 

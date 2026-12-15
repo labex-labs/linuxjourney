@@ -91,7 +91,7 @@ Não copie instruções obsoletas que desativem a verificação de assinaturas n
 ::option[Porque ele converte todos os pacotes nativos em arquivos de código-fonte.]{#package-repositories-convert-source explanation="Adicionar um repositório altera as fontes de pacotes disponíveis, não o formato fundamental dos pacotes existentes."}
 :::
 
-Pratique a instalação por repositórios em [Instalação de Software no Linux](https://labex.io/labs/linux-software-installation-on-linux-18005) ou compare o fluxo de trabalho da família Red Hat em [Consultar e Atualizar Pacotes com o YUM](https://labex.io/labs/rhel-query-and-update-packages-with-yum-in-linux-590869). Para consultar a sintaxe exata do APT, use o manual local `sources.list(5)`.
+Pratique a instalação por repositórios em [Instalação de Software no Linux](https://labex.io/pt/labs/linux-software-installation-on-linux-18005) ou compare o fluxo de trabalho da família Red Hat em [Consultar e Atualizar Pacotes com o YUM](https://labex.io/pt/labs/rhel-query-and-update-packages-with-yum-in-linux-590869). Para consultar a sintaxe exata do APT, use o manual local `sources.list(5)`.
 
 ## Resumo
 

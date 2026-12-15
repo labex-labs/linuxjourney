@@ -88,7 +88,7 @@ GRUB では、権限のあるコンソール利用者が、メニューに示さ
 ::option[後の再生成によって手動変更が上書きされるから。]{#bootloader-regeneration-overwrites .correct explanation="永続設定は通常、ディストリビューションの設定元と生成手順で管理します。"}
 :::
 
-[GRUB2 ブートメニューのカスタマイズ](https://labex.io/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859)は、復旧可能なラボ環境だけで利用してください。
+[GRUB2 ブートメニューのカスタマイズ](https://labex.io/ja/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859)は、復旧可能なラボ環境だけで利用してください。
 
 ## まとめ
 

@@ -100,7 +100,7 @@ Der Kernel muss die darin vorhandenen ausgelagerten Seiten an anderer Stelle unt
 ::option[Ein inaktiver Swap-Bereich muss unter `/swap` eingehängt bleiben.]{#swap-space-mounted-path explanation="Swap-Bereiche sind keine in Verzeichnissen eingehängten Dateisysteme."}
 :::
 
-Nutze das Lab [Eine Swap-Datei unter Linux erstellen und aktivieren](https://labex.io/labs/comptia-create-and-activate-a-swap-file-in-linux-590858), um Berechtigungen, Aktivierung und dauerhafte Konfiguration in einer kontrollierten Umgebung zu üben.
+Nutze das Lab [Eine Swap-Datei unter Linux erstellen und aktivieren](https://labex.io/de/labs/comptia-create-and-activate-a-swap-file-in-linux-590858), um Berechtigungen, Aktivierung und dauerhafte Konfiguration in einer kontrollierten Umgebung zu üben.
 
 ## Zusammenfassung
 

@@ -113,7 +113,7 @@ No edites sudoers con una redirección normal ni con un flujo de editor sin vali
 
 Para practicar la administración delegada en un entorno controlado, prueba este laboratorio práctico:
 
-1. **[Configurar cuentas de usuario y privilegios sudo en Linux](https://labex.io/labs/comptia-configure-user-accounts-and-sudo-privileges-in-linux-590856)** - Practica políticas de contraseñas, bloqueo y desbloqueo de cuentas, protección de root y concesión de permisos administrativos.
+1. **[Configurar cuentas de usuario y privilegios sudo en Linux](https://labex.io/es/labs/comptia-configure-user-accounts-and-sudo-privileges-in-linux-590856)** - Practica políticas de contraseñas, bloqueo y desbloqueo de cuentas, protección de root y concesión de permisos administrativos.
 
 ## Resumen
 

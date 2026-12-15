@@ -94,7 +94,7 @@ No exemplo, o trio do proprietário é `rwx`, enquanto os trios do grupo e dos o
 ::option[Leitura e execução.]{#file-permissions-group-read-execute .correct explanation="O trio do meio é `r-x`, que concede leitura e execução, mas não escrita."}
 :::
 
-Para reforçar esses conceitos em um ambiente isolado, experimente o laboratório [Usuários, Grupos e Permissões de Arquivos no Linux](https://labex.io/labs/linux-linux-user-group-and-file-permissions-18002). Ele oferece prática na leitura de modos e na alteração de propriedades e permissões.
+Para reforçar esses conceitos em um ambiente isolado, experimente o laboratório [Usuários, Grupos e Permissões de Arquivos no Linux](https://labex.io/pt/labs/linux-linux-user-group-and-file-permissions-18002). Ele oferece prática na leitura de modos e na alteração de propriedades e permissões.
 
 ## Resumo
 

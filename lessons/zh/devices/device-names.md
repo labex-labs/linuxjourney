@@ -95,7 +95,7 @@ Linux 还会创建不与物理磁盘一一对应的块设备：
 ::option[像读取 `/dev/null` 一样立即返回文件结束。]{#device-names-zero-eof explanation="/dev/zero 会持续产生字节，而读取 /dev/null 会返回文件结束。"}
 :::
 
-可通过[在 Linux 中探索硬件设备](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861)，在尝试分区操作前比较设备名称、持久链接和 `lsblk` 关系。
+可通过[在 Linux 中探索硬件设备](https://labex.io/zh/labs/comptia-explore-hardware-devices-in-linux-590861)，在尝试分区操作前比较设备名称、持久链接和 `lsblk` 关系。
 
 ## 总结
 

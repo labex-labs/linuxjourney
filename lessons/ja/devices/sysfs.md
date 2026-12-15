@@ -85,7 +85,7 @@ sysfs の属性には書き込み可能なものもあり、電源状態、ド�
 ::option[書き込みによって、稼働中のカーネルまたはドライバーの制御を呼び出せるから。]{#sysfs-live-control .correct explanation="書き込み可能属性は能動的なインターフェースであり、デバイスの動作を直ちに変更する場合があります。"}
 :::
 
-[Linux でハードウェアデバイスを調査する](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861)を利用して、sysfs を読み取り専用でたどり、デバイスノードと対応付けてください。
+[Linux でハードウェアデバイスを調査する](https://labex.io/ja/labs/comptia-explore-hardware-devices-in-linux-590861)を利用して、sysfs を読み取り専用でたどり、デバイスノードと対応付けてください。
 
 ## まとめ
 

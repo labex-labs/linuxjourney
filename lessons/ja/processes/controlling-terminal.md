@@ -79,7 +79,7 @@ $ ps -o pid,tty,stat,cmd
 ::option[プロセスがハングアップを処理・回避でき、独立して管理される場合もあるから。]{#controlling-terminal-hangup-handling .correct explanation="シグナル設定、シェル動作、マルチプレクサー、監督機能により、端末切断後も続行できます。"}
 :::
 
-[Linux プロセスの管理と監視](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) ラボでは、フォアグラウンド・バックグラウンドジョブと `TTY` フィールドを安全に比較できます。
+[Linux プロセスの管理と監視](https://labex.io/ja/labs/comptia-manage-and-monitor-linux-processes-590864) ラボでは、フォアグラウンド・バックグラウンドジョブと `TTY` フィールドを安全に比較できます。
 
 ## まとめ
 

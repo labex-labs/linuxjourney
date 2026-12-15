@@ -104,8 +104,8 @@ $ dmesg | less
 
 Para praticar paginação, pesquisa e leitura de textos do sistema, experimente estes laboratórios:
 
-1. **[Comando less do Linux: Paginação de Arquivos](https://labex.io/labs/linux-linux-less-command-file-paging-214301)** — Aprenda a usar `less` para visualizar e percorrer arquivos de texto com eficiência, incluindo pesquisa, números de linha e correspondência de padrões.
-2. **[Visualização de Arquivos de Log e Configuração no Linux](https://labex.io/labs/linux-viewing-log-and-configuration-files-in-linux-387914)** — Aprenda habilidades essenciais para visualizar e percorrer arquivos de texto, inclusive logs e configurações do sistema, usando comandos como `cat`, `more` e `less`.
+1. **[Comando less do Linux: Paginação de Arquivos](https://labex.io/pt/labs/linux-linux-less-command-file-paging-214301)** — Aprenda a usar `less` para visualizar e percorrer arquivos de texto com eficiência, incluindo pesquisa, números de linha e correspondência de padrões.
+2. **[Visualização de Arquivos de Log e Configuração no Linux](https://labex.io/pt/labs/linux-viewing-log-and-configuration-files-in-linux-387914)** — Aprenda habilidades essenciais para visualizar e percorrer arquivos de texto, inclusive logs e configurações do sistema, usando comandos como `cat`, `more` e `less`.
 
 ## Resumo
 

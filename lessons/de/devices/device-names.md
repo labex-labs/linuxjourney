@@ -95,7 +95,7 @@ Namen wie `/dev/null`, `/dev/zero` und `/dev/urandom` bezeichnen Kernel-Pseudoge
 ::option[Sofort das Dateiende, wie beim Lesen aus `/dev/null`.]{#device-names-zero-eof explanation="`/dev/zero` erzeugt fortlaufend Bytes, während Lesevorgänge auf `/dev/null` das Dateiende zurückgeben."}
 :::
 
-Nutze das Lab [Hardwaregeräte unter Linux erkunden](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861), um vor Partitionsarbeiten Namen, dauerhafte Links und `lsblk`-Beziehungen zu vergleichen.
+Nutze das Lab [Hardwaregeräte unter Linux erkunden](https://labex.io/de/labs/comptia-explore-hardware-devices-in-linux-590861), um vor Partitionsarbeiten Namen, dauerhafte Links und `lsblk`-Beziehungen zu vergleichen.
 
 ## Zusammenfassung
 

@@ -112,7 +112,7 @@ O histórico de desfazer se aplica a alterações no buffer, não apenas a movim
 
 Para praticar operadores, movimentos e recuperação em textos descartáveis, experimente este laboratório:
 
-1. **[Edição de Arquivos de Texto no Linux com Vim e Nano](https://labex.io/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** — Pratique a criação de arquivos, a edição de texto, o salvamento de arquivos e a navegação tanto com vi/vim quanto com nano. Este laboratório ajudará você a aplicar em situações reais conceitos como excluir, alterar, copiar e inserir texto.
+1. **[Edição de Arquivos de Texto no Linux com Vim e Nano](https://labex.io/pt/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** — Pratique a criação de arquivos, a edição de texto, o salvamento de arquivos e a navegação tanto com vi/vim quanto com nano. Este laboratório ajudará você a aplicar em situações reais conceitos como excluir, alterar, copiar e inserir texto.
 
 ## Resumo
 

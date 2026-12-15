@@ -157,8 +157,8 @@ removed directory 'old-project'
 
 Para praticar a remoção em um ambiente controlado, experimente estes laboratórios:
 
-1. **[Comando rm do Linux: Remoção de Arquivos](https://labex.io/labs/linux-linux-rm-command-file-removing-209741)** — Aprenda a usar `rm` para remover arquivos e diretórios, incluindo opções como `-r` e `-i`, e pratique uma exclusão segura e eficaz.
-2. **[Organização de Arquivos e Diretórios](https://labex.io/labs/linux-organizing-files-and-directories-387877)** — Pratique habilidades essenciais de gerenciamento de arquivos, inclusive o uso de `rm` para eliminar diretórios desnecessários, em um desafio prático.
+1. **[Comando rm do Linux: Remoção de Arquivos](https://labex.io/pt/labs/linux-linux-rm-command-file-removing-209741)** — Aprenda a usar `rm` para remover arquivos e diretórios, incluindo opções como `-r` e `-i`, e pratique uma exclusão segura e eficaz.
+2. **[Organização de Arquivos e Diretórios](https://labex.io/pt/labs/linux-organizing-files-and-directories-387877)** — Pratique habilidades essenciais de gerenciamento de arquivos, inclusive o uso de `rm` para eliminar diretórios desnecessários, em um desafio prático.
 
 ## Resumo
 

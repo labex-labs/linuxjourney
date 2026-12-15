@@ -102,7 +102,7 @@ SSD、フラッシュ変換層、シンプロビジョニングされたスト�
 ::option[プロセスが通常の終了経路へ到達したこと。]{#dd-command-normal-exit explanation="ステータス0はコマンドレベルでの正常終了を示しますが、選択対象の意味的な正しさまでは示しません。"}
 :::
 
-生のハードウェアを扱う前に、通常ファイルまたは破棄可能な仮想ディスクだけで練習してください。[Linux のパーティションとファイルシステムを管理する](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845)のパーティションとファイルシステムの概念が、重要な背景知識になります。
+生のハードウェアを扱う前に、通常ファイルまたは破棄可能な仮想ディスクだけで練習してください。[Linux のパーティションとファイルシステムを管理する](https://labex.io/ja/labs/comptia-manage-linux-partitions-and-filesystems-590845)のパーティションとファイルシステムの概念が、重要な背景知識になります。
 
 ## まとめ
 

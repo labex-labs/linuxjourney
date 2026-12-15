@@ -56,7 +56,7 @@ Comparez chaque différence à une modification approuvée et vérifiez le fonct
 ::option[Examiner le changement inexpliqué de site.conf.]{#file-integrity-baselines-update-timing-c .correct explanation="L’actualisation de la référence doit suivre l’examen de l’état actuel."}
 :::
 
-Pour créer et comparer une référence d’intégrité dans un environnement d’exercice, essayez [Surveiller l’intégrité des fichiers](https://labex.io/tutorials/linux-file-integrity-monitoring-fim-656122).
+Pour créer et comparer une référence d’intégrité dans un environnement d’exercice, essayez [Surveiller l’intégrité des fichiers](https://labex.io/fr/tutorials/linux-file-integrity-monitoring-fim-656122).
 
 ## Résumé
 

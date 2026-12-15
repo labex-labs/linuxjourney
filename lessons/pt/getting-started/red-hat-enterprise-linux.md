@@ -33,7 +33,7 @@ O RHEL é importante porque oferece às organizações uma plataforma estável e
 
 O RHEL está intimamente ligado ao ecossistema mais amplo da Red Hat. O Fedora é o projeto comunitário onde muitas novas tecnologias aparecem primeiro, enquanto o RHEL é o produto corporativo construído com uma filosofia de lançamento mais conservadora. Esse relacionamento ajuda a explicar por que o Fedora parece mais atual e o RHEL parece mais controlado.
 
-Se você deseja comparar os dois caminhos, veja [Fedora](https://labex.io/lesson/fedora). Para uma visão geral mais ampla das famílias de distribuições, veja [Escolhendo uma Distribuição Linux](https://labex.io/lesson/choosing-a-linux-distribution).
+Se você deseja comparar os dois caminhos, veja [Fedora](https://labex.io/pt/lesson/fedora). Para uma visão geral mais ampla das famílias de distribuições, veja [Escolhendo uma Distribuição Linux](https://labex.io/pt/lesson/choosing-a-linux-distribution).
 
 :::single-choice{#compare-fedora-and-rhel} Como o Fedora se relaciona ao RHEL no ecossistema Red Hat?
 
@@ -83,9 +83,9 @@ Se o seu objetivo é aprender Linux para operações corporativas, o RHEL é uma
 
 Para continuar aprendendo após esta introdução ao RHEL, recomendamos estes cursos do LabEx:
 
-1. **[Laboratórios de Certificação Red Hat System Administration (RH124)](https://labex.io/courses/red-hat-system-administration-rh124-labs)** - Comece com a prática de administração focada em RHEL.
-2. **[Exercícios Práticos para o Exame de Certificação RHCSA](https://labex.io/courses/rhcsa-certification-exam-practice-exercises)** - Reforce as habilidades práticas comumente associadas à administração RHEL.
-3. **[Gerenciamento de Pacotes RPM e DNF](https://labex.io/courses/rpm-and-dnf-package-management)** - Pratique as ferramentas de pacotes que são centrais para os sistemas RHEL.
+1. **[Laboratórios de Certificação Red Hat System Administration (RH124)](https://labex.io/pt/courses/red-hat-system-administration-rh124-labs)** - Comece com a prática de administração focada em RHEL.
+2. **[Exercícios Práticos para o Exame de Certificação RHCSA](https://labex.io/pt/courses/rhcsa-certification-exam-practice-exercises)** - Reforce as habilidades práticas comumente associadas à administração RHEL.
+3. **[Gerenciamento de Pacotes RPM e DNF](https://labex.io/pt/courses/rpm-and-dnf-package-management)** - Pratique as ferramentas de pacotes que são centrais para os sistemas RHEL.
 
 ## Resumo
 

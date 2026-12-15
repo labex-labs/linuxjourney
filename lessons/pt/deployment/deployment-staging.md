@@ -53,7 +53,7 @@ Confira o nome e o endereço do destino antes de implantar. Depois, use o mesmo 
 ::option[Testar em outro navegador após implantar.]{#deployment-staging-correct-target-b explanation="É preciso corrigir o destino antes de iniciar a mudança."}
 :::
 
-Para praticar CI/CD, veja [Implantação contínua em homologação](https://labex.io/tutorials/cd-deployment-to-staging-636593).
+Para praticar CI/CD, veja [Implantação contínua em homologação](https://labex.io/pt/tutorials/cd-deployment-to-staging-636593).
 
 ## Resumo
 

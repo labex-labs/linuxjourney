@@ -71,7 +71,7 @@ ELF 기반 리눅스 시스템에서 실행 파일은 SONAME 같은 필수 라�
 ::option[패키지에 공유 라이브러리가 포함되지 못하게 합니다.]{#package-dependencies-no-libraries explanation="어떤 도구로 설치하든 패키지 아카이브에는 라이브러리가 포함될 수 있습니다."}
 :::
 
-[리눅스에서 공유 라이브러리 관리하기](https://labex.io/labs/comptia-manage-shared-libraries-in-linux-590867)에서 런타임 관계를 살펴본 다음, [RPM으로 패키지 관리하기](https://labex.io/labs/rhel-managing-packages-with-rpm-in-linux-590868)에서 패키지 메타데이터와 비교해 보십시오.
+[리눅스에서 공유 라이브러리 관리하기](https://labex.io/ko/labs/comptia-manage-shared-libraries-in-linux-590867)에서 런타임 관계를 살펴본 다음, [RPM으로 패키지 관리하기](https://labex.io/ko/labs/rhel-managing-packages-with-rpm-in-linux-590868)에서 패키지 메타데이터와 비교해 보십시오.
 
 ## 요약
 

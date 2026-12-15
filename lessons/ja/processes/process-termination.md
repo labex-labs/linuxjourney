@@ -71,7 +71,7 @@ $ printf '%s\n' "$?"
 ::option[PID を永久に失い、匿名で実行を続ける。]{#process-termination-orphan-no-pid explanation="実行中の孤児は、親関係が変わってもプロセス ID を保ちます。"}
 :::
 
-[Linux プロセスの管理と監視](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) では、本番ワークロードを妨げず終了コードとプロセス状態を観測できます。
+[Linux プロセスの管理と監視](https://labex.io/ja/labs/comptia-manage-and-monitor-linux-processes-590864) では、本番ワークロードを妨げず終了コードとプロセス状態を観測できます。
 
 ## まとめ
 

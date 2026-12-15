@@ -111,9 +111,9 @@ Isso mostra que `app.py` e `README.md` estão localizados em `/home/pete/project
 
 Para reforçar sua compreensão sobre a navegação no sistema de arquivos do Linux e a identificação da localização atual, experimente estes laboratórios práticos:
 
-1. **[Comando pwd do Linux: Exibição de Diretórios](https://labex.io/labs/linux-linux-pwd-command-directory-displaying-209734)** — Este laboratório oferece uma visão geral focada e o uso prático do comando `pwd`, em correspondência direta com a identificação do diretório atual apresentada nesta lição.
-2. **[Navegação em Diretórios no Linux](https://labex.io/labs/linux-directory-navigation-387844)** — Teste suas habilidades básicas na linha de comando navegando por vários diretórios e consolide sua compreensão sobre caminhos e a estrutura do sistema de arquivos.
-3. **[Comando cd do Linux: Mudança de Diretórios](https://labex.io/labs/linux-linux-cd-command-directory-changing-209733)** — Aprenda a navegar com eficiência pelo sistema de arquivos usando `cd`, conhecendo diferentes técnicas para mudar de diretório e explorar sua estrutura.
+1. **[Comando pwd do Linux: Exibição de Diretórios](https://labex.io/pt/labs/linux-linux-pwd-command-directory-displaying-209734)** — Este laboratório oferece uma visão geral focada e o uso prático do comando `pwd`, em correspondência direta com a identificação do diretório atual apresentada nesta lição.
+2. **[Navegação em Diretórios no Linux](https://labex.io/pt/labs/linux-directory-navigation-387844)** — Teste suas habilidades básicas na linha de comando navegando por vários diretórios e consolide sua compreensão sobre caminhos e a estrutura do sistema de arquivos.
+3. **[Comando cd do Linux: Mudança de Diretórios](https://labex.io/pt/labs/linux-linux-cd-command-directory-changing-209733)** — Aprenda a navegar com eficiência pelo sistema de arquivos usando `cd`, conhecendo diferentes técnicas para mudar de diretório e explorar sua estrutura.
 
 ## Resumo
 

@@ -129,8 +129,8 @@ blue
 
 Para praticar a seleção por posição e campo, experimente estes laboratórios:
 
-1. **[Comando cut do Linux: Recorte de Texto](https://labex.io/labs/linux-linux-cut-command-text-cutting-219187)** — Este laboratório oferece uma introdução prática e direta ao comando `cut`, permitindo que você pratique a extração de colunas ou campos específicos de arquivos de texto, exatamente como apresentado na lição.
-2. **[Controle de Sequência e Pipeline](https://labex.io/labs/linux-sequence-control-and-pipeline-17994)** — Aumente sua eficiência na linha de comando aprendendo a controlar sequências de execução de comandos, usar pipelines e aproveitar ferramentas avançadas de processamento de texto como `cut`, `grep`, `wc`, `sort` e `uniq`.
+1. **[Comando cut do Linux: Recorte de Texto](https://labex.io/pt/labs/linux-linux-cut-command-text-cutting-219187)** — Este laboratório oferece uma introdução prática e direta ao comando `cut`, permitindo que você pratique a extração de colunas ou campos específicos de arquivos de texto, exatamente como apresentado na lição.
+2. **[Controle de Sequência e Pipeline](https://labex.io/pt/labs/linux-sequence-control-and-pipeline-17994)** — Aumente sua eficiência na linha de comando aprendendo a controlar sequências de execução de comandos, usar pipelines e aproveitar ferramentas avançadas de processamento de texto como `cut`, `grep`, `wc`, `sort` e `uniq`.
 
 ## Resumo
 

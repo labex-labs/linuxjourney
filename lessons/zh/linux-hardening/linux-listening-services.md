@@ -53,7 +53,7 @@ IPv4 本地地址显示为 `0.0.0.0:8091`，意味着服务在主机的所有 IP
 ::option[从员工网络发出经批准的测试请求。]{#linux-listening-services-verify-from-client-c .correct explanation="这样可以测试员工实际使用的路径。"}
 :::
 
-要检查 Linux 主机上有哪些服务在监听，可以从 [面向 DevSecOps 的 Linux 安全](https://labex.io/courses/linux-security-for-devsecops)中的监听服务审计实验开始。
+要检查 Linux 主机上有哪些服务在监听，可以从 [面向 DevSecOps 的 Linux 安全](https://labex.io/zh/courses/linux-security-for-devsecops)中的监听服务审计实验开始。
 
 ## 总结
 

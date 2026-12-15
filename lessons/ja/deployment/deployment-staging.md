@@ -53,7 +53,7 @@ production   site@digest-A Public website
 ::option[デプロイ後に別のブラウザーから確認します。]{#deployment-staging-correct-target-b explanation="変更が始まる前に、正しい対象を指定する必要があります。"}
 :::
 
-CI/CD の実習例は、[ステージングへの継続的デプロイ](https://labex.io/tutorials/cd-deployment-to-staging-636593)を参照してください。
+CI/CD の実習例は、[ステージングへの継続的デプロイ](https://labex.io/ja/tutorials/cd-deployment-to-staging-636593)を参照してください。
 
 ## まとめ
 

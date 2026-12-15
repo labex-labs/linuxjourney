@@ -104,8 +104,8 @@ PAM y NSS pueden integrar orígenes de autenticación e identidad ajenos a los a
 
 Para practicar el estado de cuentas y las políticas de caducidad en un entorno controlado, prueba estos laboratorios prácticos:
 
-1. **[Gestionar cuentas de usuario de Linux con useradd, usermod y userdel](https://labex.io/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** - Practica todo el ciclo de administración, desde crear y proteger cuentas con `useradd` y `passwd` hasta modificarlas y eliminarlas.
-2. **[Configurar cuentas de usuario y privilegios sudo en Linux](https://labex.io/labs/comptia-configure-user-accounts-and-sudo-privileges-in-linux-590856)** - Aprende técnicas esenciales para gestionar cuentas y privilegios sudo, incluidas las políticas de contraseñas y la protección de cuentas.
+1. **[Gestionar cuentas de usuario de Linux con useradd, usermod y userdel](https://labex.io/es/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** - Practica todo el ciclo de administración, desde crear y proteger cuentas con `useradd` y `passwd` hasta modificarlas y eliminarlas.
+2. **[Configurar cuentas de usuario y privilegios sudo en Linux](https://labex.io/es/labs/comptia-configure-user-accounts-and-sudo-privileges-in-linux-590856)** - Aprende técnicas esenciales para gestionar cuentas y privilegios sudo, incluidas las políticas de contraseñas y la protección de cuentas.
 
 ## Resumen
 

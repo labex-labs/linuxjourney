@@ -129,9 +129,9 @@ Opciones como `-q` suprimen la salida normal y se detienen tras encontrar una co
 
 Para practicar búsquedas con cadenas fijas y expresiones regulares, prueba estos laboratorios prácticos:
 
-1. **[Buscar texto con grep en Linux](https://labex.io/labs/comptia-search-text-with-grep-in-linux-590841)** - Practica búsquedas básicas, números de línea, anclas y expresiones regulares básicas y extendidas para crear coincidencias de patrones complejas con `grep`.
-2. **[Orden grep de Linux: búsqueda de patrones](https://labex.io/labs/linux-linux-grep-command-pattern-searching-219192)** - Aprende a usar `grep` para buscar patrones en archivos de texto y explora expresiones regulares para definir búsquedas complejas.
-3. **[Aguja en el pajar](https://labex.io/labs/linux-needle-in-the-haystack-388109)** - Usa `grep` para buscar patrones concretos, contar apariciones, extraer valores únicos y combinar varios criterios de búsqueda en archivos de registro.
+1. **[Buscar texto con grep en Linux](https://labex.io/es/labs/comptia-search-text-with-grep-in-linux-590841)** - Practica búsquedas básicas, números de línea, anclas y expresiones regulares básicas y extendidas para crear coincidencias de patrones complejas con `grep`.
+2. **[Orden grep de Linux: búsqueda de patrones](https://labex.io/es/labs/linux-linux-grep-command-pattern-searching-219192)** - Aprende a usar `grep` para buscar patrones en archivos de texto y explora expresiones regulares para definir búsquedas complejas.
+3. **[Aguja en el pajar](https://labex.io/es/labs/linux-needle-in-the-haystack-388109)** - Usa `grep` para buscar patrones concretos, contar apariciones, extraer valores únicos y combinar varios criterios de búsqueda en archivos de registro.
 
 ## Resumen
 

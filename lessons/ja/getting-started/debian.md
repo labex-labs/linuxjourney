@@ -89,7 +89,7 @@ Debian は次のような用途で使われます。
 
 Debian の成果を基に作られた多くの **Debian ベースのディストリビューション**があります。Ubuntu が最も有名な例で、Debian 系のほかのシステムも同じパッケージとリポジトリの伝統を受け継ぎます。
 
-APT、`.deb`、リリースブランチを学ぶと、その知識は Debian ベースのシステムにも応用できる場合があります。初心者向けの選択肢は [Ubuntu](https://labex.io/lesson/ubuntu) も参照してください。
+APT、`.deb`、リリースブランチを学ぶと、その知識は Debian ベースのシステムにも応用できる場合があります。初心者向けの選択肢は [Ubuntu](https://labex.io/ja/lesson/ubuntu) も参照してください。
 
 :::single-choice{#transfer-debian-knowledge} Debian のパッケージ管理知識を一部の別ディストリビューションへ応用できるのはなぜですか？
 
@@ -102,7 +102,7 @@ APT、`.deb`、リリースブランチを学ぶと、その知識は Debian ベ
 
 初心者向けかどうかは、求める体験次第です。便利な既定値を多く備えた、導入直後から洗練されたデスクトップが欲しいなら、Ubuntu など別の Debian ベースシステムの方が簡単かもしれません。一方、充実した文書と安定した設計を持つ古典的なディストリビューションを学びたいなら、優れた選択です。
 
-Debian は専門家だけのものではありません。信頼性、明快さ、Linux の構成への深い理解を重視する学習者にも適します。比較中なら [Linux ディストリビューションの選び方](https://labex.io/lesson/choosing-a-linux-distribution) も参照してください。
+Debian は専門家だけのものではありません。信頼性、明快さ、Linux の構成への深い理解を重視する学習者にも適します。比較中なら [Linux ディストリビューションの選び方](https://labex.io/ja/lesson/choosing-a-linux-distribution) も参照してください。
 
 ## 関連資料
 
@@ -113,9 +113,9 @@ Debian は専門家だけのものではありません。信頼性、明快さ�
 
 実践的な Linux 技能を身に付けるには、次の LabEx コースも利用できます。
 
-1. **[Linux クイックスタート](https://labex.io/courses/quick-start-with-linux)** - Debian を含む多くのディストリビューションに共通する基礎を学びます。
-2. **[ソフトウェアパッケージ管理](https://labex.io/courses/software-package-management)** - Linux 環境に共通するパッケージ管理の中核概念を練習します。
-3. **[ジュニアシステム管理者になる](https://labex.io/courses/become-a-junior-system-administrator)** - 実用的な Linux 管理技能をさらに学びます。
+1. **[Linux クイックスタート](https://labex.io/ja/courses/quick-start-with-linux)** - Debian を含む多くのディストリビューションに共通する基礎を学びます。
+2. **[ソフトウェアパッケージ管理](https://labex.io/ja/courses/software-package-management)** - Linux 環境に共通するパッケージ管理の中核概念を練習します。
+3. **[ジュニアシステム管理者になる](https://labex.io/ja/courses/become-a-junior-system-administrator)** - 実用的な Linux 管理技能をさらに学びます。
 
 ## まとめ
 

@@ -102,7 +102,7 @@ Evite começar com configurações do sistema ou dados de outro usuário. Faça 
 
 Para praticar a abertura, a edição e o salvamento de arquivos de texto no terminal, experimente este laboratório:
 
-1. **[Edição de Arquivos de Texto no Linux com Vim e Nano](https://labex.io/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** — Pratique a criação, edição e gravação de arquivos e a navegação tanto com vi/vim quanto com nano.
+1. **[Edição de Arquivos de Texto no Linux com Vim e Nano](https://labex.io/pt/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** — Pratique a criação, edição e gravação de arquivos e a navegação tanto com vi/vim quanto com nano.
 
 ## Resumo
 

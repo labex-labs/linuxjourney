@@ -80,7 +80,7 @@ $ udevadm info --query=all --name=/dev/sda
 ::option[이벤트나 일치 여부와 관계없는 모든 기존 장치 노드입니다.]{#udev-all-existing explanation="다시 불러오기만으로 현재 모든 장치가 즉시 재평가된다고 보장할 수 없습니다."}
 :::
 
-[리눅스 하드웨어 장치 살펴보기](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861)에서 제어된 환경을 사용해 `udevadm` 속성, sysfs 경로 및 `/dev` 링크를 연결해 보십시오.
+[리눅스 하드웨어 장치 살펴보기](https://labex.io/ko/labs/comptia-explore-hardware-devices-in-linux-590861)에서 제어된 환경을 사용해 `udevadm` 속성, sysfs 경로 및 `/dev` 링크를 연결해 보십시오.
 
 ## 요약
 

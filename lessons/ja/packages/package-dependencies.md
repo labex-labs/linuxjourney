@@ -71,7 +71,7 @@ ELF を使う Linux システムでは、実行ファイルが SONAME などの�
 ::option[パッケージに共有ライブラリを一切含められなくする。]{#package-dependencies-no-libraries explanation="どのツールでインストールするかにかかわらず、パッケージアーカイブはライブラリを含められます。"}
 :::
 
-[Linux で共有ライブラリを管理する](https://labex.io/labs/comptia-manage-shared-libraries-in-linux-590867)で実行時の関係を調べ、[RPM でパッケージを管理する](https://labex.io/labs/rhel-managing-packages-with-rpm-in-linux-590868)のパッケージメタデータと比較してください。
+[Linux で共有ライブラリを管理する](https://labex.io/ja/labs/comptia-manage-shared-libraries-in-linux-590867)で実行時の関係を調べ、[RPM でパッケージを管理する](https://labex.io/ja/labs/rhel-managing-packages-with-rpm-in-linux-590868)のパッケージメタデータと比較してください。
 
 ## まとめ
 

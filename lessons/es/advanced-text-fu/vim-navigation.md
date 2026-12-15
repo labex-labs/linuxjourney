@@ -105,7 +105,7 @@ La orden `:42`, seguida de Intro, es otra forma de saltar a la línea 42.
 
 Para practicar la navegación con el teclado mientras editas un archivo desechable, prueba este laboratorio práctico:
 
-1. **[Editar archivos de texto en Linux con Vim y Nano](https://labex.io/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** - Practica la creación y edición de archivos, el guardado y la navegación con Vim y Nano en un entorno Linux real.
+1. **[Editar archivos de texto en Linux con Vim y Nano](https://labex.io/es/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** - Practica la creación y edición de archivos, el guardado y la navegación con Vim y Nano en un entorno Linux real.
 
 ## Resumen
 

@@ -73,7 +73,7 @@ meta_keywords: "리눅스 커널, 운영체제, 하드웨어, 사용자 공간, 
 ::option[장치 드라이버가 들어 있는 패키지 아카이브입니다.]{#kernel-overview-package-archive explanation="패키지는 소프트웨어를 제공할 수 있지만 시스템 호출은 런타임 실행 인터페이스입니다."}
 :::
 
-[리눅스 커널 모듈 관리하기](https://labex.io/labs/comptia-manage-kernel-modules-in-linux-590865)에서 제어된 환경을 사용해 커널의 모듈식 부분 하나를 살펴보십시오.
+[리눅스 커널 모듈 관리하기](https://labex.io/ko/labs/comptia-manage-kernel-modules-in-linux-590865)에서 제어된 환경을 사용해 커널의 모듈식 부분 하나를 살펴보십시오.
 
 ## 요약
 

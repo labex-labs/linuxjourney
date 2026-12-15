@@ -70,7 +70,7 @@ Cuando corresponda, reanuda una tarea detenida por el control de trabajos con `S
 
 Los códigos de estado son observaciones, no diagnósticos. Combínalos con el tiempo transcurrido, el uso de CPU, los canales de espera, las relaciones de parentesco, los registros y muestras repetidas. Una tarea puede cambiar de estado entre el instante en que el kernel lo comunica y el instante en que tú lees la pantalla.
 
-El laboratorio [Gestionar y supervisar procesos de Linux](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) ofrece un entorno seguro para observar tareas en primer plano, en espera, detenidas y terminadas.
+El laboratorio [Gestionar y supervisar procesos de Linux](https://labex.io/es/labs/comptia-manage-and-monitor-linux-processes-590864) ofrece un entorno seguro para observar tareas en primer plano, en espera, detenidas y terminadas.
 
 ## Resumen
 

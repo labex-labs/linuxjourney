@@ -104,8 +104,8 @@ O PAM e o NSS podem integrar fontes de autenticação e identidade além dos arq
 
 Para praticar o estado de contas e as políticas de expiração em um ambiente controlado, experimente estes laboratórios práticos:
 
-1. **[Gerenciamento de Contas de Usuário Linux com useradd, usermod e userdel](https://labex.io/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** — Pratique todo o ciclo de administração de usuários, desde a criação e proteção de novas contas com `useradd` e `passwd` até sua modificação e exclusão.
-2. **[Configuração de Contas de Usuário e Privilégios sudo no Linux](https://labex.io/labs/comptia-configure-user-accounts-and-sudo-privileges-in-linux-590856)** — Aprenda técnicas essenciais de gerenciamento de contas de usuário e privilégios sudo, incluindo a aplicação de políticas de senha e a proteção das contas.
+1. **[Gerenciamento de Contas de Usuário Linux com useradd, usermod e userdel](https://labex.io/pt/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** — Pratique todo o ciclo de administração de usuários, desde a criação e proteção de novas contas com `useradd` e `passwd` até sua modificação e exclusão.
+2. **[Configuração de Contas de Usuário e Privilégios sudo no Linux](https://labex.io/pt/labs/comptia-configure-user-accounts-and-sudo-privileges-in-linux-590856)** — Aprenda técnicas essenciais de gerenciamento de contas de usuário e privilégios sudo, incluindo a aplicação de políticas de senha e a proteção das contas.
 
 ## Resumo
 

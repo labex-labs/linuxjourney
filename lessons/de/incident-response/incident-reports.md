@@ -66,7 +66,7 @@ Ein Bericht kann festhalten, dass die Wiederherstellung geprüft wurde und das A
 ::option[Die Prüfung der Startseite war nach dem Rollback erfolgreich. Wie viele Anfragen insgesamt betroffen waren, ist weiterhin unbekannt.]{#incident-reports-final-application-a .correct explanation="Der Bericht unterscheidet das bestätigte Prüfergebnis von einer Zahl, die aus den vorhandenen Aufzeichnungen nicht hervorgeht."}
 :::
 
-Wenn du bereits mit Paketmitschnitten und Host-Aufzeichnungen gearbeitet hast, findest du eine längere Übung in [Wiederholung der SOC-Grundlagen](https://labex.io/courses/project-soc-foundations-review).
+Wenn du bereits mit Paketmitschnitten und Host-Aufzeichnungen gearbeitet hast, findest du eine längere Übung in [Wiederholung der SOC-Grundlagen](https://labex.io/de/courses/project-soc-foundations-review).
 
 ## Zusammenfassung
 

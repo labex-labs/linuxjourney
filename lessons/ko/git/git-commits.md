@@ -65,7 +65,7 @@ a12c345 Set the homepage heading
 ::option[커밋 식별자로 구분합니다.]{#git-commits-identify-snapshot-b .correct explanation="식별자를 사용하면 이력의 특정 항목을 가리킬 수 있습니다."}
 :::
 
-브라우저 터미널에서 스테이징과 커밋을 연습하려면 [첫 Git 실습](https://labex.io/tutorials/git-your-first-git-lab-92739)을 해 보세요.
+브라우저 터미널에서 스테이징과 커밋을 연습하려면 [첫 Git 실습](https://labex.io/ko/tutorials/git-your-first-git-lab-92739)을 해 보세요.
 
 ## 요약
 

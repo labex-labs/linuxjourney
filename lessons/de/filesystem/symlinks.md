@@ -117,7 +117,7 @@ Als `lrwxrwxrwx` angezeigte Berechtigungen sind keine allgemeine Zugriffsgewähr
 ::option[Jeden Hardlink im gesamten Dateisystem.]{#symlinks-readlink-all-hard explanation="Die Suche nach Hardlinks erfordert Inode-bewusste Dateisystemsuchen und steht nicht mit dem Zieltext eines Symlinks in Zusammenhang."}
 :::
 
-Nutze das Lab [Dateien und Verzeichnisse unter Linux verwalten](https://labex.io/labs/comptia-manage-files-and-directories-in-linux-590835), um Links an entbehrlichen Dateien zu üben und Inode-Nummern zu vergleichen.
+Nutze das Lab [Dateien und Verzeichnisse unter Linux verwalten](https://labex.io/de/labs/comptia-manage-files-and-directories-in-linux-590835), um Links an entbehrlichen Dateien zu üben und Inode-Nummern zu vergleichen.
 
 ## Zusammenfassung
 

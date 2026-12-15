@@ -95,7 +95,7 @@ Linux は、物理ディスクと一対一には対応しないブロックデ�
 ::option[`/dev/null` の読み取りと同様、直ちにファイル終端。]{#device-names-zero-eof explanation="`/dev/zero` はバイト列を生成し続けますが、`/dev/null` の読み取りはファイル終端を返します。"}
 :::
 
-パーティション作業を行う前に、[Linux でハードウェアデバイスを調査する](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861)を利用して、名前、永続リンク、`lsblk` の関係を比較してください。
+パーティション作業を行う前に、[Linux でハードウェアデバイスを調査する](https://labex.io/ja/labs/comptia-explore-hardware-devices-in-linux-590861)を利用して、名前、永続リンク、`lsblk` の関係を比較してください。
 
 ## まとめ
 

@@ -105,7 +105,7 @@ En sistemas basados en systemd, vuelve a cargar la configuración del gestor des
 ::option[Porque solo lee el historial del shell e ignora fstab.]{#fstab-mount-a-history explanation="La orden sí consulta fstab para las entradas aptas."}
 :::
 
-Practica en [Gestionar particiones y sistemas de archivos de Linux](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845) con el almacenamiento secundario del laboratorio, seguro para recuperación.
+Practica en [Gestionar particiones y sistemas de archivos de Linux](https://labex.io/es/labs/comptia-manage-linux-partitions-and-filesystems-590845) con el almacenamiento secundario del laboratorio, seguro para recuperación.
 
 ## Resumen
 

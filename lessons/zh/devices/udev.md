@@ -80,7 +80,7 @@ $ udevadm info --query=all --name=/dev/sda
 ::option[无论事件或匹配条件如何都改变每个现有设备节点。]{#udev-all-existing explanation="仅重新加载并不能保证立即重新评估所有当前设备。"}
 :::
 
-可通过[在 Linux 中探索硬件设备](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861)，在受控环境中关联 `udevadm` 属性、sysfs 路径和 `/dev` 链接。
+可通过[在 Linux 中探索硬件设备](https://labex.io/zh/labs/comptia-explore-hardware-devices-in-linux-590861)，在受控环境中关联 `udevadm` 属性、sysfs 路径和 `/dev` 链接。
 
 ## 总结
 

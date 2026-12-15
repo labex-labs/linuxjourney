@@ -81,7 +81,7 @@ $ findmnt -o TARGET,SOURCE,FSTYPE,OPTIONS
 ::option[`cat /proc/filesystems | sort --unique`]{#filesystem-types-rm-proc explanation="有効なマウント元とオプションではなく、カーネル対応の種類を報告します。"}
 :::
 
-使い捨てストレージ上の [Linux パーティションとファイルシステムの管理](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845) で、種類、マウントオプション、検出方法を比較できます。
+使い捨てストレージ上の [Linux パーティションとファイルシステムの管理](https://labex.io/ja/labs/comptia-manage-linux-partitions-and-filesystems-590845) で、種類、マウントオプション、検出方法を比較できます。
 
 ## まとめ
 

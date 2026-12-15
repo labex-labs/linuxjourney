@@ -80,7 +80,7 @@ Sichere lokale Regeln, prüfe ihre Syntax, beobachte ein bekanntes Testgerät un
 ::option[Jeden vorhandenen Geräteknoten unabhängig von Ereignissen oder Übereinstimmungen.]{#udev-all-existing explanation="Ein Neuladen allein garantiert keine sofortige Neuauswertung aller vorhandenen Geräte."}
 :::
 
-Nutze das Lab [Hardwaregeräte unter Linux erkunden](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861), um `udevadm`-Eigenschaften, sysfs-Pfade und Links unter `/dev` in einer kontrollierten Umgebung einander zuzuordnen.
+Nutze das Lab [Hardwaregeräte unter Linux erkunden](https://labex.io/de/labs/comptia-explore-hardware-devices-in-linux-590861), um `udevadm`-Eigenschaften, sysfs-Pfade und Links unter `/dev` in einer kontrollierten Umgebung einander zuzuordnen.
 
 ## Zusammenfassung
 

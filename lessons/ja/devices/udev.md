@@ -80,7 +80,7 @@ $ udevadm info --query=all --name=/dev/sda
 ::option[イベントや一致条件にかかわらず、既存の全デバイスノード。]{#udev-all-existing explanation="再読み込みだけで、現在の全デバイスが直ちに再評価されるとは限りません。"}
 :::
 
-[Linux でハードウェアデバイスを調査する](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861)を利用して、管理された環境で `udevadm` のプロパティ、sysfs パス、`/dev` のリンクを対応付けてください。
+[Linux でハードウェアデバイスを調査する](https://labex.io/ja/labs/comptia-explore-hardware-devices-in-linux-590861)を利用して、管理された環境で `udevadm` のプロパティ、sysfs パス、`/dev` のリンクを対応付けてください。
 
 ## まとめ
 

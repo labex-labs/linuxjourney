@@ -105,7 +105,7 @@ Alterações recursivas exigem cuidados adicionais. Examine previamente a árvor
 ::option[Ele altera somente a propriedade de grupo do arquivo.]{#modifying-permissions-777-group explanation="`chmod` altera os bits de modo; a propriedade de grupo é alterada com uma ferramenta como `chgrp` ou `chown`."}
 :::
 
-Para praticar em um ambiente isolado, use o laboratório [Usuários, Grupos e Permissões de Arquivos no Linux](https://labex.io/labs/linux-linux-user-group-and-file-permissions-18002) e inspecione cada modo antes e depois de alterá-lo.
+Para praticar em um ambiente isolado, use o laboratório [Usuários, Grupos e Permissões de Arquivos no Linux](https://labex.io/pt/labs/linux-linux-user-group-and-file-permissions-18002) e inspecione cada modo antes e depois de alterá-lo.
 
 ## Resumo
 

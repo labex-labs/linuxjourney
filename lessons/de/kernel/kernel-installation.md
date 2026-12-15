@@ -94,7 +94,7 @@ Das manuelle Löschen aus `/boot` hinterlässt Paket- und Bootloaderzustand inko
 ::option[Ein bekanntermaßen funktionierender, vom Bootloader auswählbarer Fallback.]{#kernel-installation-known-good-fallback .correct explanation="Der Fallback bietet einen Wiederherstellungsweg, wenn der neue Kernel auf der Hardware oder mit Arbeitslasten fehlschlägt."}
 :::
 
-Das Lab [Das GRUB2-Startmenü anpassen](https://labex.io/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859) bietet eine wiederherstellungssichere Umgebung zum Verständnis mehrerer Einträge.
+Das Lab [Das GRUB2-Startmenü anpassen](https://labex.io/de/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859) bietet eine wiederherstellungssichere Umgebung zum Verständnis mehrerer Einträge.
 
 ## Zusammenfassung
 

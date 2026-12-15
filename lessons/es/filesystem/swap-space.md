@@ -100,7 +100,7 @@ El kernel debe trasladar a otro lugar sus páginas residentes en el intercambio.
 ::option[Porque un área de intercambio inactiva debe permanecer montada en `/swap`.]{#swap-space-mounted-path explanation="Las áreas de intercambio no son sistemas de archivos montados en directorios."}
 :::
 
-Utiliza [Crear y activar un archivo swap en Linux](https://labex.io/labs/comptia-create-and-activate-a-swap-file-in-linux-590858) en un entorno controlado para practicar los permisos, la activación y la persistencia.
+Utiliza [Crear y activar un archivo swap en Linux](https://labex.io/es/labs/comptia-create-and-activate-a-swap-file-in-linux-590858) en un entorno controlado para practicar los permisos, la activación y la persistencia.
 
 ## Resumen
 

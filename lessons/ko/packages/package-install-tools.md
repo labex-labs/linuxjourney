@@ -93,7 +93,7 @@ RPM:    $ rpm -qa
 ::option[`dpkg-deb --contents`]{#package-install-tools-deb-contents explanation="이 명령은 데비안 아카이브 파일의 페이로드를 검사하며 RPM 설치 데이터베이스를 조회하지 않습니다."}
 :::
 
-[RPM으로 패키지 관리하기](https://labex.io/labs/rhel-managing-packages-with-rpm-in-linux-590868)에서 격리된 시스템을 사용해 아카이브 조회와 무결성 검사를 연습해 보십시오.
+[RPM으로 패키지 관리하기](https://labex.io/ko/labs/rhel-managing-packages-with-rpm-in-linux-590868)에서 격리된 시스템을 사용해 아카이브 조회와 무결성 검사를 연습해 보십시오.
 
 ## 요약
 

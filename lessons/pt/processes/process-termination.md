@@ -71,7 +71,7 @@ O processo adotante passa a ser responsável por coletar o status de encerrament
 ::option[Ele perde permanentemente seu PID e continua anonimamente.]{#process-termination-orphan-no-pid explanation="Um órfão ativo mantém sua identidade de processo enquanto a relação de parentesco muda."}
 :::
 
-Use o laboratório [Gerenciamento e Monitoramento de Processos Linux](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) para observar códigos de saída e estados de processos sem afetar uma carga de trabalho de produção.
+Use o laboratório [Gerenciamento e Monitoramento de Processos Linux](https://labex.io/pt/labs/comptia-manage-and-monitor-linux-processes-590864) para observar códigos de saída e estados de processos sem afetar uma carga de trabalho de produção.
 
 ## Resumo
 

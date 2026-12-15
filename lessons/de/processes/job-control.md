@@ -113,7 +113,7 @@ Dies signalisiert gewöhnlich die Prozessgruppe des Jobs und nicht nur ein einze
 ::option[`%1`]{#job-control-percent-one .correct explanation="Das Prozentzeichen kennzeichnet eine Shell-Jobspezifikation."}
 :::
 
-Übe diese Vorgänge mit harmlosen Befehlen wie `sleep` im Lab [Linux-Prozesse verwalten und überwachen](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864).
+Übe diese Vorgänge mit harmlosen Befehlen wie `sleep` im Lab [Linux-Prozesse verwalten und überwachen](https://labex.io/de/labs/comptia-manage-and-monitor-linux-processes-590864).
 
 ## Zusammenfassung
 

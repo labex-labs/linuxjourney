@@ -64,7 +64,7 @@ Das Erreichen von PID 1 bedeutet nicht, dass das System vollständig bereit ist.
 ::option[Die Ausführung des Init-Programms mit PID 1.]{#boot-overview-pid-one .correct explanation="Nach dem Einrichten des Root-Dateisystems startet oder überwacht der erste Userspace-Prozess die für den konfigurierten Systemzustand erforderlichen Dienste."}
 :::
 
-Das Lab [GRUB2-Bootmenü anpassen](https://labex.io/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859) zeigt einen möglichen Weg zur Konfiguration des Bootloaders. Nimm Änderungen nur in einem wiederherstellbaren Lab-System vor.
+Das Lab [GRUB2-Bootmenü anpassen](https://labex.io/de/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859) zeigt einen möglichen Weg zur Konfiguration des Bootloaders. Nimm Änderungen nur in einem wiederherstellbaren Lab-System vor.
 
 ## Zusammenfassung
 

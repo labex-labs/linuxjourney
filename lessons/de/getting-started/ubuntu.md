@@ -40,7 +40,7 @@ Ein weiterer Grund für Ubuntus hohe Sichtbarkeit ist sein Einsatz in vielen ver
 
 Ubuntu ist eine Debian-basierte Distribution. Das bedeutet, dass es einen großen Teil seines Paketverwaltungsmodells und seines Ansatzes zur Softwarepaketierung von Debian übernimmt. Wenn du lernst, wie `apt` unter Ubuntu funktioniert, hilft dir dieses Wissen auch beim Verständnis anderer Debian-basierter Systeme.
 
-Gleichzeitig ist Ubuntu nicht einfach nur „Debian mit einem Desktop“. Es besitzt einen eigenen Veröffentlichungsplan, eigene Voreinstellungen, ein eigenes Supportmodell und ein eigenes Ökosystem. Wenn du es mit anderen Optionen vergleichen möchtest, sieh dir [Eine Linux-Distribution auswählen](https://labex.io/lesson/choosing-a-linux-distribution) an oder erfahre mehr über [Debian](https://labex.io/lesson/debian).
+Gleichzeitig ist Ubuntu nicht einfach nur „Debian mit einem Desktop“. Es besitzt einen eigenen Veröffentlichungsplan, eigene Voreinstellungen, ein eigenes Supportmodell und ein eigenes Ökosystem. Wenn du es mit anderen Optionen vergleichen möchtest, sieh dir [Eine Linux-Distribution auswählen](https://labex.io/de/lesson/choosing-a-linux-distribution) an oder erfahre mehr über [Debian](https://labex.io/de/lesson/debian).
 
 ## Ubuntu-Veröffentlichungen
 
@@ -89,9 +89,9 @@ Für Nutzer, die eine einsteigerfreundliche Linux-Distribution suchen, ohne auf 
 
 Um nach dieser Einführung in Ubuntu weiterzulernen, empfehlen wir diese LabEx-Kurse:
 
-1. **[Schnellstart mit Linux](https://labex.io/courses/quick-start-with-linux)** - Schaffe eine praktische Grundlage in Linux-Grundlagen und im Umgang mit der Befehlszeile.
-2. **[Linux für Einsteiger](https://labex.io/courses/linux-for-noobs)** - Folge einem einsteigerfreundlichen Lernpfad, um die Linux-Grundlagen Schritt für Schritt zu verstehen.
-3. **[Werde Junior-Systemadministrator](https://labex.io/courses/become-a-junior-system-administrator)** - Vertiefe deine praktischen Fähigkeiten in der Linux-Administration, sobald du mit den Grundlagen vertraut bist.
+1. **[Schnellstart mit Linux](https://labex.io/de/courses/quick-start-with-linux)** - Schaffe eine praktische Grundlage in Linux-Grundlagen und im Umgang mit der Befehlszeile.
+2. **[Linux für Einsteiger](https://labex.io/de/courses/linux-for-noobs)** - Folge einem einsteigerfreundlichen Lernpfad, um die Linux-Grundlagen Schritt für Schritt zu verstehen.
+3. **[Werde Junior-Systemadministrator](https://labex.io/de/courses/become-a-junior-system-administrator)** - Vertiefe deine praktischen Fähigkeiten in der Linux-Administration, sobald du mit den Grundlagen vertraut bist.
 
 ## Zusammenfassung
 

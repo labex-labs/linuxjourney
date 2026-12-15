@@ -75,7 +75,7 @@ Wenn sich ein Elternprozess vor seinem Kind beendet, wird der Kindprozess einem 
 ::option[Es ist der erste Prozess in seinem PID-Namensraum und besitzt init-ähnliche Zuständigkeiten.]{#process-creation-pid-one-init .correct explanation="PID 1 verankert die Überwachung und Bereinigung von User-Space-Prozessen innerhalb eines PID-Namensraums."}
 :::
 
-Im Lab [Linux-Prozesse verwalten und überwachen](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) kannst du Eltern- und Kind-IDs beobachten, während du Befehle im Vorder- und Hintergrund ausführst.
+Im Lab [Linux-Prozesse verwalten und überwachen](https://labex.io/de/labs/comptia-manage-and-monitor-linux-processes-590864) kannst du Eltern- und Kind-IDs beobachten, während du Befehle im Vorder- und Hintergrund ausführst.
 
 ## Zusammenfassung
 

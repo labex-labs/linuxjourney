@@ -79,7 +79,7 @@ Por tanto, cerrar una terminal no garantiza que todas las órdenes iniciadas des
 ::option[Los procesos pueden tratar o evitar el hangup y estar gestionados de forma independiente.]{#controlling-terminal-hangup-handling .correct explanation="La disposición de señales, el shell, los multiplexores y los supervisores pueden permitir que un proceso continúe después del cierre."}
 :::
 
-El laboratorio [Gestionar y supervisar procesos de Linux](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) ofrece un entorno seguro para comparar trabajos en primer y segundo plano y sus campos `TTY`.
+El laboratorio [Gestionar y supervisar procesos de Linux](https://labex.io/es/labs/comptia-manage-and-monitor-linux-processes-590864) ofrece un entorno seguro para comparar trabajos en primer y segundo plano y sus campos `TTY`.
 
 ## Resumen
 

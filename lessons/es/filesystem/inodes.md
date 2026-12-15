@@ -100,7 +100,7 @@ Utiliza herramientas de diagnóstico específicas del sistema de archivos única
 ::option[Porque el propietario de cada archivo elige por separado el diseño de su inodo.]{#inodes-owner-layout explanation="La implementación y el formato del sistema de archivos determinan la estructura de metadatos."}
 :::
 
-Utiliza [Gestionar archivos y directorios en Linux](https://labex.io/labs/comptia-manage-files-and-directories-in-linux-590835) para comparar números de inodo y recuentos de enlaces en archivos desechables.
+Utiliza [Gestionar archivos y directorios en Linux](https://labex.io/es/labs/comptia-manage-files-and-directories-in-linux-590835) para comparar números de inodo y recuentos de enlaces en archivos desechables.
 
 ## Resumen
 

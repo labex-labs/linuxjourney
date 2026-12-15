@@ -112,7 +112,7 @@ Manche Dateisysteme lassen sich nicht verkleinern. Verschlüsselung, LVM, RAID u
 ::option[Die Partitionstabelle löschen und vom Dateisystem neu erstellen lassen.]{#disk-partitioning-delete-table explanation="Ein Dateisystem baut beim gewöhnlichen Verkleinern keine sichere Partitionstabelle neu auf."}
 :::
 
-Nutze das Lab [Linux-Partitionen und Dateisysteme verwalten](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845) auf dem dafür vorgesehenen zweiten virtuellen Datenträger; ersetze ihn nicht durch einen Hostdatenträger.
+Nutze das Lab [Linux-Partitionen und Dateisysteme verwalten](https://labex.io/de/labs/comptia-manage-linux-partitions-and-filesystems-590845) auf dem dafür vorgesehenen zweiten virtuellen Datenträger; ersetze ihn nicht durch einen Hostdatenträger.
 
 ## Zusammenfassung
 

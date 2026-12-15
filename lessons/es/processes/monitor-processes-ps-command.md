@@ -99,7 +99,7 @@ $ top
 ::option[`ls -l`]{#ps-command-ls-files explanation="`ls -l` muestra entradas del sistema de archivos, no un monitor de procesos activo."}
 :::
 
-Para practicar, usa [Gestionar y supervisar procesos de Linux](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) para comparar instantáneas con un monitor interactivo, o explora la ordenación y el filtrado en el laboratorio [Orden top de Linux](https://labex.io/labs/linux-linux-top-command-real-time-system-monitoring-388500).
+Para practicar, usa [Gestionar y supervisar procesos de Linux](https://labex.io/es/labs/comptia-manage-and-monitor-linux-processes-590864) para comparar instantáneas con un monitor interactivo, o explora la ordenación y el filtrado en el laboratorio [Orden top de Linux](https://labex.io/es/labs/linux-linux-top-command-real-time-system-monitoring-388500).
 
 ## Resumen
 

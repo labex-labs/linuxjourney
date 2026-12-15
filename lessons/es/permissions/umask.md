@@ -84,7 +84,7 @@ Para hacer persistente un valor preferido, configúralo en el inicio de sesión,
 ::option[Su propietario pierde inmediatamente los permisos enmascarados.]{#umask-existing-owner-loss explanation="Cambiar la umask de un proceso no es una operación sobre los metadatos de archivos existentes."}
 :::
 
-Para practicar, crea archivos y directorios con distintas máscaras en un entorno aislado y compara sus modos mediante `ls -ld`. El laboratorio [Usuarios, grupos y permisos de archivos en Linux](https://labex.io/labs/linux-linux-user-group-and-file-permissions-18002) ofrece un espacio adecuado.
+Para practicar, crea archivos y directorios con distintas máscaras en un entorno aislado y compara sus modos mediante `ls -ld`. El laboratorio [Usuarios, grupos y permisos de archivos en Linux](https://labex.io/es/labs/linux-linux-user-group-and-file-permissions-18002) ofrece un espacio adecuado.
 
 ## Resumen
 

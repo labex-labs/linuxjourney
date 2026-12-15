@@ -112,7 +112,7 @@ Der Rückgängig-Verlauf gilt für Änderungen am Puffer, nicht für reine Curso
 
 In diesem praktischen Lab kannst du Operatoren, Bewegungen und die Wiederherstellung an entbehrlichem Text üben:
 
-1. **[Textdateien unter Linux mit Vim und Nano bearbeiten](https://labex.io/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** – Übe, Dateien anzulegen, Text zu bearbeiten und zu speichern sowie mit vi/vim und nano zu navigieren. Das Lab hilft dir, das Löschen, Ändern, Kopieren und Einfügen von Text in realistischen Situationen anzuwenden.
+1. **[Textdateien unter Linux mit Vim und Nano bearbeiten](https://labex.io/de/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** – Übe, Dateien anzulegen, Text zu bearbeiten und zu speichern sowie mit vi/vim und nano zu navigieren. Das Lab hilft dir, das Löschen, Ändern, Kopieren und Einfügen von Text in realistischen Situationen anzuwenden.
 
 ## Zusammenfassung
 

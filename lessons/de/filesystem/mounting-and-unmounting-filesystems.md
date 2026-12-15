@@ -122,7 +122,7 @@ Bewege Shells aus dem Baum heraus, beende die verantwortliche Anwendung geordnet
 ::option[Die Dateisystem-UUID ist länger als der Gerätename.]{#mount-umount-uuid-length explanation="Die Länge der Kennungszeichenfolge steht in keinem Zusammenhang mit der Beschäftigt-Prüfung."}
 :::
 
-Nutze das Lab [Linux-Partitionen und Dateisysteme verwalten](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845), um auf dem dafür vorgesehenen entbehrlichen Speicher zu üben.
+Nutze das Lab [Linux-Partitionen und Dateisysteme verwalten](https://labex.io/de/labs/comptia-manage-linux-partitions-and-filesystems-590845), um auf dem dafür vorgesehenen entbehrlichen Speicher zu üben.
 
 ## Zusammenfassung
 

@@ -104,8 +104,8 @@ PAM und NSS können Authentifizierungs- und Identitätsquellen außerhalb lokale
 
 Probiere diese praktischen Labs aus, um Kontostatus und Alterungsrichtlinien in einer kontrollierten Umgebung zu üben:
 
-1. **[Linux-Benutzerkonten mit useradd, usermod und userdel verwalten](https://labex.io/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** - Übe den vollständigen Lebenszyklus der Benutzerverwaltung, vom Erstellen und Absichern neuer Konten mit `useradd` und `passwd` bis zu deren Änderung und Löschung.
-2. **[Benutzerkonten und sudo-Berechtigungen unter Linux konfigurieren](https://labex.io/labs/comptia-configure-user-accounts-and-sudo-privileges-in-linux-590856)** - Lerne grundlegende Techniken zur Verwaltung von Benutzerkonten und sudo-Berechtigungen, einschließlich des Durchsetzens von Passwortrichtlinien und Absicherns von Konten.
+1. **[Linux-Benutzerkonten mit useradd, usermod und userdel verwalten](https://labex.io/de/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** - Übe den vollständigen Lebenszyklus der Benutzerverwaltung, vom Erstellen und Absichern neuer Konten mit `useradd` und `passwd` bis zu deren Änderung und Löschung.
+2. **[Benutzerkonten und sudo-Berechtigungen unter Linux konfigurieren](https://labex.io/de/labs/comptia-configure-user-accounts-and-sudo-privileges-in-linux-590856)** - Lerne grundlegende Techniken zur Verwaltung von Benutzerkonten und sudo-Berechtigungen, einschließlich des Durchsetzens von Passwortrichtlinien und Absicherns von Konten.
 
 ## Zusammenfassung
 

@@ -99,7 +99,7 @@ $ make check
 ::option[コンパイルを省略し、出所不明のバイナリを代わりにダウンロードする。]{#compile-source-code-destdir-download explanation="ステージングはビルド後に適用され、外部バイナリのダウンロードへ置き換わるものではありません。"}
 :::
 
-本番システムへ実験的なファイルを混在させずに手順を練習するには、破棄可能な環境で[Linux でソースコードからソフトウェアをビルドする](https://labex.io/labs/comptia-build-software-from-source-code-in-linux-590853)を利用してください。
+本番システムへ実験的なファイルを混在させずに手順を練習するには、破棄可能な環境で[Linux でソースコードからソフトウェアをビルドする](https://labex.io/ja/labs/comptia-build-software-from-source-code-in-linux-590853)を利用してください。
 
 ## まとめ
 

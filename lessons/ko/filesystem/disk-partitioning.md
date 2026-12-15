@@ -112,7 +112,7 @@ $ sudo parted /dev/VERIFIED-DISK
 ::option[파티션 테이블을 삭제한 뒤 파일 시스템이 다시 만들게 합니다.]{#disk-partitioning-delete-table explanation="파일 시스템은 일반적인 축소 과정에서 안전한 파티션 테이블을 재구성하지 않습니다."}
 :::
 
-[리눅스 파티션과 파일 시스템 관리하기](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845)는 지정된 보조 가상 디스크에서 사용하고 호스트 디스크로 대체하지 마십시오.
+[리눅스 파티션과 파일 시스템 관리하기](https://labex.io/ko/labs/comptia-manage-linux-partitions-and-filesystems-590845)는 지정된 보조 가상 디스크에서 사용하고 호스트 디스크로 대체하지 마십시오.
 
 ## 요약
 

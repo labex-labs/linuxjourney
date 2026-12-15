@@ -112,7 +112,7 @@ Alguns sistemas de arquivos não podem ser reduzidos. Criptografia, LVM, RAID e 
 ::option[Excluir a tabela de partições e deixar o sistema de arquivos recriá-la.]{#disk-partitioning-delete-table explanation="Um sistema de arquivos não reconstrói uma tabela de partições segura como parte da redução normal."}
 :::
 
-Use o laboratório [Gerenciamento de Partições e Sistemas de Arquivos Linux](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845) em seu disco virtual secundário designado; não o substitua por um disco do host.
+Use o laboratório [Gerenciamento de Partições e Sistemas de Arquivos Linux](https://labex.io/pt/labs/comptia-manage-linux-partitions-and-filesystems-590845) em seu disco virtual secundário designado; não o substitua por um disco do host.
 
 ## Resumo
 

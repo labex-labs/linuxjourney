@@ -57,7 +57,7 @@ Das Veröffentlichungsmodell beschreibt, wie eine Distribution wichtige Software
 
 ## Linux-Distributionen für Einsteiger
 
-Wenn Linux für dich neu ist, beginne mit Distributionen, die eine reibungslose Installation, gute Dokumentation und ein ausgereiftes Desktop-Erlebnis bieten. [Ubuntu](https://labex.io/lesson/ubuntu) und [Linux Mint](https://labex.io/lesson/linux-mint) sind verbreitete Einstiegspunkte, weil sie einfach zu installieren und umfassend dokumentiert sind. Auch openSUSE kann zugänglich sein, besonders wenn du grafische Verwaltungswerkzeuge bevorzugst.
+Wenn Linux für dich neu ist, beginne mit Distributionen, die eine reibungslose Installation, gute Dokumentation und ein ausgereiftes Desktop-Erlebnis bieten. [Ubuntu](https://labex.io/de/lesson/ubuntu) und [Linux Mint](https://labex.io/de/lesson/linux-mint) sind verbreitete Einstiegspunkte, weil sie einfach zu installieren und umfassend dokumentiert sind. Auch openSUSE kann zugänglich sein, besonders wenn du grafische Verwaltungswerkzeuge bevorzugst.
 
 Einsteigerfreundlich bedeutet nicht zwangsläufig simpel. Meist bedeutet es sinnvolle Standardwerte, eine große Community und weniger Überraschungen im Alltag.
 
@@ -70,13 +70,13 @@ Einsteigerfreundlich bedeutet nicht zwangsläufig simpel. Meist bedeutet es sinn
 
 ## Linux-Distributionen für Entwickler und erfahrene Nutzer
 
-Manche Nutzer wünschen mehr Systemkontrolle, neuere Software oder einen praktischeren Einrichtungsprozess. [Fedora](https://labex.io/lesson/fedora) ist bei Entwicklern beliebt, weil es sich schnell entwickelt und dennoch ein ausgereiftes Erlebnis anstrebt. [Arch Linux](https://labex.io/lesson/arch-linux) spricht Nutzer an, die ein Rolling Release und direkte Kontrolle über die Systemeinrichtung möchten. [Gentoo](https://labex.io/lesson/gentoo) ist noch spezialisierter und bietet erfahrenen Nutzern durch quellbasierte Paketerstellung tiefe Kontrolle.
+Manche Nutzer wünschen mehr Systemkontrolle, neuere Software oder einen praktischeren Einrichtungsprozess. [Fedora](https://labex.io/de/lesson/fedora) ist bei Entwicklern beliebt, weil es sich schnell entwickelt und dennoch ein ausgereiftes Erlebnis anstrebt. [Arch Linux](https://labex.io/de/lesson/arch-linux) spricht Nutzer an, die ein Rolling Release und direkte Kontrolle über die Systemeinrichtung möchten. [Gentoo](https://labex.io/de/lesson/gentoo) ist noch spezialisierter und bietet erfahrenen Nutzern durch quellbasierte Paketerstellung tiefe Kontrolle.
 
 Diese Distributionen können hervorragend sein, ergeben aber meist mehr Sinn, wenn du bereits weißt, welchen Arbeitsablauf du möchtest.
 
 ## Linux-Distributionen für Server und Stabilität
 
-Wenn Vorhersehbarkeit und langfristige Zuverlässigkeit im Vordergrund stehen, sind stabile Veröffentlichungsmodelle wichtiger als visuelle Ausgereiftheit. [Debian](https://labex.io/lesson/debian) ist für seinen konservativen Ansatz und guten Ruf auf Servern bekannt. [Red Hat Enterprise Linux](https://labex.io/lesson/red-hat-enterprise-linux) richtet sich an Unternehmensumgebungen, in denen Unterstützung, Zertifizierungen und lange Lebenszyklen wichtig sind.
+Wenn Vorhersehbarkeit und langfristige Zuverlässigkeit im Vordergrund stehen, sind stabile Veröffentlichungsmodelle wichtiger als visuelle Ausgereiftheit. [Debian](https://labex.io/de/lesson/debian) ist für seinen konservativen Ansatz und guten Ruf auf Servern bekannt. [Red Hat Enterprise Linux](https://labex.io/de/lesson/red-hat-enterprise-linux) richtet sich an Unternehmensumgebungen, in denen Unterstützung, Zertifizierungen und lange Lebenszyklen wichtig sind.
 
 Ubuntu ist ebenfalls auf Servern weit verbreitet, besonders wenn ein großes Ökosystem und vertraute Werkzeuge gefragt sind. Die richtige Wahl hängt davon ab, ob du gemeinschaftlich getragene Stabilität, kommerzielle Unterstützung oder eine Mischung aus beidem bevorzugst.
 
@@ -84,12 +84,12 @@ Ubuntu ist ebenfalls auf Servern weit verbreitet, besonders wenn ein großes Ök
 
 Für eine schnelle Orientierung sind dies verbreitete Ausgangspunkte:
 
-- **Für Einsteiger**: [Ubuntu](https://labex.io/lesson/ubuntu) oder [Linux Mint](https://labex.io/lesson/linux-mint)
-- **Für Entwickler**: [Fedora](https://labex.io/lesson/fedora)
-- **Für Stabilität**: [Debian](https://labex.io/lesson/debian)
-- **Für maximale Kontrolle**: [Arch Linux](https://labex.io/lesson/arch-linux) oder [Gentoo](https://labex.io/lesson/gentoo)
-- **Für Unternehmensumgebungen**: [Red Hat Enterprise Linux](https://labex.io/lesson/red-hat-enterprise-linux)
-- **Für Cybersicherheit**: [Linux für Cybersicherheit](https://labex.io/lesson/best-linux-distro-for-cybersecurity)
+- **Für Einsteiger**: [Ubuntu](https://labex.io/de/lesson/ubuntu) oder [Linux Mint](https://labex.io/de/lesson/linux-mint)
+- **Für Entwickler**: [Fedora](https://labex.io/de/lesson/fedora)
+- **Für Stabilität**: [Debian](https://labex.io/de/lesson/debian)
+- **Für maximale Kontrolle**: [Arch Linux](https://labex.io/de/lesson/arch-linux) oder [Gentoo](https://labex.io/de/lesson/gentoo)
+- **Für Unternehmensumgebungen**: [Red Hat Enterprise Linux](https://labex.io/de/lesson/red-hat-enterprise-linux)
+- **Für Cybersicherheit**: [Linux für Cybersicherheit](https://labex.io/de/lesson/best-linux-distro-for-cybersecurity)
 
 Dies sind keine universellen Antworten, sondern nützliche Ausgangspunkte für einen Vergleich nach Zielen statt allein nach Popularität.
 
@@ -97,14 +97,14 @@ Dies sind keine universellen Antworten, sondern nützliche Ausgangspunkte für e
 
 Einige Distributionen werden häufig empfohlen, weil sie unterschiedliche Aufgaben gut lösen:
 
-- [Debian](https://labex.io/lesson/debian): stabil, grundlegend und weithin angesehen
-- [Ubuntu](https://labex.io/lesson/ubuntu): einsteigerfreundlich und auf Desktop- wie Serversystemen weit verbreitet
-- [Fedora](https://labex.io/lesson/fedora): modern, entwicklerfreundlich und eng mit dem Red-Hat-Ökosystem verbunden
-- [Linux Mint](https://labex.io/lesson/linux-mint): auf den Desktop ausgerichtet und besonders angenehm für neue Nutzer
-- [Arch Linux](https://labex.io/lesson/arch-linux): Rolling Release mit ausgeprägter Do-it-yourself-Kultur
-- [openSUSE](https://labex.io/lesson/opensuse): flexibel, ausgereift und für YaST sowie mehrere Veröffentlichungsmodelle bekannt
-- [Gentoo](https://labex.io/lesson/gentoo): quellbasiert und stark anpassbar
-- [Red Hat Enterprise Linux](https://labex.io/lesson/red-hat-enterprise-linux): unternehmensorientiert mit kommerzieller Unterstützung
+- [Debian](https://labex.io/de/lesson/debian): stabil, grundlegend und weithin angesehen
+- [Ubuntu](https://labex.io/de/lesson/ubuntu): einsteigerfreundlich und auf Desktop- wie Serversystemen weit verbreitet
+- [Fedora](https://labex.io/de/lesson/fedora): modern, entwicklerfreundlich und eng mit dem Red-Hat-Ökosystem verbunden
+- [Linux Mint](https://labex.io/de/lesson/linux-mint): auf den Desktop ausgerichtet und besonders angenehm für neue Nutzer
+- [Arch Linux](https://labex.io/de/lesson/arch-linux): Rolling Release mit ausgeprägter Do-it-yourself-Kultur
+- [openSUSE](https://labex.io/de/lesson/opensuse): flexibel, ausgereift und für YaST sowie mehrere Veröffentlichungsmodelle bekannt
+- [Gentoo](https://labex.io/de/lesson/gentoo): quellbasiert und stark anpassbar
+- [Red Hat Enterprise Linux](https://labex.io/de/lesson/red-hat-enterprise-linux): unternehmensorientiert mit kommerzieller Unterstützung
 
 ## Debian, Ubuntu, Fedora und weitere Möglichkeiten
 
@@ -134,9 +134,9 @@ Sobald du eine Distribution verstehst, wird der Wechsel zu einer anderen deutlic
 
 Nach dem Vergleich empfehlen sich diese LabEx-Kurse:
 
-1. **[Schnelleinstieg in Linux](https://labex.io/courses/quick-start-with-linux)** – Baue eine praktische Grundlage auf, bevor du dich längerfristig für eine Distribution entscheidest.
-2. **[Linux für Einsteiger](https://labex.io/courses/linux-for-noobs)** – Folge einer einsteigerfreundlichen Einführung in Linux-Konzepte und -Arbeitsabläufe.
-3. **[Linux-Befehle online üben](https://labex.io/courses/linux-basic-commands-practice-online)** – Stärke Befehlszeilenkenntnisse, die sich auf die meisten Distributionen übertragen lassen.
+1. **[Schnelleinstieg in Linux](https://labex.io/de/courses/quick-start-with-linux)** – Baue eine praktische Grundlage auf, bevor du dich längerfristig für eine Distribution entscheidest.
+2. **[Linux für Einsteiger](https://labex.io/de/courses/linux-for-noobs)** – Folge einer einsteigerfreundlichen Einführung in Linux-Konzepte und -Arbeitsabläufe.
+3. **[Linux-Befehle online üben](https://labex.io/de/courses/linux-basic-commands-practice-online)** – Stärke Befehlszeilenkenntnisse, die sich auf die meisten Distributionen übertragen lassen.
 
 ## Zusammenfassung
 

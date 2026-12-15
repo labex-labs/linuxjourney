@@ -105,7 +105,7 @@ systemd 기반 시스템에서는 fstab을 편집한 뒤 관리자 설정을 다
 ::option[셸 기록만 읽고 fstab은 무시하기 때문입니다.]{#fstab-mount-a-history explanation="이 명령은 대상 항목을 찾기 위해 fstab을 참조합니다."}
 :::
 
-[리눅스 파티션과 파일 시스템 관리하기](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845)에서 복구에 안전한 실습용 보조 저장 장치를 사용해 연습하십시오.
+[리눅스 파티션과 파일 시스템 관리하기](https://labex.io/ko/labs/comptia-manage-linux-partitions-and-filesystems-590845)에서 복구에 안전한 실습용 보조 저장 장치를 사용해 연습하십시오.
 
 ## 요약
 

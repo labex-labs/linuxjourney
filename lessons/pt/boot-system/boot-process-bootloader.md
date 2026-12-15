@@ -88,7 +88,7 @@ Faça uma alteração limitada na fonte, execute o comando de geração document
 ::option[Uma geração posterior pode sobrescrever a alteração manual.]{#bootloader-regeneration-overwrites .correct explanation="Configurações persistentes geralmente pertencem às fontes e ao fluxo de geração da distribuição."}
 :::
 
-Use [Personalizar o Menu de Inicialização GRUB2 no Linux](https://labex.io/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859) somente no ambiente de laboratório com recursos de recuperação.
+Use [Personalizar o Menu de Inicialização GRUB2 no Linux](https://labex.io/pt/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859) somente no ambiente de laboratório com recursos de recuperação.
 
 ## Resumo
 

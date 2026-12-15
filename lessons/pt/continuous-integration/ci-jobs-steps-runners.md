@@ -60,7 +60,7 @@ Jobs diferentes podem rodar em paralelo. Cada job hospedado pelo GitHub recebe s
 ::option[Definindo needs para o segundo job aguardar o build.]{#ci-jobs-steps-runners-separate-jobs-b explanation="Needs controla a ordem. O arquivo do build ainda precisa ser transferido entre os runners."}
 :::
 
-Para escrever e executar um fluxo em um repositório do GitHub, experimente [GitHub Actions para iniciantes](https://labex.io/courses/github-actions-for-beginners). O curso prático exige uma conta do GitHub.
+Para escrever e executar um fluxo em um repositório do GitHub, experimente [GitHub Actions para iniciantes](https://labex.io/pt/courses/github-actions-for-beginners). O curso prático exige uma conta do GitHub.
 
 ## Resumo
 

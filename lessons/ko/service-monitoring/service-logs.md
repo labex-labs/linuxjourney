@@ -61,7 +61,7 @@ $ grep -F 'request=r17 ' requests.log
 ::option[특정 데이터베이스 디스크에 장애가 발생했습니다.]{#service-logs-evidence-limit-b explanation="로그에는 디스크를 확인한 내용이 없습니다."}
 :::
 
-Linux 호스트에서 서비스 기록을 검색하는 연습은 [사고 대응을 위한 로그 분석](https://labex.io/labs/linux-monitoring-and-incident-response-log-analysis-594586) 실습에서 할 수 있습니다.
+Linux 호스트에서 서비스 기록을 검색하는 연습은 [사고 대응을 위한 로그 분석](https://labex.io/ko/labs/linux-monitoring-and-incident-response-log-analysis-594586) 실습에서 할 수 있습니다.
 
 ## 요약
 

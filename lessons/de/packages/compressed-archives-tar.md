@@ -110,7 +110,7 @@ Tar-Implementierungen können mit Komprimierern wie bzip2 und xz arbeiten, die i
 ::option[Ja; tar verschlüsselt jedes Mitglied, bevor gzip es verarbeitet.]{#tar-gzip-tar-encrypt explanation="Tar archiviert Mitglieder, verschlüsselt ihre Inhalte aber nicht automatisch."}
 :::
 
-Übe mit entbehrlichen Dateien in [Dateipaketierung und -komprimierung](https://labex.io/labs/linux-file-packaging-and-compression-385413) und wende anschließend Prüfung und Staging in [Eine Sicherung mit tar erstellen und wiederherstellen](https://labex.io/labs/comptia-create-and-restore-a-backup-with-tar-in-linux-590843) an.
+Übe mit entbehrlichen Dateien in [Dateipaketierung und -komprimierung](https://labex.io/de/labs/linux-file-packaging-and-compression-385413) und wende anschließend Prüfung und Staging in [Eine Sicherung mit tar erstellen und wiederherstellen](https://labex.io/de/labs/comptia-create-and-restore-a-backup-with-tar-in-linux-590843) an.
 
 ## Zusammenfassung
 

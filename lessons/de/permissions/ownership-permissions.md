@@ -84,7 +84,7 @@ Die Option `-R` ändert Eigentum rekursiv, doch ein weit gefasster rekursiver Be
 ::option[Sie bleiben unverändert, sofern kein gesonderter Vorgang sie ändert.]{#ownership-permissions-mode-unchanged .correct explanation="Eigentumsfelder und Modusbits sind getrennte Metadaten; die Änderung der Gruppe gewährt nicht von sich aus neue Gruppenbits."}
 :::
 
-Das Lab [Linux-Benutzer, -Gruppen und Dateiberechtigungen](https://labex.io/labs/linux-linux-user-group-and-file-permissions-18002) behandelt in einer isolierten Übungsumgebung das Prüfen und Ändern von Eigentum zusammen mit Dateimodi.
+Das Lab [Linux-Benutzer, -Gruppen und Dateiberechtigungen](https://labex.io/de/labs/linux-linux-user-group-and-file-permissions-18002) behandelt in einer isolierten Übungsumgebung das Prüfen und Ändern von Eigentum zusammen mit Dateimodi.
 
 ## Zusammenfassung
 

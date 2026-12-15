@@ -94,7 +94,7 @@ Apagar manualmente arquivos de `/boot` deixa pacotes e carregador inconsistentes
 ::option[Uma alternativa funcional selecionável pelo carregador.]{#kernel-installation-known-good-fallback .correct explanation="Ela oferece recuperação caso o novo kernel falhe com o hardware ou as cargas."}
 :::
 
-O laboratório [Personalizar o Menu de Inicialização GRUB2 no Linux](https://labex.io/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859) oferece um ambiente seguro para entender várias entradas.
+O laboratório [Personalizar o Menu de Inicialização GRUB2 no Linux](https://labex.io/pt/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859) oferece um ambiente seguro para entender várias entradas.
 
 ## Resumo
 

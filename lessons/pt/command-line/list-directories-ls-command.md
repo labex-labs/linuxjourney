@@ -148,7 +148,7 @@ Alguns sistemas exibem a saída de `ls` em cores diferentes conforme o tipo de a
 
 Para reforçar sua compreensão do comando `ls`, experimente este laboratório prático:
 
-- **[Comando ls do Linux: Listagem de Conteúdo](https://labex.io/labs/linux-linux-ls-command-content-listing-219205)** — Pratique o uso de `ls` para listar e analisar com eficiência o conteúdo de arquivos e diretórios. Você aprenderá opções para listagens detalhadas, exibição de arquivos ocultos, tamanhos legíveis e técnicas de classificação.
+- **[Comando ls do Linux: Listagem de Conteúdo](https://labex.io/pt/labs/linux-linux-ls-command-content-listing-219205)** — Pratique o uso de `ls` para listar e analisar com eficiência o conteúdo de arquivos e diretórios. Você aprenderá opções para listagens detalhadas, exibição de arquivos ocultos, tamanhos legíveis e técnicas de classificação.
 
 Esse laboratório ajudará você a aplicar os conceitos em um cenário real e a ganhar confiança na listagem de diretórios no Linux.
 

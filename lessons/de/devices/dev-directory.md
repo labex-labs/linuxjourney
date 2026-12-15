@@ -74,7 +74,7 @@ Verwende zuerst schreibgeschützte Erkundungswerkzeuge, bestätige den genauen K
 ::option[Linux wandelt jeden Schreibvorgang auf einem Gerät in eine schreibgeschützte Auflistung um.]{#dev-directory-write-listing explanation="Der Treiber legt die Schreibsemantik fest; der Kernel wandelt Schreibvorgänge nicht allgemein in Auflistungen um."}
 :::
 
-Nutze das Lab [Hardwaregeräte unter Linux erkunden](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861) für schreibgeschützte Untersuchungen in einer kontrollierten Umgebung.
+Nutze das Lab [Hardwaregeräte unter Linux erkunden](https://labex.io/de/labs/comptia-explore-hardware-devices-in-linux-590861) für schreibgeschützte Untersuchungen in einer kontrollierten Umgebung.
 
 ## Zusammenfassung
 

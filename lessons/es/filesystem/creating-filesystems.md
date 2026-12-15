@@ -89,7 +89,7 @@ Registra el UUID para la configuración posterior del montaje. Crear un sistema 
 ::option[Crear desde cero el directorio `/dev` del kernel.]{#creating-filesystems-create-dev explanation="La gestión de nodos de dispositivo es independiente del formateo de un destino."}
 :::
 
-Utiliza [Gestionar particiones y sistemas de archivos de Linux](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845) únicamente en el disco secundario desechable del laboratorio.
+Utiliza [Gestionar particiones y sistemas de archivos de Linux](https://labex.io/es/labs/comptia-manage-linux-partitions-and-filesystems-590845) únicamente en el disco secundario desechable del laboratorio.
 
 ## Resumen
 

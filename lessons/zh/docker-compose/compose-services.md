@@ -67,7 +67,7 @@ $ docker compose start toolbox
 ::option[在另一个项目的容器列表里找。]{#compose-services-stopped-service-b explanation="工具容器属于当前项目。"}
 :::
 
-想进一步练习容器和 Compose，可以参考 [Docker 命令实验](https://labex.io/courses/docker-command-labs)。
+想进一步练习容器和 Compose，可以参考 [Docker 命令实验](https://labex.io/zh/courses/docker-command-labs)。
 
 ## 总结
 

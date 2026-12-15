@@ -96,7 +96,7 @@ Las utilidades pueden distribuirse por separado, normalmente en paquetes como `u
 ::option[Sí; `lspci` instala automáticamente un controlador apropiado.]{#listing-devices-installs-driver explanation="La orden es una herramienta de inventario y no instala paquetes de controladores."}
 :::
 
-Utiliza [Explorar dispositivos de hardware en Linux](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861) para comparar estas vistas de subsistemas en un equipo controlado.
+Utiliza [Explorar dispositivos de hardware en Linux](https://labex.io/es/labs/comptia-explore-hardware-devices-in-linux-590861) para comparar estas vistas de subsistemas en un equipo controlado.
 
 ## Resumen
 

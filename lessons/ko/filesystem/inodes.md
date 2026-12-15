@@ -100,7 +100,7 @@ $ df -i
 ::option[파일 소유자가 inode 레이아웃을 각각 선택하기 때문입니다.]{#inodes-owner-layout explanation="메타데이터 구조는 파일 시스템 구현과 형식이 결정합니다."}
 :::
 
-[리눅스 파일과 디렉터리 관리하기](https://labex.io/labs/comptia-manage-files-and-directories-in-linux-590835)에서 폐기 가능한 파일의 inode 번호와 링크 수를 비교해 보십시오.
+[리눅스 파일과 디렉터리 관리하기](https://labex.io/ko/labs/comptia-manage-files-and-directories-in-linux-590835)에서 폐기 가능한 파일의 inode 번호와 링크 수를 비교해 보십시오.
 
 ## 요약
 

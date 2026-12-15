@@ -79,7 +79,7 @@ Portanto, fechar um terminal não garante que todos os comandos iniciados nele t
 ::option[Os processos podem tratar ou evitar o hangup e ser gerenciados independentemente.]{#controlling-terminal-hangup-handling .correct explanation="A disposição dos sinais, o comportamento do shell, os multiplexadores e os supervisores podem permitir que um processo continue após o fechamento do terminal."}
 :::
 
-O laboratório [Gerenciamento e Monitoramento de Processos Linux](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) oferece um ambiente seguro para comparar tarefas em primeiro e segundo plano e seus campos `TTY`.
+O laboratório [Gerenciamento e Monitoramento de Processos Linux](https://labex.io/pt/labs/comptia-manage-and-monitor-linux-processes-590864) oferece um ambiente seguro para comparar tarefas em primeiro e segundo plano e seus campos `TTY`.
 
 ## Resumo
 

@@ -84,7 +84,7 @@ A opção `-R` altera a propriedade recursivamente, mas um comando recursivo amp
 ::option[Eles permanecem como estavam, a menos que outra operação os altere.]{#ownership-permissions-mode-unchanged .correct explanation="Os campos de propriedade e os bits de modo são metadados separados; alterar o grupo não concede por si só novos bits ao grupo."}
 :::
 
-Para praticar em um ambiente isolado, o laboratório [Usuários, Grupos e Permissões de Arquivos no Linux](https://labex.io/labs/linux-linux-user-group-and-file-permissions-18002) aborda a inspeção e a modificação da propriedade junto com os modos dos arquivos.
+Para praticar em um ambiente isolado, o laboratório [Usuários, Grupos e Permissões de Arquivos no Linux](https://labex.io/pt/labs/linux-linux-user-group-and-file-permissions-18002) aborda a inspeção e a modificação da propriedade junto com os modos dos arquivos.
 
 ## Resumo
 

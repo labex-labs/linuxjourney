@@ -65,7 +65,7 @@ Fiez-vous à l’identifiant pour nommer un commit précis. Plusieurs commits pe
 ::option[Grâce à l’identifiant du commit.]{#git-commits-identify-snapshot-b .correct explanation="Chaque identifiant permet de désigner une entrée précise."}
 :::
 
-Pour vous entraîner à indexer des changements et à créer des commits dans un terminal en ligne, essayez [Votre premier atelier Git](https://labex.io/tutorials/git-your-first-git-lab-92739).
+Pour vous entraîner à indexer des changements et à créer des commits dans un terminal en ligne, essayez [Votre premier atelier Git](https://labex.io/fr/tutorials/git-your-first-git-lab-92739).
 
 ## Résumé
 

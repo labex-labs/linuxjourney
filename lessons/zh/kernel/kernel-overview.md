@@ -73,7 +73,7 @@ Linux 通常被称为单体内核，因为核心服务和许多驱动程序都�
 ::option[包含设备驱动程序的软件包归档。]{#kernel-overview-package-archive explanation="软件包可以分发软件，但系统调用是运行时执行接口。"}
 :::
 
-可通过[在 Linux 中管理内核模块](https://labex.io/labs/comptia-manage-kernel-modules-in-linux-590865)，在受控环境中观察内核的一个模块化组成部分。
+可通过[在 Linux 中管理内核模块](https://labex.io/zh/labs/comptia-manage-kernel-modules-in-linux-590865)，在受控环境中观察内核的一个模块化组成部分。
 
 ## 总结
 

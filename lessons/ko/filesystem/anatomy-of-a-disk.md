@@ -88,7 +88,7 @@ $ sudo parted --list
 ::option[`SIZE`]{#anatomy-disk-size-field explanation="크기는 파일 시스템 유형이 아니라 용량을 보고합니다."}
 :::
 
-이 계층을 연습할 때는 [리눅스 파티션과 파일 시스템 관리하기](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845)를 폐기 가능한 저장 장치에서만 사용하십시오.
+이 계층을 연습할 때는 [리눅스 파티션과 파일 시스템 관리하기](https://labex.io/ko/labs/comptia-manage-linux-partitions-and-filesystems-590845)를 폐기 가능한 저장 장치에서만 사용하십시오.
 
 ## 요약
 

@@ -70,7 +70,7 @@ Retome uma parada por controle de tarefas com `SIGCONT` quando for apropriado. U
 
 Os códigos de estado são observações, não diagnósticos. Combine-os com tempo decorrido, uso da CPU, canais de espera, relações entre pais e filhos, logs e amostras repetidas. Uma tarefa pode mudar de estado entre o instante em que o kernel o informa e o momento em que você lê a tela.
 
-O laboratório [Gerenciamento e Monitoramento de Processos Linux](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) oferece um ambiente seguro para observar tarefas em primeiro plano, dormindo, interrompidas e encerradas.
+O laboratório [Gerenciamento e Monitoramento de Processos Linux](https://labex.io/pt/labs/comptia-manage-and-monitor-linux-processes-590864) oferece um ambiente seguro para observar tarefas em primeiro plano, dormindo, interrompidas e encerradas.
 
 ## Resumo
 

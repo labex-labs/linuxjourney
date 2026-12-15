@@ -122,7 +122,7 @@ Mova os shells para fora da árvore, encerre de forma limpa a aplicação respon
 ::option[O UUID do sistema de arquivos é maior que o nome do dispositivo.]{#mount-umount-uuid-length explanation="O comprimento do identificador não tem relação com as verificações de estado ocupado."}
 :::
 
-Use o laboratório [Gerenciamento de Partições e Sistemas de Arquivos Linux](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845) para praticar no armazenamento descartável designado.
+Use o laboratório [Gerenciamento de Partições e Sistemas de Arquivos Linux](https://labex.io/pt/labs/comptia-manage-linux-partitions-and-filesystems-590845) para praticar no armazenamento descartável designado.
 
 ## Resumo
 

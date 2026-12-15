@@ -75,7 +75,7 @@ Auf `web-01` wurde die Anmeldung akzeptiert und `sudo` erlaubte während der Sit
 ::option[Ein Ergebniseintrag für den Befehl aus genau dieser Anfrage.]{#security-event-correlation-completion-result .correct explanation="Ein passender Eintrag kann zeigen, wie der Befehl endete."}
 :::
 
-Um weitere Authentifizierungs- und sudo-Einträge zu filtern und zu vergleichen, probiere die [Analyse von Systemprotokollen](https://labex.io/tutorials/linux-system-log-analysis-656124) aus.
+Um weitere Authentifizierungs- und sudo-Einträge zu filtern und zu vergleichen, probiere die [Analyse von Systemprotokollen](https://labex.io/de/tutorials/linux-system-log-analysis-656124) aus.
 
 ## Zusammenfassung
 

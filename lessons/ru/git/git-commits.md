@@ -65,7 +65,7 @@ a12c345 Set the homepage heading
 ::option[По идентификатору коммита.]{#git-commits-identify-snapshot-b .correct explanation="Идентификатор позволяет указать конкретную запись."}
 :::
 
-Чтобы потренироваться работать с индексом и коммитами в терминале браузера, попробуйте [первую лабораторную работу по Git](https://labex.io/tutorials/git-your-first-git-lab-92739).
+Чтобы потренироваться работать с индексом и коммитами в терминале браузера, попробуйте [первую лабораторную работу по Git](https://labex.io/ru/tutorials/git-your-first-git-lab-92739).
 
 ## Итоги
 

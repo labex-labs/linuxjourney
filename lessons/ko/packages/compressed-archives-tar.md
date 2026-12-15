@@ -110,7 +110,7 @@ tar 구현은 bzip2 및 xz 같은 압축 도구와 함께 작동할 수 있으�
 ::option[그렇습니다. tar가 gzip에 전달하기 전에 모든 멤버를 암호화합니다.]{#tar-gzip-tar-encrypt explanation="tar는 멤버를 아카이브하지만 내용을 자동으로 암호화하지 않습니다."}
 :::
 
-[파일 패키징과 압축](https://labex.io/labs/linux-file-packaging-and-compression-385413)에서 폐기해도 되는 파일로 연습한 다음, [tar로 백업 생성 및 복원하기](https://labex.io/labs/comptia-create-and-restore-a-backup-with-tar-in-linux-590843)에서 검사와 스테이징 절차를 적용해 보십시오.
+[파일 패키징과 압축](https://labex.io/ko/labs/linux-file-packaging-and-compression-385413)에서 폐기해도 되는 파일로 연습한 다음, [tar로 백업 생성 및 복원하기](https://labex.io/ko/labs/comptia-create-and-restore-a-backup-with-tar-in-linux-590843)에서 검사와 스테이징 절차를 적용해 보십시오.
 
 ## 요약
 

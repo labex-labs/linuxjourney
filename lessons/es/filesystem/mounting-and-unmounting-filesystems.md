@@ -122,7 +122,7 @@ Saca los shells del árbol, detén limpiamente la aplicación responsable y desm
 ::option[Que el UUID sea más largo que el nombre del dispositivo.]{#mount-umount-uuid-length explanation="La longitud de la cadena del identificador no guarda relación con las comprobaciones de ocupación."}
 :::
 
-Utiliza [Gestionar particiones y sistemas de archivos de Linux](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845) para practicar con el almacenamiento desechable designado.
+Utiliza [Gestionar particiones y sistemas de archivos de Linux](https://labex.io/es/labs/comptia-manage-linux-partitions-and-filesystems-590845) para practicar con el almacenamiento desechable designado.
 
 ## Resumen
 

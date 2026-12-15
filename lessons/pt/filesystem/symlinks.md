@@ -117,7 +117,7 @@ As permissões mostradas como `lrwxrwxrwx` não são uma concessão geral de ace
 ::option[Todos os links físicos existentes no sistema de arquivos.]{#symlinks-readlink-all-hard explanation="A descoberta de links físicos exige buscas no sistema de arquivos que considerem inodes e não tem relação com o texto de destino do link simbólico."}
 :::
 
-Use o laboratório [Gerenciamento de Arquivos e Diretórios no Linux](https://labex.io/labs/comptia-manage-files-and-directories-in-linux-590835) para praticar links em arquivos descartáveis e comparar números de inodes.
+Use o laboratório [Gerenciamento de Arquivos e Diretórios no Linux](https://labex.io/pt/labs/comptia-manage-files-and-directories-in-linux-590835) para praticar links em arquivos descartáveis e comparar números de inodes.
 
 ## Resumo
 

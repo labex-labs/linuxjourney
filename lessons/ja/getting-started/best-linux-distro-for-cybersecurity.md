@@ -18,7 +18,7 @@ meta_keywords: "サイバーセキュリティ向け Linux, セキュリティ L
 
 ## セキュリティ特化型ディストロは必要か
 
-Linux 初心者には、必ずしも最良の出発点ではありません。[Ubuntu](https://labex.io/lesson/ubuntu) や [Debian](https://labex.io/lesson/debian) で基礎を学び、後からツールを追加したり専門環境へ移ったりできます。
+Linux 初心者には、必ずしも最良の出発点ではありません。[Ubuntu](https://labex.io/ja/lesson/ubuntu) や [Debian](https://labex.io/ja/lesson/debian) で基礎を学び、後からツールを追加したり専門環境へ移ったりできます。
 
 準備済みのペネトレーションテスト用ツール群、プライバシー重視のライブシステム、多数の攻撃的セキュリティツールなど、必要な理由が分かっている場合に適します。
 
@@ -89,7 +89,7 @@ Kali より範囲が少し広く、セキュリティに加えてプライバシ
 
 広く認知されたペネトレーションテスト環境なら **Kali Linux**、プライバシーと軽量性も重視するなら **Parrot OS**、Arch に慣れ膨大なツール群が必要なら **BlackArch**、匿名性と痕跡を残さないことが最優先なら **Tails** を検討します。
 
-一度にすべて導入せず、実際の目的に合う1つを選び、実践技能を築いてください。汎用 Linux の比較には [Linux ディストリビューションの選び方](https://labex.io/lesson/choosing-a-linux-distribution) を参照してください。
+一度にすべて導入せず、実際の目的に合う1つを選び、実践技能を築いてください。汎用 Linux の比較には [Linux ディストリビューションの選び方](https://labex.io/ja/lesson/choosing-a-linux-distribution) を参照してください。
 
 ## 関連資料
 
@@ -99,9 +99,9 @@ Kali より範囲が少し広く、セキュリティに加えてプライバシ
 - [BlackArch Linux](https://www.blackarch.org/index.html)
 - [Tails](https://tails.net/)
 
-1. **[初心者のための Kali Linux](https://labex.io/courses/kali-linux-for-beginners)** - Kali と一般的な用途をガイド付きで学びます。
-2. **[初心者のためのペネトレーションテスト](https://labex.io/courses/penetration-testing-for-beginners)** - 攻撃的セキュリティ概念の実用的な基礎を築きます。
-3. **[初心者のための Nmap](https://labex.io/courses/nmap-for-beginners)** - セキュリティ向け Linux でよく使うツールを学びます。
+1. **[初心者のための Kali Linux](https://labex.io/ja/courses/kali-linux-for-beginners)** - Kali と一般的な用途をガイド付きで学びます。
+2. **[初心者のためのペネトレーションテスト](https://labex.io/ja/courses/penetration-testing-for-beginners)** - 攻撃的セキュリティ概念の実用的な基礎を築きます。
+3. **[初心者のための Nmap](https://labex.io/ja/courses/nmap-for-beginners)** - セキュリティ向け Linux でよく使うツールを学びます。
 
 ## まとめ
 

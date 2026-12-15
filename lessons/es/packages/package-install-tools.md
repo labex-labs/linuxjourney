@@ -93,7 +93,7 @@ Para una inspección concreta, prefiere un nombre de paquete específico y un fo
 ::option[`dpkg-deb --contents`]{#package-install-tools-deb-contents explanation="Esta orden examina el contenido de un archivo Debian, no la base de datos RPM instalada."}
 :::
 
-Utiliza [Gestionar paquetes con RPM](https://labex.io/labs/rhel-managing-packages-with-rpm-in-linux-590868) para practicar consultas de archivos y comprobaciones de integridad en un sistema aislado.
+Utiliza [Gestionar paquetes con RPM](https://labex.io/es/labs/rhel-managing-packages-with-rpm-in-linux-590868) para practicar consultas de archivos y comprobaciones de integridad en un sistema aislado.
 
 ## Resumen
 

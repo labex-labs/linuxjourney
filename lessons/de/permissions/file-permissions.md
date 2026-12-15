@@ -94,7 +94,7 @@ Im Beispiel lautet das Tripel des Eigentümers `rwx`, während Gruppe und andere
 ::option[Lesen und Ausführen.]{#file-permissions-group-read-execute .correct explanation="Das mittlere Tripel lautet `r-x` und gewährt damit Lesen und Ausführen, aber kein Schreiben."}
 :::
 
-Probiere zur Festigung dieser Konzepte das Lab [Linux-Benutzer, -Gruppen und Dateiberechtigungen](https://labex.io/labs/linux-linux-user-group-and-file-permissions-18002) in einer isolierten Umgebung aus. Darin übst du das Lesen von Modi sowie das Ändern von Eigentum und Berechtigungen.
+Probiere zur Festigung dieser Konzepte das Lab [Linux-Benutzer, -Gruppen und Dateiberechtigungen](https://labex.io/de/labs/linux-linux-user-group-and-file-permissions-18002) in einer isolierten Umgebung aus. Darin übst du das Lesen von Modi sowie das Ändern von Eigentum und Berechtigungen.
 
 ## Zusammenfassung
 

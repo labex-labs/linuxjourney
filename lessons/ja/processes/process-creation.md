@@ -75,7 +75,7 @@ $ ps -o pid,ppid,stat,cmd
 ::option[その PID 名前空間の最初のプロセスで、init のような責任を持つ。]{#process-creation-pid-one-init .correct explanation="PID 名前空間内でユーザー空間の監督と回収の基点になります。"}
 :::
 
-[Linux プロセスの管理と監視](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) では、フォアグラウンド・バックグラウンドコマンドを動かしながら親子 ID を観測できます。
+[Linux プロセスの管理と監視](https://labex.io/ja/labs/comptia-manage-and-monitor-linux-processes-590864) では、フォアグラウンド・バックグラウンドコマンドを動かしながら親子 ID を観測できます。
 
 ## まとめ
 

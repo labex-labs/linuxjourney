@@ -88,7 +88,7 @@ Los nombres de dispositivos pueden cambiar y las firmas obsoletas pueden confund
 ::option[`SIZE`]{#anatomy-disk-size-field explanation="El tamaño comunica la capacidad, no el tipo de sistema de archivos."}
 :::
 
-Utiliza [Gestionar particiones y sistemas de archivos de Linux](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845) únicamente sobre almacenamiento desechable para practicar estas capas.
+Utiliza [Gestionar particiones y sistemas de archivos de Linux](https://labex.io/es/labs/comptia-manage-linux-partitions-and-filesystems-590845) únicamente sobre almacenamiento desechable para practicar estas capas.
 
 ## Resumen
 

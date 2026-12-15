@@ -70,7 +70,7 @@ $ ps -o pid,ppid,stat,wchan:24,cmd
 
 状態コードは観測結果で、診断ではありません。経過時間、CPU 使用量、待機チャネル、親関係、ログ、繰り返しサンプルと組み合わせます。カーネルが報告した瞬間から画面を読むまでに状態が変わる場合もあります。
 
-[Linux プロセスの管理と監視](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) では、フォアグラウンド、スリープ中、停止中、終了済みのタスクを安全に観測できます。
+[Linux プロセスの管理と監視](https://labex.io/ja/labs/comptia-manage-and-monitor-linux-processes-590864) では、フォアグラウンド、スリープ中、停止中、終了済みのタスクを安全に観測できます。
 
 ## まとめ
 

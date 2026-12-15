@@ -88,7 +88,7 @@ Gerätenamen können sich ändern, und veraltete Signaturen können die Erkennun
 ::option[`SIZE`]{#anatomy-disk-size-field explanation="Die Größe meldet Kapazität und nicht den Dateisystemtyp."}
 :::
 
-Nutze das Lab [Linux-Partitionen und Dateisysteme verwalten](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845) ausschließlich auf entbehrlichem Speicher, um diese Ebenen zu üben.
+Nutze das Lab [Linux-Partitionen und Dateisysteme verwalten](https://labex.io/de/labs/comptia-manage-linux-partitions-and-filesystems-590845) ausschließlich auf entbehrlichem Speicher, um diese Ebenen zu üben.
 
 ## Zusammenfassung
 

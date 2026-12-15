@@ -79,7 +79,7 @@ Cada execução bem-sucedida de `docker run` cria um contêiner. Ao usar novamen
 ::option[Inicia outro contêiner com o nome demo.]{#docker-run-command-second-new .correct explanation="O Docker cria um novo contêiner com essa imagem e atribui o nome demo."}
 :::
 
-Para praticar como iniciar um contêiner e observar a saída, experimente [Seu primeiro laboratório de Docker](https://labex.io/labs/docker-your-first-docker-lab-92719).
+Para praticar como iniciar um contêiner e observar a saída, experimente [Seu primeiro laboratório de Docker](https://labex.io/pt/labs/docker-your-first-docker-lab-92719).
 
 ## Resumo
 

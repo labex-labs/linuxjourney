@@ -102,7 +102,7 @@ SSD, 플래시 변환 계층, 씬 프로비저닝 저장 장치, 스냅샷 또�
 ::option[프로세스가 정상 종료 경로에 도달했다는 사실입니다.]{#dd-command-normal-exit explanation="종료 상태 0은 명령 수준의 정상 성공을 나타내지만 선택한 대상의 의미상 정확성을 보장하지는 않습니다."}
 :::
 
-원시 하드웨어를 다루기 전에는 일반 파일이나 폐기 가능한 가상 디스크로만 연습하십시오. [리눅스 파티션과 파일 시스템 관리하기](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845)의 파티션 및 파일 시스템 개념이 필수적인 배경을 제공합니다.
+원시 하드웨어를 다루기 전에는 일반 파일이나 폐기 가능한 가상 디스크로만 연습하십시오. [리눅스 파티션과 파일 시스템 관리하기](https://labex.io/ko/labs/comptia-manage-linux-partitions-and-filesystems-590845)의 파티션 및 파일 시스템 개념이 필수적인 배경을 제공합니다.
 
 ## 요약
 

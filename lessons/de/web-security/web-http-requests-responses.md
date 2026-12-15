@@ -68,7 +68,7 @@ Eine Antwort mit `404` meldet, dass der Server die angeforderte Ressource nicht 
 ::option[Du musst /welcome anfragen, um das Ergebnis zu erfahren.]{#web-http-requests-responses-health-scope-c .correct explanation="Die beiden Pfade können sich unterschiedlich verhalten."}
 :::
 
-Mit [Serververbindungen mit curl unter Linux testen](https://labex.io/tutorials/linux-how-to-test-server-connectivity-with-curl-in-linux-415082) kannst du üben, Antwortheader und Erreichbarkeit zu prüfen.
+Mit [Serververbindungen mit curl unter Linux testen](https://labex.io/de/tutorials/linux-how-to-test-server-connectivity-with-curl-in-linux-415082) kannst du üben, Antwortheader und Erreichbarkeit zu prüfen.
 
 ## Zusammenfassung
 

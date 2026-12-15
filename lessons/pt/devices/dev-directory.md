@@ -74,7 +74,7 @@ Use primeiro ferramentas de descoberta somente para leitura, confirme o nó exat
 ::option[O Linux converte toda gravação em dispositivo em uma listagem somente para leitura.]{#dev-directory-write-listing explanation="O driver decide a semântica da gravação; o kernel não converte universalmente gravações em listagens."}
 :::
 
-Use o laboratório [Exploração de Dispositivos de Hardware no Linux](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861) para realizar uma inspeção somente para leitura em um ambiente controlado.
+Use o laboratório [Exploração de Dispositivos de Hardware no Linux](https://labex.io/pt/labs/comptia-explore-hardware-devices-in-linux-590861) para realizar uma inspeção somente para leitura em um ambiente controlado.
 
 ## Resumo
 

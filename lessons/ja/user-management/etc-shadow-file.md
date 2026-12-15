@@ -104,8 +104,8 @@ PAM と NSS は、ローカル shadow ファイル以外の認証・識別情報
 
 管理された環境でアカウント状態と有効期限ポリシーを練習するには、次のハンズオンラボを利用できます。
 
-1. **[useradd、usermod、userdel で Linux ユーザーアカウントを管理する](https://labex.io/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** - `useradd` と `passwd` による新規アカウントの作成と保護から、変更、削除までを練習します。
-2. **[Linux でユーザーアカウントと sudo 権限を設定する](https://labex.io/labs/comptia-configure-user-accounts-and-sudo-privileges-in-linux-590856)** - パスワードポリシーの適用とアカウントの保護を含む、ユーザーアカウントと sudo 権限の管理方法を学びます。
+1. **[useradd、usermod、userdel で Linux ユーザーアカウントを管理する](https://labex.io/ja/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** - `useradd` と `passwd` による新規アカウントの作成と保護から、変更、削除までを練習します。
+2. **[Linux でユーザーアカウントと sudo 権限を設定する](https://labex.io/ja/labs/comptia-configure-user-accounts-and-sudo-privileges-in-linux-590856)** - パスワードポリシーの適用とアカウントの保護を含む、ユーザーアカウントと sudo 権限の管理方法を学びます。
 
 ## まとめ
 

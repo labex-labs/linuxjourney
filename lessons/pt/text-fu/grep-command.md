@@ -129,9 +129,9 @@ Opções como `-q` suprimem a saída comum e param depois que uma correspondênc
 
 Para praticar pesquisas com cadeias fixas e expressões regulares, experimente estes laboratórios:
 
-1. **[Pesquisa de Texto com grep no Linux](https://labex.io/labs/comptia-search-text-with-grep-in-linux-590841)** — Pratique pesquisas básicas, números de linha, âncoras e expressões regulares básicas e estendidas com `grep`.
-2. **[Comando grep do Linux: Pesquisa de Padrões](https://labex.io/labs/linux-linux-grep-command-pattern-searching-219192)** — Aprenda a pesquisar e corresponder padrões em arquivos de texto e a definir padrões complexos com expressões regulares.
-3. **[Agulha no Palheiro](https://labex.io/labs/linux-needle-in-the-haystack-388109)** — Aprenda a usar o poder do comando `grep` para pesquisar padrões específicos, contar ocorrências, extrair valores únicos e combinar vários critérios de pesquisa em diversos arquivos de log.
+1. **[Pesquisa de Texto com grep no Linux](https://labex.io/pt/labs/comptia-search-text-with-grep-in-linux-590841)** — Pratique pesquisas básicas, números de linha, âncoras e expressões regulares básicas e estendidas com `grep`.
+2. **[Comando grep do Linux: Pesquisa de Padrões](https://labex.io/pt/labs/linux-linux-grep-command-pattern-searching-219192)** — Aprenda a pesquisar e corresponder padrões em arquivos de texto e a definir padrões complexos com expressões regulares.
+3. **[Agulha no Palheiro](https://labex.io/pt/labs/linux-needle-in-the-haystack-388109)** — Aprenda a usar o poder do comando `grep` para pesquisar padrões específicos, contar ocorrências, extrair valores únicos e combinar vários critérios de pesquisa em diversos arquivos de log.
 
 ## Resumo
 

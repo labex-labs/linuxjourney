@@ -102,7 +102,7 @@ No empieces con la configuración del sistema ni con datos de otro usuario. Haz 
 
 Para practicar cómo abrir, editar y guardar archivos de texto desde la terminal, prueba este laboratorio práctico:
 
-1. **[Editar archivos de texto en Linux con Vim y Nano](https://labex.io/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** - Practica la creación y edición de archivos, el guardado y la navegación con vi/vim y nano, habilidades esenciales para cualquier usuario de Linux.
+1. **[Editar archivos de texto en Linux con Vim y Nano](https://labex.io/es/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** - Practica la creación y edición de archivos, el guardado y la navegación con vi/vim y nano, habilidades esenciales para cualquier usuario de Linux.
 
 ## Resumen
 

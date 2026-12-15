@@ -53,7 +53,7 @@ Ein interner Dienst für Mitarbeitende kann für ein einzelnes Netz vorgesehen s
 ::option[Sende eine genehmigte Anfrage aus dem Netz der Mitarbeitenden.]{#linux-listening-services-verify-from-client-c .correct explanation="Damit prüfst du den vorgesehenen Zugriffsweg."}
 :::
 
-Um lauschende Dienste auf einem Linux-Host zu prüfen, beginne mit der Übung Audit Listening Services im Kurs [Linux-Sicherheit für DevSecOps](https://labex.io/courses/linux-security-for-devsecops).
+Um lauschende Dienste auf einem Linux-Host zu prüfen, beginne mit der Übung Audit Listening Services im Kurs [Linux-Sicherheit für DevSecOps](https://labex.io/de/courses/linux-security-for-devsecops).
 
 ## Zusammenfassung
 

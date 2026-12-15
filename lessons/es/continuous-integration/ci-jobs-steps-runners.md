@@ -60,7 +60,7 @@ Los trabajos separados pueden ejecutarse al mismo tiempo. Cada trabajo alojado p
 ::option[Configurar needs para que el segundo trabajo espere al primero.]{#ci-jobs-steps-runners-separate-jobs-b explanation="Needs controla el orden. El archivo generado aún debe transferirse entre los ejecutores."}
 :::
 
-Para escribir y ejecutar un flujo en un repositorio de GitHub, prueba [GitHub Actions para principiantes](https://labex.io/courses/github-actions-for-beginners). El curso práctico requiere una cuenta de GitHub.
+Para escribir y ejecutar un flujo en un repositorio de GitHub, prueba [GitHub Actions para principiantes](https://labex.io/es/courses/github-actions-for-beginners). El curso práctico requiere una cuenta de GitHub.
 
 ## Resumen
 

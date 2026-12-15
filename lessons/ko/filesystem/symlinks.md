@@ -117,7 +117,7 @@ $ rm -- myfilelink
 ::option[파일 시스템 전체의 모든 하드 링크입니다.]{#symlinks-readlink-all-hard explanation="하드 링크를 찾으려면 inode를 인식하는 파일 시스템 검색이 필요하며 심볼릭 링크 대상 텍스트와 관련이 없습니다."}
 :::
 
-[리눅스 파일과 디렉터리 관리하기](https://labex.io/labs/comptia-manage-files-and-directories-in-linux-590835)에서 폐기 가능한 파일로 링크를 연습하고 inode 번호를 비교해 보십시오.
+[리눅스 파일과 디렉터리 관리하기](https://labex.io/ko/labs/comptia-manage-files-and-directories-in-linux-590835)에서 폐기 가능한 파일로 링크를 연습하고 inode 번호를 비교해 보십시오.
 
 ## 요약
 

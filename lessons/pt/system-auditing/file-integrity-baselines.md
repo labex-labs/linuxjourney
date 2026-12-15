@@ -56,7 +56,7 @@ Compare cada diferença com uma mudança aprovada e verifique o resultado no ser
 ::option[Investigar a alteração sem explicação em site.conf.]{#file-integrity-baselines-update-timing-c .correct explanation="A adoção de uma nova referência deve ocorrer depois da revisão do estado atual."}
 :::
 
-Para criar e comparar uma referência de integridade em um ambiente de prática, faça [Monitoramento de integridade de arquivos](https://labex.io/tutorials/linux-file-integrity-monitoring-fim-656122).
+Para criar e comparar uma referência de integridade em um ambiente de prática, faça [Monitoramento de integridade de arquivos](https://labex.io/pt/tutorials/linux-file-integrity-monitoring-fim-656122).
 
 ## Resumo
 

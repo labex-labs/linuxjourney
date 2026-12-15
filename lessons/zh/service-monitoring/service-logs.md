@@ -61,7 +61,7 @@ $ grep -F 'request=r17 ' requests.log
 ::option[数据库中的某块磁盘故障了。]{#service-logs-evidence-limit-b explanation="这些记录没有包含任何磁盘观测结果。"}
 :::
 
-想在 Linux 主机上练习查询服务记录，可参考 [分析日志以响应事件](https://labex.io/labs/linux-monitoring-and-incident-response-log-analysis-594586)。
+想在 Linux 主机上练习查询服务记录，可参考 [分析日志以响应事件](https://labex.io/zh/labs/linux-monitoring-and-incident-response-log-analysis-594586)。
 
 ## 总结
 

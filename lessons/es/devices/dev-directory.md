@@ -74,7 +74,7 @@ Utiliza primero herramientas de descubrimiento de solo lectura, confirma el nodo
 ::option[Porque Linux convierte todas las escrituras en dispositivos en listados de solo lectura.]{#dev-directory-write-listing explanation="El controlador decide la semántica de escritura; el kernel no convierte universalmente las escrituras en listados."}
 :::
 
-Utiliza [Explorar dispositivos de hardware en Linux](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861) para realizar una inspección de solo lectura en un entorno controlado.
+Utiliza [Explorar dispositivos de hardware en Linux](https://labex.io/es/labs/comptia-explore-hardware-devices-in-linux-590861) para realizar una inspección de solo lectura en un entorno controlado.
 
 ## Resumen
 

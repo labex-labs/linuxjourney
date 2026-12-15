@@ -79,7 +79,7 @@ Das Schließen eines Terminals garantiert daher nicht, dass sich jeder darin ges
 ::option[Prozesse können den Hangup behandeln oder vermeiden und unabhängig verwaltet werden.]{#controlling-terminal-hangup-handling .correct explanation="Signalbehandlung, Shell-Verhalten, Multiplexer und Supervisoren können einem Prozess erlauben, nach dem Schließen des Terminals weiterzulaufen."}
 :::
 
-Das Lab [Linux-Prozesse verwalten und überwachen](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) bietet eine sichere Umgebung, um Vordergrundjobs, Hintergrundjobs und ihre `TTY`-Felder zu vergleichen.
+Das Lab [Linux-Prozesse verwalten und überwachen](https://labex.io/de/labs/comptia-manage-and-monitor-linux-processes-590864) bietet eine sichere Umgebung, um Vordergrundjobs, Hintergrundjobs und ihre `TTY`-Felder zu vergleichen.
 
 ## Zusammenfassung
 

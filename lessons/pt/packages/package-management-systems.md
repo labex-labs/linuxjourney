@@ -113,7 +113,7 @@ Use `dnf` na documentação atual do Fedora e do RHEL. Em um sistema RHEL recent
 ::option[Um compactador exclusivo para metadados de repositórios.]{#package-management-systems-yum-compressor explanation="YUM e DNF são interfaces de gerenciamento de pacotes, não formatos independentes de compactação."}
 :::
 
-Pratique o APT em [Instalação e Remoção de Pacotes](https://labex.io/labs/linux-installing-and-removing-packages-385380) e os conceitos da família DNF/YUM em [Consulta e Atualização de Pacotes com YUM](https://labex.io/labs/rhel-query-and-update-packages-with-yum-in-linux-590869).
+Pratique o APT em [Instalação e Remoção de Pacotes](https://labex.io/pt/labs/linux-installing-and-removing-packages-385380) e os conceitos da família DNF/YUM em [Consulta e Atualização de Pacotes com YUM](https://labex.io/pt/labs/rhel-query-and-update-packages-with-yum-in-linux-590869).
 
 ## Resumo
 

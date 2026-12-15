@@ -64,7 +64,7 @@ Chegar ao PID 1 não significa que o sistema esteja completamente pronto. Servi�
 ::option[A execução do programa init como PID 1.]{#boot-overview-pid-one .correct explanation="Depois da preparação da raiz, o primeiro processo inicia ou supervisiona os serviços necessários ao estado configurado do sistema."}
 :::
 
-O laboratório [Personalizar o Menu de Boot GRUB2 no Linux](https://labex.io/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859) demonstra um caminho de configuração do carregador. Faça alterações apenas em um ambiente de laboratório com meios de recuperação.
+O laboratório [Personalizar o Menu de Boot GRUB2 no Linux](https://labex.io/pt/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859) demonstra um caminho de configuração do carregador. Faça alterações apenas em um ambiente de laboratório com meios de recuperação.
 
 ## Resumo
 

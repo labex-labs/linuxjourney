@@ -141,8 +141,8 @@ Mantenha um backup ou grave e verifique um resultado separado quando os dados or
 
 Para praticar a ordenação e a análise de dados orientados por linhas, experimente estes laboratórios:
 
-1. **[Comando sort do Linux: Ordenação de Texto](https://labex.io/labs/linux-linux-sort-command-text-sorting-219196)** — Este laboratório oferece uma introdução direta ao comando `sort`, permitindo que você pratique a ordenação de linhas de arquivos de texto de várias formas, inclusive em ordem crescente e decrescente.
-2. **[Contagem e Ordenação de Palavras](https://labex.io/labs/linux-word-count-and-sorting-388125)** — Aplique a ordenação junto com a contagem de palavras para analisar dados, encontrar padrões frequentes e organizar resultados.
+1. **[Comando sort do Linux: Ordenação de Texto](https://labex.io/pt/labs/linux-linux-sort-command-text-sorting-219196)** — Este laboratório oferece uma introdução direta ao comando `sort`, permitindo que você pratique a ordenação de linhas de arquivos de texto de várias formas, inclusive em ordem crescente e decrescente.
+2. **[Contagem e Ordenação de Palavras](https://labex.io/pt/labs/linux-word-count-and-sorting-388125)** — Aplique a ordenação junto com a contagem de palavras para analisar dados, encontrar padrões frequentes e organizar resultados.
 
 ## Resumo
 

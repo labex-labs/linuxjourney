@@ -65,7 +65,7 @@ a12c345 Set the homepage heading
 ::option[看提交标识。]{#git-commits-identify-snapshot-b .correct explanation="提交标识可以指向某一条具体的历史记录。"}
 :::
 
-想在浏览器终端里练习暂存和提交，可以试试 [你的第一个 Git 实验](https://labex.io/tutorials/git-your-first-git-lab-92739)。
+想在浏览器终端里练习暂存和提交，可以试试 [你的第一个 Git 实验](https://labex.io/zh/tutorials/git-your-first-git-lab-92739)。
 
 ## 总结
 

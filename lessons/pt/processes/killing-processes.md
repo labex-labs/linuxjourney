@@ -90,7 +90,7 @@ Outros sinais só possuem significado conforme o contrato do programa receptor. 
 ::option[Ele não oferece ao programa oportunidade para a limpeza no nível da aplicação.]{#killing-processes-kill-no-cleanup .correct explanation="O kernel impõe o encerramento sem invocar um manipulador de sinais no espaço do usuário."}
 :::
 
-Pratique a seleção de sinais somente em processos que você iniciou em um ambiente isolado. O laboratório [Gerenciamento e Monitoramento de Processos Linux](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) oferece um fluxo controlado de inspeção e encerramento.
+Pratique a seleção de sinais somente em processos que você iniciou em um ambiente isolado. O laboratório [Gerenciamento e Monitoramento de Processos Linux](https://labex.io/pt/labs/comptia-manage-and-monitor-linux-processes-590864) oferece um fluxo controlado de inspeção e encerramento.
 
 ## Resumo
 

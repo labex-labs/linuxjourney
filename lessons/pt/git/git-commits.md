@@ -65,7 +65,7 @@ Use o identificador para indicar o commit exato, pois dois commits podem ter a m
 ::option[O identificador do commit.]{#git-commits-identify-snapshot-b .correct explanation="O identificador permite apontar para uma entrada específica."}
 :::
 
-Para praticar a preparação de alterações e a criação de commits no terminal do navegador, experimente [seu primeiro laboratório de Git](https://labex.io/tutorials/git-your-first-git-lab-92739).
+Para praticar a preparação de alterações e a criação de commits no terminal do navegador, experimente [seu primeiro laboratório de Git](https://labex.io/pt/tutorials/git-your-first-git-lab-92739).
 
 ## Resumo
 

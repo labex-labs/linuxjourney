@@ -115,7 +115,7 @@ modprobe는 적절한 경우 더 이상 사용되지 않는 의존성도 제거�
 ::option[`modprobe -r MODULE_NAME`]{#kernel-modules-modprobe-remove .correct explanation="제거 모드는 요청한 모듈 주변의 색인된 의존성 관계를 고려합니다."}
 :::
 
-[리눅스 커널 모듈 관리하기](https://labex.io/labs/comptia-manage-kernel-modules-in-linux-590865)에서 실습이 안전하다고 지정한 모듈로 연습하십시오.
+[리눅스 커널 모듈 관리하기](https://labex.io/ko/labs/comptia-manage-kernel-modules-in-linux-590865)에서 실습이 안전하다고 지정한 모듈로 연습하십시오.
 
 ## 요약
 

@@ -71,7 +71,7 @@ Lies zuerst die Diagnose der Paketverwaltung, aktualisiere nur Metadaten vertrau
 ::option[Es verhindert, dass das Paket gemeinsam genutzte Bibliotheken enthält.]{#package-dependencies-no-libraries explanation="Ein Paketarchiv kann unabhängig vom verwendeten Installationswerkzeug Bibliotheken enthalten."}
 :::
 
-Nutze [Gemeinsam genutzte Bibliotheken unter Linux verwalten](https://labex.io/labs/comptia-manage-shared-libraries-in-linux-590867), um Laufzeitbeziehungen zu prüfen, und vergleiche sie anschließend mit Paketmetadaten in [Pakete mit RPM verwalten](https://labex.io/labs/rhel-managing-packages-with-rpm-in-linux-590868).
+Nutze [Gemeinsam genutzte Bibliotheken unter Linux verwalten](https://labex.io/de/labs/comptia-manage-shared-libraries-in-linux-590867), um Laufzeitbeziehungen zu prüfen, und vergleiche sie anschließend mit Paketmetadaten in [Pakete mit RPM verwalten](https://labex.io/de/labs/rhel-managing-packages-with-rpm-in-linux-590868).
 
 ## Zusammenfassung
 

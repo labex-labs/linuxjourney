@@ -89,7 +89,7 @@ Notiere die UUID für die spätere Einhängekonfiguration. Das Erstellen eines D
 ::option[Das Kernel-Verzeichnis `/dev` von Grund auf neu erstellen.]{#creating-filesystems-create-dev explanation="Die Verwaltung von Geräteknoten ist unabhängig vom Formatieren eines einzelnen Ziels."}
 :::
 
-Nutze das Lab [Linux-Partitionen und Dateisysteme verwalten](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845) ausschließlich auf dem entbehrlichen zweiten Datenträger des Labs.
+Nutze das Lab [Linux-Partitionen und Dateisysteme verwalten](https://labex.io/de/labs/comptia-manage-linux-partitions-and-filesystems-590845) ausschließlich auf dem entbehrlichen zweiten Datenträger des Labs.
 
 ## Zusammenfassung
 

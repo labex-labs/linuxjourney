@@ -61,7 +61,7 @@ O tempo de espera esgotado mostra onde essa requisição encontrou uma falha. Ai
 ::option[Um disco específico do banco de dados falhou.]{#service-logs-evidence-limit-b explanation="Os registros não trazem observações sobre discos."}
 :::
 
-Para praticar a consulta aos registros de serviço em um host Linux, faça o exercício [Análise de logs para resposta a incidentes](https://labex.io/labs/linux-monitoring-and-incident-response-log-analysis-594586).
+Para praticar a consulta aos registros de serviço em um host Linux, faça o exercício [Análise de logs para resposta a incidentes](https://labex.io/pt/labs/linux-monitoring-and-incident-response-log-analysis-594586).
 
 ## Resumo
 

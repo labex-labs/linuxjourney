@@ -116,8 +116,8 @@ $ less /var/log/syslog
 
 Para praticar a exibição e a combinação do conteúdo de arquivos, experimente estes laboratórios:
 
-1. **[Comando cat do Linux: Concatenação de Arquivos](https://labex.io/labs/linux-linux-cat-command-file-concatenating-210986)** — Aprenda a usar `cat` para visualizar, concatenar e manipular arquivos de texto, aprimorando suas habilidades de linha de comando.
-2. **[Visualização de Arquivos de Log e Configuração no Linux](https://labex.io/labs/linux-viewing-log-and-configuration-files-in-linux-387914)** — Pratique comandos como `cat` para visualizar e percorrer arquivos de texto, inclusive logs e configurações do sistema, e extrair informações importantes.
+1. **[Comando cat do Linux: Concatenação de Arquivos](https://labex.io/pt/labs/linux-linux-cat-command-file-concatenating-210986)** — Aprenda a usar `cat` para visualizar, concatenar e manipular arquivos de texto, aprimorando suas habilidades de linha de comando.
+2. **[Visualização de Arquivos de Log e Configuração no Linux](https://labex.io/pt/labs/linux-viewing-log-and-configuration-files-in-linux-387914)** — Pratique comandos como `cat` para visualizar e percorrer arquivos de texto, inclusive logs e configurações do sistema, e extrair informações importantes.
 
 ## Resumo
 

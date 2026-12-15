@@ -149,8 +149,8 @@ Esse comando solicita partes de 10 mebibytes, com exceção de uma possível par
 
 Para praticar uniões por chave e o processamento de dados estruturados, experimente estes laboratórios:
 
-1. **[Comando join do Linux: União de Arquivos](https://labex.io/labs/linux-linux-join-command-file-joining-219193)** — Este laboratório oferece uma introdução prática e direta ao comando `join`, permitindo que você pratique a mesclagem de linhas de dois arquivos de texto ordenados com base em um campo comum, exatamente como apresentado na lição.
-2. **[Processamento de Dados de Funcionários](https://labex.io/labs/linux-processing-employees-data-388132)** — Aplique seus conhecimentos de `join` e de outros utilitários avançados da linha de comando do Linux, como `awk`, para combinar e processar dados de várias fontes, simulando um cenário real de análise de dados.
+1. **[Comando join do Linux: União de Arquivos](https://labex.io/pt/labs/linux-linux-join-command-file-joining-219193)** — Este laboratório oferece uma introdução prática e direta ao comando `join`, permitindo que você pratique a mesclagem de linhas de dois arquivos de texto ordenados com base em um campo comum, exatamente como apresentado na lição.
+2. **[Processamento de Dados de Funcionários](https://labex.io/pt/labs/linux-processing-employees-data-388132)** — Aplique seus conhecimentos de `join` e de outros utilitários avançados da linha de comando do Linux, como `awk`, para combinar e processar dados de várias fontes, simulando um cenário real de análise de dados.
 
 ## Resumo
 

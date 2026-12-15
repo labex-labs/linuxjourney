@@ -59,7 +59,7 @@ $ tshark -r sample.pcap -Y 'ip.addr == 192.0.2.10'
 ::option[このキャプチャにこのフィルターを適用したところ、DNS パケットは表示されませんでした。]{#wireshark-display-filters-empty-capture-view-c .correct explanation="実際に調べた証拠の範囲に収まる報告です。"}
 :::
 
-ブラウザーのラボで別のキャプチャを調べるには、[Wireshark 入門](https://labex.io/courses/quick-start-with-wireshark)の表示フィルター演習を試してください。
+ブラウザーのラボで別のキャプチャを調べるには、[Wireshark 入門](https://labex.io/ja/courses/quick-start-with-wireshark)の表示フィルター演習を試してください。
 
 ## まとめ
 

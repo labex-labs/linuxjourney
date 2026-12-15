@@ -107,7 +107,7 @@ Sind mehrere Fenster oder Puffer beteiligt, schließt ein Befehl möglicherweise
 
 Mit diesem praktischen Lab kannst du das Schreiben und Beenden an einer entbehrlichen Datei üben:
 
-1. **[Textdateien unter Linux mit Vim und Nano bearbeiten](https://labex.io/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** – Übe, Dateien anzulegen, Text zu bearbeiten und zu speichern sowie mit Vim und Nano zu navigieren. Das Lab festigt dein Verständnis grundlegender Vim-Abläufe einschließlich des Speicherns und Beendens.
+1. **[Textdateien unter Linux mit Vim und Nano bearbeiten](https://labex.io/de/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** – Übe, Dateien anzulegen, Text zu bearbeiten und zu speichern sowie mit Vim und Nano zu navigieren. Das Lab festigt dein Verständnis grundlegender Vim-Abläufe einschließlich des Speicherns und Beendens.
 
 ## Zusammenfassung
 

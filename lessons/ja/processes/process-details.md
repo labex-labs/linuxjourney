@@ -76,7 +76,7 @@ $ pgrep -a cat
 ::option[実行ファイルがカーネルに永久ロックされるから。]{#process-details-zombie-file-lock explanation="ゾンビ状態は親子間の終了記録に関するもので、実行ファイルの永久ロックではありません。"}
 :::
 
-[Linux プロセスの管理と監視](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) で複数のインスタンスを開始して PID と状態を比較できます。[Linux `top` コマンド](https://labex.io/labs/linux-linux-top-command-real-time-system-monitoring-388500) ではスケジューリングとリソース指標の変化を確認できます。
+[Linux プロセスの管理と監視](https://labex.io/ja/labs/comptia-manage-and-monitor-linux-processes-590864) で複数のインスタンスを開始して PID と状態を比較できます。[Linux `top` コマンド](https://labex.io/ja/labs/linux-linux-top-command-real-time-system-monitoring-388500) ではスケジューリングとリソース指標の変化を確認できます。
 
 ## まとめ
 

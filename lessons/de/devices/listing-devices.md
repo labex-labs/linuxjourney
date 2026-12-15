@@ -96,7 +96,7 @@ Die Dienstprogramme können getrennt paketiert sein, üblicherweise in Paketen w
 ::option[Ja; `lspci` installiert automatisch einen geeigneten Treiber.]{#listing-devices-installs-driver explanation="Der Befehl ist ein Inventarwerkzeug und installiert keine Treiberpakete."}
 :::
 
-Nutze das Lab [Hardwaregeräte unter Linux erkunden](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861), um diese Subsystemansichten auf einem kontrollierten Host zu vergleichen.
+Nutze das Lab [Hardwaregeräte unter Linux erkunden](https://labex.io/de/labs/comptia-explore-hardware-devices-in-linux-590861), um diese Subsystemansichten auf einem kontrollierten Host zu vergleichen.
 
 ## Zusammenfassung
 

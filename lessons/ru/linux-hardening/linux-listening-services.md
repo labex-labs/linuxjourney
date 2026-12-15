@@ -53,7 +53,7 @@ $ ss -lnt
 ::option[Отправить разрешённый запрос из сети сотрудников.]{#linux-listening-services-verify-from-client-c .correct explanation="Так вы проверите нужный путь."}
 :::
 
-Чтобы проверить, какие сервисы слушают порты на хосте Linux, начните с урока «Аудит слушающих сервисов» в курсе [Безопасность Linux для DevSecOps](https://labex.io/courses/linux-security-for-devsecops).
+Чтобы проверить, какие сервисы слушают порты на хосте Linux, начните с урока «Аудит слушающих сервисов» в курсе [Безопасность Linux для DevSecOps](https://labex.io/ru/courses/linux-security-for-devsecops).
 
 ## Итоги
 

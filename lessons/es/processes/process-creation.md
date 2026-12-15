@@ -75,7 +75,7 @@ Cuando un padre termina antes que su hijo, este se reasigna a un subreaper aprop
 ::option[Es el primer proceso de su espacio de nombres PID y tiene responsabilidades de tipo init.]{#process-creation-pid-one-init .correct explanation="PID 1 sustenta la supervisión y recogida de procesos del espacio de usuario dentro de un espacio de nombres PID."}
 :::
 
-El laboratorio [Gestionar y supervisar procesos de Linux](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) permite observar los ID de padres e hijos al ejecutar órdenes en primer y segundo plano.
+El laboratorio [Gestionar y supervisar procesos de Linux](https://labex.io/es/labs/comptia-manage-and-monitor-linux-processes-590864) permite observar los ID de padres e hijos al ejecutar órdenes en primer y segundo plano.
 
 ## Resumen
 

@@ -64,7 +64,7 @@ PID 1 に到達しても、システム全体の準備が完了したとは限�
 ::option[PID 1 の init プログラムを実行すること。]{#boot-overview-pid-one .correct explanation="ルートの準備後、最初のユーザー空間プロセスが、設定されたシステム状態に必要なサービスを開始または監督します。"}
 :::
 
-[GRUB2 ブートメニューのカスタマイズ](https://labex.io/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859)ラボでは、ローダー設定方法の一例を確認できます。変更は、必ず復旧手段のあるラボ環境で行ってください。
+[GRUB2 ブートメニューのカスタマイズ](https://labex.io/ja/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859)ラボでは、ローダー設定方法の一例を確認できます。変更は、必ず復旧手段のあるラボ環境で行ってください。
 
 ## まとめ
 

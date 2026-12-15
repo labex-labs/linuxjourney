@@ -113,7 +113,7 @@ $ kill -TERM %1
 ::option[`%1`]{#job-control-percent-one .correct explanation="パーセント接頭辞がシェルのジョブ指定を表します。"}
 :::
 
-[Linux プロセスの管理と監視](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) で `sleep` など無害なコマンドを使って練習できます。
+[Linux プロセスの管理と監視](https://labex.io/ja/labs/comptia-manage-and-monitor-linux-processes-590864) で `sleep` など無害なコマンドを使って練習できます。
 
 ## まとめ
 

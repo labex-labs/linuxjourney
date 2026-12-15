@@ -105,7 +105,7 @@ Em sistemas baseados no systemd, recarregue a configuração do gerenciador apó
 ::option[Ele lê somente o histórico do shell e ignora o fstab.]{#fstab-mount-a-history explanation="O comando consulta o fstab para as entradas elegíveis."}
 :::
 
-Pratique no laboratório [Gerenciamento de Partições e Sistemas de Arquivos Linux](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845) com o armazenamento secundário seguro para recuperação fornecido pelo laboratório.
+Pratique no laboratório [Gerenciamento de Partições e Sistemas de Arquivos Linux](https://labex.io/pt/labs/comptia-manage-linux-partitions-and-filesystems-590845) com o armazenamento secundário seguro para recuperação fornecido pelo laboratório.
 
 ## Resumo
 

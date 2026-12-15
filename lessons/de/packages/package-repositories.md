@@ -91,7 +91,7 @@ Kopiere keine veralteten Anweisungen, die Signaturprüfungen deaktivieren oder e
 ::option[Sie wandelt alle nativen Pakete in Quellarchive um.]{#package-repositories-convert-source explanation="Das Hinzufügen einer Paketquelle ändert die verfügbaren Paketquellen und nicht das grundlegende Format bestehender Pakete."}
 :::
 
-Übe die paketquellenbasierte Installation in [Softwareinstallation unter Linux](https://labex.io/labs/linux-software-installation-on-linux-18005) oder vergleiche einen Arbeitsablauf der Red-Hat-Familie in [Pakete mit YUM abfragen und aktualisieren](https://labex.io/labs/rhel-query-and-update-packages-with-yum-in-linux-590869). Die genaue APT-Syntax findest du im lokalen Handbuch `sources.list(5)`.
+Übe die paketquellenbasierte Installation in [Softwareinstallation unter Linux](https://labex.io/de/labs/linux-software-installation-on-linux-18005) oder vergleiche einen Arbeitsablauf der Red-Hat-Familie in [Pakete mit YUM abfragen und aktualisieren](https://labex.io/de/labs/rhel-query-and-update-packages-with-yum-in-linux-590869). Die genaue APT-Syntax findest du im lokalen Handbuch `sources.list(5)`.
 
 ## Zusammenfassung
 

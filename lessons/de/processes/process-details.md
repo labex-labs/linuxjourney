@@ -76,7 +76,7 @@ Wenn sich ein Prozess beendet, gibt der Kernel die meisten seiner privaten Resso
 ::option[Seine ausführbare Datei wird vom Kernel dauerhaft gesperrt.]{#process-details-zombie-file-lock explanation="Der Zombie-Zustand betrifft die Eltern-Kind-Abrechnung bei der Beendigung und keine dauerhafte Sperre der ausführbaren Datei."}
 :::
 
-Nutze das Lab [Linux-Prozesse verwalten und überwachen](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864), um mehrere Instanzen zu starten und ihre PIDs und Zustände zu vergleichen. Das Lab [Linux-Befehl `top`](https://labex.io/labs/linux-linux-top-command-real-time-system-monitoring-388500) bietet eine veränderliche Ansicht von Scheduling- und Ressourcenmetriken.
+Nutze das Lab [Linux-Prozesse verwalten und überwachen](https://labex.io/de/labs/comptia-manage-and-monitor-linux-processes-590864), um mehrere Instanzen zu starten und ihre PIDs und Zustände zu vergleichen. Das Lab [Linux-Befehl `top`](https://labex.io/de/labs/linux-linux-top-command-real-time-system-monitoring-388500) bietet eine veränderliche Ansicht von Scheduling- und Ressourcenmetriken.
 
 ## Zusammenfassung
 

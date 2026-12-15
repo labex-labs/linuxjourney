@@ -84,7 +84,7 @@ Um einen bevorzugten Wert dauerhaft festzulegen, konfiguriere ihn an der für de
 ::option[Ihr Eigentümer verliert die maskierten Berechtigungen sofort.]{#umask-existing-owner-loss explanation="Die Änderung der umask eines Prozesses ist kein Vorgang auf bestehenden Dateimetadaten."}
 :::
 
-Erstelle für praktische Übungen Dateien und Verzeichnisse unter verschiedenen Masken in einer isolierten Umgebung und vergleiche anschließend ihre Modi mit `ls -ld`. Das Lab [Linux-Benutzer, -Gruppen und Dateiberechtigungen](https://labex.io/labs/linux-linux-user-group-and-file-permissions-18002) bietet eine passende Übungsumgebung.
+Erstelle für praktische Übungen Dateien und Verzeichnisse unter verschiedenen Masken in einer isolierten Umgebung und vergleiche anschließend ihre Modi mit `ls -ld`. Das Lab [Linux-Benutzer, -Gruppen und Dateiberechtigungen](https://labex.io/de/labs/linux-linux-user-group-and-file-permissions-18002) bietet eine passende Übungsumgebung.
 
 ## Zusammenfassung
 

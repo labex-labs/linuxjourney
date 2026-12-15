@@ -74,7 +74,7 @@ $ command > /dev/null
 ::option[Linux がすべてのデバイス書き込みを読み取り専用の一覧へ変換するから。]{#dev-directory-write-listing explanation="書き込みの意味はドライバーが決めます。カーネルが一律に一覧へ変換することはありません。"}
 :::
 
-管理された環境で読み取り専用の調査を行うには、[Linux でハードウェアデバイスを調査する](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861)を利用してください。
+管理された環境で読み取り専用の調査を行うには、[Linux でハードウェアデバイスを調査する](https://labex.io/ja/labs/comptia-explore-hardware-devices-in-linux-590861)を利用してください。
 
 ## まとめ
 

@@ -94,7 +94,7 @@ systemd가 아닌 시스템에서는 동등한 도구를 사용하십시오. 저
 ::option[부트 로더에서 선택할 수 있는 정상 작동이 확인된 대체 커널입니다.]{#kernel-installation-known-good-fallback .correct explanation="새 커널이 하드웨어나 작업 부하에서 실패할 때 대체 항목이 복구 경로를 제공합니다."}
 :::
 
-[GRUB2 부팅 메뉴 사용자 지정하기](https://labex.io/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859) 실습은 여러 부팅 항목을 이해할 수 있는 복구 안전 환경을 제공합니다.
+[GRUB2 부팅 메뉴 사용자 지정하기](https://labex.io/ko/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859) 실습은 여러 부팅 항목을 이해할 수 있는 복구 안전 환경을 제공합니다.
 
 ## 요약
 

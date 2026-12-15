@@ -105,7 +105,7 @@ $ chmod 755 myfile
 ::option[ファイルのグループ所有権だけを変更するから。]{#modifying-permissions-777-group explanation="`chmod` はモードビットを変更します。グループ所有権は `chgrp` や `chown` などで変更します。"}
 :::
 
-隔離された環境で実践するには、[Linux のユーザー、グループ、ファイルパーミッション](https://labex.io/labs/linux-linux-user-group-and-file-permissions-18002)ラボを使い、変更前後の各モードを確認してください。
+隔離された環境で実践するには、[Linux のユーザー、グループ、ファイルパーミッション](https://labex.io/ja/labs/linux-linux-user-group-and-file-permissions-18002)ラボを使い、変更前後の各モードを確認してください。
 
 ## まとめ
 

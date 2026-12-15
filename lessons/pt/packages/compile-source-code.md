@@ -99,7 +99,7 @@ Prefira uma destas abordagens controladas:
 ::option[Pular a compilação e baixar binários desconhecidos.]{#compile-source-code-destdir-download explanation="A preparação ocorre depois da compilação e não a substitui por um download binário externo."}
 :::
 
-Use [Compilar Software a Partir do Código-fonte no Linux](https://labex.io/labs/comptia-build-software-from-source-code-in-linux-590853) em um ambiente descartável para praticar o fluxo sem misturar arquivos experimentais em um sistema de produção.
+Use [Compilar Software a Partir do Código-fonte no Linux](https://labex.io/pt/labs/comptia-build-software-from-source-code-in-linux-590853) em um ambiente descartável para praticar o fluxo sem misturar arquivos experimentais em um sistema de produção.
 
 ## Resumo
 

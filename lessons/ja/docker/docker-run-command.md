@@ -79,7 +79,7 @@ Docker は、起動したコンテナを示す長いコンテナ ID を表示し
 ::option[demo という別のコンテナを起動する。]{#docker-run-command-second-new .correct explanation="Docker はそのイメージから新しいコンテナを作り、demo と名付けます。"}
 :::
 
-コンテナの起動と出力の確認を実際に試したい方は、[はじめての Docker ラボ](https://labex.io/labs/docker-your-first-docker-lab-92719)を使ってみてください。
+コンテナの起動と出力の確認を実際に試したい方は、[はじめての Docker ラボ](https://labex.io/ja/labs/docker-your-first-docker-lab-92719)を使ってみてください。
 
 ## まとめ
 

@@ -73,7 +73,7 @@ La confianza sigue dependiendo de la configuración de los repositorios y de las
 ::option[Todos los paquetes de todas las distribuciones se vuelven intercambiables.]{#software-distribution-universal-compatibility explanation="Los paquetes nativos siguen ligados a formatos, versiones, arquitecturas y entornos de dependencias."}
 :::
 
-Utiliza el laboratorio [Gestionar paquetes con RPM](https://labex.io/labs/rhel-managing-packages-with-rpm-in-linux-590868) para examinar los metadatos y la integridad de los paquetes, o el laboratorio [Compilar software desde el código fuente](https://labex.io/labs/comptia-build-software-from-source-code-in-linux-590853) para comparar un flujo de trabajo basado en código fuente con los paquetes gestionados.
+Utiliza el laboratorio [Gestionar paquetes con RPM](https://labex.io/es/labs/rhel-managing-packages-with-rpm-in-linux-590868) para examinar los metadatos y la integridad de los paquetes, o el laboratorio [Compilar software desde el código fuente](https://labex.io/es/labs/comptia-build-software-from-source-code-in-linux-590853) para comparar un flujo de trabajo basado en código fuente con los paquetes gestionados.
 
 ## Resumen
 

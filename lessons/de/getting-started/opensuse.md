@@ -40,7 +40,7 @@ Diese Aufteilung verleiht openSUSE eine ungewöhnliche Flexibilität. Du kannst 
 
 openSUSE verwendet das RPM-Paketformat und Werkzeuge wie `zypper`, um Software zu installieren, zu aktualisieren und zu entfernen. Damit gehört es zu einer anderen Paketfamilie als Debian und Ubuntu, die `.deb`-Pakete und APT verwenden.
 
-Kenntnisse über Paketfamilien helfen dir beim Vergleich von Linux-Distributionen. Einen umfassenderen Vergleich findest du unter [Eine Linux-Distribution auswählen](https://labex.io/lesson/choosing-a-linux-distribution).
+Kenntnisse über Paketfamilien helfen dir beim Vergleich von Linux-Distributionen. Einen umfassenderen Vergleich findest du unter [Eine Linux-Distribution auswählen](https://labex.io/de/lesson/choosing-a-linux-distribution).
 
 :::single-choice{#identify-zypper-role} Wofür wird `zypper` unter openSUSE verwendet?
 
@@ -81,9 +81,9 @@ openSUSE ist eine überzeugende Wahl für Benutzer, die beim Veröffentlichungsm
 
 Nach dieser Einführung in openSUSE empfehlen wir dir folgende LabEx-Kurse:
 
-1. **[Schnellstart mit Linux](https://labex.io/courses/quick-start-with-linux)** – Lerne die Linux-Grundlagen durch angeleitete praktische Übungen.
-2. **[Linux-Befehle online üben](https://labex.io/courses/linux-basic-commands-practice-online)** – Werde sicherer im Umgang mit der Linux-Befehlszeile.
-3. **[Junior-Systemadministrator werden](https://labex.io/courses/become-a-junior-system-administrator)** – Vertiefe anschließend umfassendere Themen der Linux-Systemverwaltung.
+1. **[Schnellstart mit Linux](https://labex.io/de/courses/quick-start-with-linux)** – Lerne die Linux-Grundlagen durch angeleitete praktische Übungen.
+2. **[Linux-Befehle online üben](https://labex.io/de/courses/linux-basic-commands-practice-online)** – Werde sicherer im Umgang mit der Linux-Befehlszeile.
+3. **[Junior-Systemadministrator werden](https://labex.io/de/courses/become-a-junior-system-administrator)** – Vertiefe anschließend umfassendere Themen der Linux-Systemverwaltung.
 
 ## Zusammenfassung
 

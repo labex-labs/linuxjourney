@@ -75,7 +75,7 @@ En `web-01` se aceptó el inicio de sesión y `sudo` autorizó un comando durant
 ::option[Un registro del resultado del comando de esa solicitud concreta.]{#security-event-correlation-completion-result .correct explanation="Un registro que coincida puede indicar cómo terminó el comando."}
 :::
 
-Para practicar cómo filtrar y comparar otros registros de autenticación y sudo, prueba el [análisis de registros del sistema](https://labex.io/tutorials/linux-system-log-analysis-656124).
+Para practicar cómo filtrar y comparar otros registros de autenticación y sudo, prueba el [análisis de registros del sistema](https://labex.io/es/tutorials/linux-system-log-analysis-656124).
 
 ## Resumen
 

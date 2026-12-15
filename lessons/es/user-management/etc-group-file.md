@@ -113,9 +113,9 @@ Si es inevitable reparar manualmente la base de datos local, usa `vigr` para blo
 
 Para practicar la gestión de grupos locales en un entorno controlado, prueba estos laboratorios prácticos:
 
-1. **[Gestionar cuentas de usuario de Linux con useradd, usermod y userdel](https://labex.io/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** - Practica todo el ciclo de administración de usuarios, desde crear y proteger cuentas hasta modificarlas y eliminarlas.
-2. **[Gestionar grupos de Linux con groupadd, usermod y groupdel](https://labex.io/labs/comptia-manage-linux-groups-with-groupadd-usermod-and-groupdel-590836)** - Practica utilidades principales de administración de grupos como `groupadd`, `usermod` y `groupdel`.
-3. **[Añadir un usuario y grupo nuevos](https://labex.io/labs/linux-add-new-user-and-group-17987)** - Simula la incorporación de miembros a un servidor mediante cuentas, grupos personalizados y pertenencias.
+1. **[Gestionar cuentas de usuario de Linux con useradd, usermod y userdel](https://labex.io/es/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** - Practica todo el ciclo de administración de usuarios, desde crear y proteger cuentas hasta modificarlas y eliminarlas.
+2. **[Gestionar grupos de Linux con groupadd, usermod y groupdel](https://labex.io/es/labs/comptia-manage-linux-groups-with-groupadd-usermod-and-groupdel-590836)** - Practica utilidades principales de administración de grupos como `groupadd`, `usermod` y `groupdel`.
+3. **[Añadir un usuario y grupo nuevos](https://labex.io/es/labs/linux-add-new-user-and-group-17987)** - Simula la incorporación de miembros a un servidor mediante cuentas, grupos personalizados y pertenencias.
 
 ## Resumen
 

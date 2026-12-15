@@ -107,9 +107,9 @@ Cuando no se indica ningún archivo, `tail` lee de la entrada estándar, por lo 
 
 Para practicar cómo ver y seguir el final de los archivos, prueba estos laboratorios prácticos:
 
-1. **[Orden tail de Linux: mostrar el final de un archivo](https://labex.io/labs/linux-linux-tail-command-file-end-display-214303)** - Aprende a usar la orden `tail` de Linux para ver y supervisar el final de archivos de texto, incluida la opción `-f` para actualizaciones en tiempo real.
-2. **[Visualización de archivos de registro y configuración en Linux](https://labex.io/labs/linux-viewing-log-and-configuration-files-in-linux-387914)** - Practica el uso de `tail` (junto con `cat` y `more`) para ver y recorrer eficazmente archivos de registro y configuración, algo fundamental para supervisar el sistema.
-3. **[Detección rápida de amenazas](https://labex.io/labs/linux-rapid-threat-detection-387930)** - Aplica tus conocimientos de `tail` para extraer y analizar rápidamente entradas recientes de registros, simulando una detección rápida de amenazas en un contexto de ciberseguridad.
+1. **[Orden tail de Linux: mostrar el final de un archivo](https://labex.io/es/labs/linux-linux-tail-command-file-end-display-214303)** - Aprende a usar la orden `tail` de Linux para ver y supervisar el final de archivos de texto, incluida la opción `-f` para actualizaciones en tiempo real.
+2. **[Visualización de archivos de registro y configuración en Linux](https://labex.io/es/labs/linux-viewing-log-and-configuration-files-in-linux-387914)** - Practica el uso de `tail` (junto con `cat` y `more`) para ver y recorrer eficazmente archivos de registro y configuración, algo fundamental para supervisar el sistema.
+3. **[Detección rápida de amenazas](https://labex.io/es/labs/linux-rapid-threat-detection-387930)** - Aplica tus conocimientos de `tail` para extraer y analizar rápidamente entradas recientes de registros, simulando una detección rápida de amenazas en un contexto de ciberseguridad.
 
 ## Resumen
 

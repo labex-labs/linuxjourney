@@ -75,7 +75,7 @@ t=09:15:18Z source=sudo host=web-02 account=alex session=42 decision=allowed
 ::option[그 요청에서 실행한 명령어의 결과 기록.]{#security-event-correlation-completion-result .correct explanation="일치하는 결과가 있으면 명령어가 어떻게 끝났는지 알 수 있습니다."}
 :::
 
-다른 인증 및 sudo 기록을 필터링하고 비교하려면 [시스템 로그 분석](https://labex.io/tutorials/linux-system-log-analysis-656124)을 실습해 보세요.
+다른 인증 및 sudo 기록을 필터링하고 비교하려면 [시스템 로그 분석](https://labex.io/ko/tutorials/linux-system-log-analysis-656124)을 실습해 보세요.
 
 ## 요약
 

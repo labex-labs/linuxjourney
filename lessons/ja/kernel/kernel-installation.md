@@ -94,7 +94,7 @@ $ systemctl --failed
 ::option[boot loader から選択できる既知の正常な fallback。]{#kernel-installation-known-good-fallback .correct explanation="新カーネルが hardware または workload で失敗したとき、fallback が復旧経路になります。"}
 :::
 
-[GRUB2 ブートメニューのカスタマイズ](https://labex.io/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859)ラボは、複数 entry を理解するための復旧可能な環境を提供します。
+[GRUB2 ブートメニューのカスタマイズ](https://labex.io/ja/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859)ラボは、複数 entry を理解するための復旧可能な環境を提供します。
 
 ## まとめ
 

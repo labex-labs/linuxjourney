@@ -79,7 +79,7 @@ Jeder erfolgreiche Aufruf von `docker run` erstellt einen neuen Container. Wenn 
 ::option[Ein separater Container namens demo startet.]{#docker-run-command-second-new .correct explanation="Docker erstellt aus diesem Image einen neuen Container und nennt ihn demo."}
 :::
 
-Wenn du selbst einen Container starten und seine Ausgabe beobachten möchtest, probiere [Dein erstes Docker-Lab](https://labex.io/labs/docker-your-first-docker-lab-92719) aus.
+Wenn du selbst einen Container starten und seine Ausgabe beobachten möchtest, probiere [Dein erstes Docker-Lab](https://labex.io/de/labs/docker-your-first-docker-lab-92719) aus.
 
 ## Zusammenfassung
 

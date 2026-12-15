@@ -67,7 +67,7 @@ $ docker compose start toolbox
 ::option[В списке контейнеров другого проекта.]{#compose-services-stopped-service-b explanation="Toolbox относится к этому проекту."}
 :::
 
-Больше заданий по контейнерам и Compose есть в [лабораторных работах по командам Docker](https://labex.io/courses/docker-command-labs).
+Больше заданий по контейнерам и Compose есть в [лабораторных работах по командам Docker](https://labex.io/ru/courses/docker-command-labs).
 
 ## Итоги
 

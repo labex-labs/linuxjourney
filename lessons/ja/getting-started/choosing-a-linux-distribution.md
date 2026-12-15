@@ -57,7 +57,7 @@ Linux ディストリビューションは、Linux カーネルにシステム�
 
 ## 初心者向け Linux ディストロ
 
-Linux が初めてなら、導入が滑らかで文書が充実し、洗練されたデスクトップを備えるディストロから始めましょう。[Ubuntu](https://labex.io/lesson/ubuntu) と [Linux Mint](https://labex.io/lesson/linux-mint) は導入しやすく資料も多いため、一般的な出発点です。グラフィカルな管理ツールを好む人には openSUSE も取り組みやすい選択です。
+Linux が初めてなら、導入が滑らかで文書が充実し、洗練されたデスクトップを備えるディストロから始めましょう。[Ubuntu](https://labex.io/ja/lesson/ubuntu) と [Linux Mint](https://labex.io/ja/lesson/linux-mint) は導入しやすく資料も多いため、一般的な出発点です。グラフィカルな管理ツールを好む人には openSUSE も取り組みやすい選択です。
 
 初心者向けとは、単純すぎるという意味ではありません。多くの場合、妥当な既定値、大きなコミュニティ、日常利用での予想外の問題の少なさを意味します。
 
@@ -70,37 +70,37 @@ Linux が初めてなら、導入が滑らかで文書が充実し、洗練さ�
 
 ## 開発者とパワーユーザー向け
 
-制御性、新しいソフトウェア、手を動かす体験を求める人もいます。[Fedora](https://labex.io/lesson/fedora) は洗練された体験を保ちながら素早く進化するため、開発者に人気です。[Arch Linux](https://labex.io/lesson/arch-linux) はローリングリリースと直接的なシステム制御を望む人に向きます。[Gentoo](https://labex.io/lesson/gentoo) はさらに専門的で、ソースからのパッケージ構築を通じて高度な制御を提供します。
+制御性、新しいソフトウェア、手を動かす体験を求める人もいます。[Fedora](https://labex.io/ja/lesson/fedora) は洗練された体験を保ちながら素早く進化するため、開発者に人気です。[Arch Linux](https://labex.io/ja/lesson/arch-linux) はローリングリリースと直接的なシステム制御を望む人に向きます。[Gentoo](https://labex.io/ja/lesson/gentoo) はさらに専門的で、ソースからのパッケージ構築を通じて高度な制御を提供します。
 
 どれも優れた選択になり得ますが、自分が望むワークフローを理解してからの方が適しています。
 
 ## サーバーと安定性向け
 
-予測可能性と長期的な信頼性を最優先するなら、見た目の洗練より安定したリリース方式が重要です。[Debian](https://labex.io/lesson/debian) は保守的な方針とサーバー上での評価で知られます。[Red Hat Enterprise Linux](https://labex.io/lesson/red-hat-enterprise-linux) はサポート、認定、長いライフサイクルが重要な企業環境向けです。
+予測可能性と長期的な信頼性を最優先するなら、見た目の洗練より安定したリリース方式が重要です。[Debian](https://labex.io/ja/lesson/debian) は保守的な方針とサーバー上での評価で知られます。[Red Hat Enterprise Linux](https://labex.io/ja/lesson/red-hat-enterprise-linux) はサポート、認定、長いライフサイクルが重要な企業環境向けです。
 
 Ubuntu も、大きなエコシステムと使い慣れたツールを求めるサーバーユーザーに広く使われています。コミュニティ主導の安定性、商用サポート、両者のバランスのどれを重視するかで選びます。
 
 ## 用途別の一般的な選択
 
-- **初心者向け**：[Ubuntu](https://labex.io/lesson/ubuntu) または [Linux Mint](https://labex.io/lesson/linux-mint)
-- **開発者向け**：[Fedora](https://labex.io/lesson/fedora)
-- **安定性重視**：[Debian](https://labex.io/lesson/debian)
-- **最大限の制御**：[Arch Linux](https://labex.io/lesson/arch-linux) または [Gentoo](https://labex.io/lesson/gentoo)
-- **企業環境向け**：[Red Hat Enterprise Linux](https://labex.io/lesson/red-hat-enterprise-linux)
-- **サイバーセキュリティ向け**：[サイバーセキュリティに最適な Linux ディストロ](https://labex.io/lesson/best-linux-distro-for-cybersecurity)
+- **初心者向け**：[Ubuntu](https://labex.io/ja/lesson/ubuntu) または [Linux Mint](https://labex.io/ja/lesson/linux-mint)
+- **開発者向け**：[Fedora](https://labex.io/ja/lesson/fedora)
+- **安定性重視**：[Debian](https://labex.io/ja/lesson/debian)
+- **最大限の制御**：[Arch Linux](https://labex.io/ja/lesson/arch-linux) または [Gentoo](https://labex.io/ja/lesson/gentoo)
+- **企業環境向け**：[Red Hat Enterprise Linux](https://labex.io/ja/lesson/red-hat-enterprise-linux)
+- **サイバーセキュリティ向け**：[サイバーセキュリティに最適な Linux ディストロ](https://labex.io/ja/lesson/best-linux-distro-for-cybersecurity)
 
 これらは普遍的な正解ではなく、人気だけでなく目的に沿って比較するときの出発点です。
 
 ## 人気の Linux ディストロ
 
-- [Debian](https://labex.io/lesson/debian)：安定し、多くの基盤となり、広く評価されている
-- [Ubuntu](https://labex.io/lesson/ubuntu)：初心者に優しく、デスクトップとサーバーで広く採用されている
-- [Fedora](https://labex.io/lesson/fedora)：現代的で開発者に優しく、Red Hat エコシステムと密接
-- [Linux Mint](https://labex.io/lesson/linux-mint)：デスクトップ重視で、特に初心者が使いやすい
-- [Arch Linux](https://labex.io/lesson/arch-linux)：自分で構築する文化を持つローリングリリース
-- [openSUSE](https://labex.io/lesson/opensuse)：柔軟で洗練され、YaST と複数のリリース方式で知られる
-- [Gentoo](https://labex.io/lesson/gentoo)：ソースベースで高度にカスタマイズ可能
-- [Red Hat Enterprise Linux](https://labex.io/lesson/red-hat-enterprise-linux)：商用サポートを持つ企業向け
+- [Debian](https://labex.io/ja/lesson/debian)：安定し、多くの基盤となり、広く評価されている
+- [Ubuntu](https://labex.io/ja/lesson/ubuntu)：初心者に優しく、デスクトップとサーバーで広く採用されている
+- [Fedora](https://labex.io/ja/lesson/fedora)：現代的で開発者に優しく、Red Hat エコシステムと密接
+- [Linux Mint](https://labex.io/ja/lesson/linux-mint)：デスクトップ重視で、特に初心者が使いやすい
+- [Arch Linux](https://labex.io/ja/lesson/arch-linux)：自分で構築する文化を持つローリングリリース
+- [openSUSE](https://labex.io/ja/lesson/opensuse)：柔軟で洗練され、YaST と複数のリリース方式で知られる
+- [Gentoo](https://labex.io/ja/lesson/gentoo)：ソースベースで高度にカスタマイズ可能
+- [Red Hat Enterprise Linux](https://labex.io/ja/lesson/red-hat-enterprise-linux)：商用サポートを持つ企業向け
 
 ## Debian、Ubuntu、Fedora などの選択肢
 
@@ -130,9 +130,9 @@ Ubuntu も、大きなエコシステムと使い慣れたツールを求める�
 
 比較後の学習には、次の LabEx コースも利用できます。
 
-1. **[Linux クイックスタート](https://labex.io/courses/quick-start-with-linux)** - 1つのディストロへ決める前に、Linux の実用的な基礎を築きます。
-2. **[初心者のための Linux](https://labex.io/courses/linux-for-noobs)** - 初心者向けの流れで Linux の概念と作業方法を学びます。
-3. **[Linux コマンドのオンライン練習](https://labex.io/courses/linux-basic-commands-practice-online)** - 多くのディストリビューションへ応用できるコマンドライン技能を伸ばします。
+1. **[Linux クイックスタート](https://labex.io/ja/courses/quick-start-with-linux)** - 1つのディストロへ決める前に、Linux の実用的な基礎を築きます。
+2. **[初心者のための Linux](https://labex.io/ja/courses/linux-for-noobs)** - 初心者向けの流れで Linux の概念と作業方法を学びます。
+3. **[Linux コマンドのオンライン練習](https://labex.io/ja/courses/linux-basic-commands-practice-online)** - 多くのディストリビューションへ応用できるコマンドライン技能を伸ばします。
 
 ## まとめ
 

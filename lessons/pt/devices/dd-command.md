@@ -102,7 +102,7 @@ Não divulgue passagens de sobrescrita com `dd` como apagamento seguro garantido
 ::option[Que o processo chegou ao caminho normal de encerramento.]{#dd-command-normal-exit explanation="Um status zero indica sucesso no nível do comando, mas não a correção semântica dos destinos escolhidos."}
 :::
 
-Pratique somente com arquivos comuns ou discos virtuais descartáveis antes de trabalhar com hardware bruto. Os conceitos de partições e sistemas de arquivos em [Gerenciamento de Partições e Sistemas de Arquivos Linux](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845) fornecem um contexto essencial.
+Pratique somente com arquivos comuns ou discos virtuais descartáveis antes de trabalhar com hardware bruto. Os conceitos de partições e sistemas de arquivos em [Gerenciamento de Partições e Sistemas de Arquivos Linux](https://labex.io/pt/labs/comptia-manage-linux-partitions-and-filesystems-590845) fornecem um contexto essencial.
 
 ## Resumo
 

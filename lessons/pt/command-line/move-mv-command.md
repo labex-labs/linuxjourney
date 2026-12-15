@@ -138,8 +138,8 @@ Visualizar as correspondências com `ls` ajuda a detectar um padrão amplo demai
 
 Para praticar a movimentação e a renomeação de itens, experimente estes laboratórios:
 
-1. **[Comando mv do Linux: Movimentação e Renomeação de Arquivos](https://labex.io/labs/linux-linux-mv-command-file-moving-and-renaming-209743)** — Pratique o uso de `mv` para mover e renomear arquivos e diretórios, conhecendo suas opções e comportamentos.
-2. **[Organização de Arquivos e Diretórios](https://labex.io/labs/linux-organizing-files-and-directories-387877)** — Aplique seu conhecimento de `mv`, junto com `cp` e `rm`, em um desafio prático para organizar um projeto, mover arquivos e eliminar diretórios desnecessários.
+1. **[Comando mv do Linux: Movimentação e Renomeação de Arquivos](https://labex.io/pt/labs/linux-linux-mv-command-file-moving-and-renaming-209743)** — Pratique o uso de `mv` para mover e renomear arquivos e diretórios, conhecendo suas opções e comportamentos.
+2. **[Organização de Arquivos e Diretórios](https://labex.io/pt/labs/linux-organizing-files-and-directories-387877)** — Aplique seu conhecimento de `mv`, junto com `cp` e `rm`, em um desafio prático para organizar um projeto, mover arquivos e eliminar diretórios desnecessários.
 
 ## Resumo
 

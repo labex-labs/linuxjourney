@@ -53,7 +53,7 @@ Puede que un servicio interno para el personal esté destinado a una sola red. C
 ::option[Hacer una petición autorizada desde la red del personal.]{#linux-listening-services-verify-from-client-c .correct explanation="Así pruebas la vía de acceso prevista."}
 :::
 
-Para comprobar qué servicios están en escucha en un equipo Linux, empieza por la práctica de auditoría de servicios en escucha del curso [Seguridad de Linux para DevSecOps](https://labex.io/courses/linux-security-for-devsecops).
+Para comprobar qué servicios están en escucha en un equipo Linux, empieza por la práctica de auditoría de servicios en escucha del curso [Seguridad de Linux para DevSecOps](https://labex.io/es/courses/linux-security-for-devsecops).
 
 ## Resumen
 

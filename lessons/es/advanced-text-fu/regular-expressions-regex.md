@@ -148,9 +148,9 @@ Esto selecciona líneas completas iguales a `cat`, `cats`, `dog` o `dogs`. En el
 
 Para practicar la selección mediante regex con herramientas de texto de Linux, prueba estos laboratorios prácticos:
 
-1. **[Buscar texto con grep en Linux](https://labex.io/labs/comptia-search-text-with-grep-in-linux-590841)** - Aprende a buscar texto en archivos con `grep`, mostrar números de línea, usar anclas como `^` y `$` y aprovechar expresiones regulares básicas y extendidas.
-2. **[Procesamiento de texto y expresiones regulares](https://labex.io/labs/linux-text-processing-and-regular-expressions-18003)** - Aprende a usar las herramientas `grep`, `sed` y `awk`, así como expresiones regulares para manipular texto y buscar patrones de forma eficiente.
-3. **[Extracción de correos y números](https://labex.io/labs/linux-extracting-mails-and-numbers-17991)** - Usa `grep` y expresiones regulares para extraer direcciones de correo electrónico y números de un archivo.
+1. **[Buscar texto con grep en Linux](https://labex.io/es/labs/comptia-search-text-with-grep-in-linux-590841)** - Aprende a buscar texto en archivos con `grep`, mostrar números de línea, usar anclas como `^` y `$` y aprovechar expresiones regulares básicas y extendidas.
+2. **[Procesamiento de texto y expresiones regulares](https://labex.io/es/labs/linux-text-processing-and-regular-expressions-18003)** - Aprende a usar las herramientas `grep`, `sed` y `awk`, así como expresiones regulares para manipular texto y buscar patrones de forma eficiente.
+3. **[Extracción de correos y números](https://labex.io/es/labs/linux-extracting-mails-and-numbers-17991)** - Usa `grep` y expresiones regulares para extraer direcciones de correo electrónico y números de un archivo.
 
 ## Resumen
 

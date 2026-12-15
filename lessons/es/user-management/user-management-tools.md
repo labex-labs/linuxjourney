@@ -131,9 +131,9 @@ Antes de cualquier eliminación:
 
 Para practicar el ciclo de vida de las cuentas en un entorno aislado, prueba estos laboratorios prácticos:
 
-1. **[Gestionar cuentas de usuario de Linux con useradd, usermod y userdel](https://labex.io/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** - Practica todo el ciclo de administración, desde crear y proteger cuentas hasta modificarlas y eliminarlas.
-2. **[Gestionar grupos de Linux con groupadd, usermod y groupdel](https://labex.io/labs/comptia-manage-linux-groups-with-groupadd-usermod-and-groupdel-590836)** - Practica las utilidades principales para añadir, modificar y eliminar grupos.
-3. **[Configurar cuentas de usuario y privilegios sudo en Linux](https://labex.io/labs/comptia-configure-user-accounts-and-sudo-privileges-in-linux-590856)** - Aprende técnicas esenciales para gestionar cuentas y privilegios sudo y mejorar la seguridad del sistema.
+1. **[Gestionar cuentas de usuario de Linux con useradd, usermod y userdel](https://labex.io/es/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** - Practica todo el ciclo de administración, desde crear y proteger cuentas hasta modificarlas y eliminarlas.
+2. **[Gestionar grupos de Linux con groupadd, usermod y groupdel](https://labex.io/es/labs/comptia-manage-linux-groups-with-groupadd-usermod-and-groupdel-590836)** - Practica las utilidades principales para añadir, modificar y eliminar grupos.
+3. **[Configurar cuentas de usuario y privilegios sudo en Linux](https://labex.io/es/labs/comptia-configure-user-accounts-and-sudo-privileges-in-linux-590856)** - Aprende técnicas esenciales para gestionar cuentas y privilegios sudo y mejorar la seguridad del sistema.
 
 ## Resumen
 

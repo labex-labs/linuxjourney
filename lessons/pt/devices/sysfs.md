@@ -85,7 +85,7 @@ Leia a ABI documentada e o valor atual, identifique como tornar a configuração
 ::option[A gravação pode acionar um controle ativo do kernel ou do driver.]{#sysfs-live-control .correct explanation="Os atributos graváveis são interfaces ativas e podem alterar imediatamente o comportamento do dispositivo."}
 :::
 
-Use o laboratório [Exploração de Dispositivos de Hardware no Linux](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861) para navegar pelo sysfs somente para leitura e relacioná-lo aos nós de dispositivos.
+Use o laboratório [Exploração de Dispositivos de Hardware no Linux](https://labex.io/pt/labs/comptia-explore-hardware-devices-in-linux-590861) para navegar pelo sysfs somente para leitura e relacioná-lo aos nós de dispositivos.
 
 ## Resumo
 

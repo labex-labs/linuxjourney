@@ -65,7 +65,7 @@ a12c345 Set the homepage heading
 ::option[コミット ID で見分けます。]{#git-commits-identify-snapshot-b .correct explanation="ID を使うと、履歴の特定の項目を指せます。"}
 :::
 
-ブラウザーのターミナルでステージングとコミットを練習するには、[はじめての Git ラボ](https://labex.io/tutorials/git-your-first-git-lab-92739)をお試しください。
+ブラウザーのターミナルでステージングとコミットを練習するには、[はじめての Git ラボ](https://labex.io/ja/tutorials/git-your-first-git-lab-92739)をお試しください。
 
 ## まとめ
 

@@ -53,7 +53,7 @@ Lies den Namen und die Adresse der Zielumgebung, bevor du die Bereitstellung aus
 ::option[Prüfe das Ergebnis nach der Bereitstellung in einem anderen Browser.]{#deployment-staging-correct-target-b explanation="Korrigiere die Zieladresse, bevor die Änderung beginnt."}
 :::
 
-Ein praktisches CI/CD-Beispiel findest du unter [Kontinuierliche Bereitstellung in Staging](https://labex.io/tutorials/cd-deployment-to-staging-636593).
+Ein praktisches CI/CD-Beispiel findest du unter [Kontinuierliche Bereitstellung in Staging](https://labex.io/de/tutorials/cd-deployment-to-staging-636593).
 
 ## Zusammenfassung
 

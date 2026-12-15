@@ -179,7 +179,7 @@ Redirecione stdout para outro arquivo se precisar salvar o resultado. Não a red
 
 Para praticar transformações de fluxos no nível dos caracteres, experimente este laboratório:
 
-1. **[Comando tr do Linux: Tradução de Caracteres](https://labex.io/labs/linux-linux-tr-command-character-translating-219198)** — Aprenda a usar o comando `tr` do Linux para transformar caracteres em fluxos de texto. Você praticará a tradução e a exclusão de caracteres específicos, o trabalho com classes de caracteres e o agrupamento de caracteres repetidos.
+1. **[Comando tr do Linux: Tradução de Caracteres](https://labex.io/pt/labs/linux-linux-tr-command-character-translating-219198)** — Aprenda a usar o comando `tr` do Linux para transformar caracteres em fluxos de texto. Você praticará a tradução e a exclusão de caracteres específicos, o trabalho com classes de caracteres e o agrupamento de caracteres repetidos.
 
 ## Resumo
 

@@ -96,7 +96,7 @@ $ lsblk -o NAME,TYPE,SIZE,MODEL,SERIAL,TRAN,FSTYPE,MOUNTPOINTS
 ::option[はい。`lspci` が適切なドライバーを自動的にインストールする。]{#listing-devices-installs-driver explanation="このコマンドはインベントリーツールであり、ドライバーパッケージをインストールしません。"}
 :::
 
-[Linux でハードウェアデバイスを調査する](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861)を利用して、一つの管理されたホスト上でこれらのサブシステムビューを比較してください。
+[Linux でハードウェアデバイスを調査する](https://labex.io/ja/labs/comptia-explore-hardware-devices-in-linux-590861)を利用して、一つの管理されたホスト上でこれらのサブシステムビューを比較してください。
 
 ## まとめ
 

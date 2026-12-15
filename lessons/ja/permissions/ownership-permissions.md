@@ -84,7 +84,7 @@ $ ls -l myfile
 ::option[別の操作で変更しない限り、設定されたまま残る。]{#ownership-permissions-mode-unchanged .correct explanation="所有権フィールドとモードビットは別のメタデータであり、グループ変更だけで新しいグループビットは付与されません。"}
 :::
 
-隔離された環境で練習するには、[Linux のユーザー、グループ、ファイルパーミッション](https://labex.io/labs/linux-linux-user-group-and-file-permissions-18002)ラボで、ファイルモードとともに所有権の確認・変更を行ってください。
+隔離された環境で練習するには、[Linux のユーザー、グループ、ファイルパーミッション](https://labex.io/ja/labs/linux-linux-user-group-and-file-permissions-18002)ラボで、ファイルモードとともに所有権の確認・変更を行ってください。
 
 ## まとめ
 

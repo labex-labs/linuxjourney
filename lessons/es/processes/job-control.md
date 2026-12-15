@@ -113,7 +113,7 @@ Normalmente, esto envía la señal al grupo de procesos del trabajo y no solo a 
 ::option[`%1`]{#job-control-percent-one .correct explanation="El prefijo de porcentaje identifica una especificación de trabajo del shell."}
 :::
 
-Practica estas operaciones con órdenes inofensivas como `sleep` en el laboratorio [Gestionar y supervisar procesos de Linux](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864).
+Practica estas operaciones con órdenes inofensivas como `sleep` en el laboratorio [Gestionar y supervisar procesos de Linux](https://labex.io/es/labs/comptia-manage-and-monitor-linux-processes-590864).
 
 ## Resumen
 

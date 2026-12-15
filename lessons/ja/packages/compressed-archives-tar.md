@@ -110,7 +110,7 @@ tar 実装は bzip2 や xz などの圧縮器も扱えます。GNU tar では一
 ::option[はい。gzip が処理する前に tar が各メンバーを暗号化する。]{#tar-gzip-tar-encrypt explanation="Tar はメンバーをアーカイブしますが、内容を自動的に暗号化しません。"}
 :::
 
-[ファイルのパッケージ化と圧縮](https://labex.io/labs/linux-file-packaging-and-compression-385413)で破棄可能なファイルを使って練習し、[tar でバックアップを作成・復元する](https://labex.io/labs/comptia-create-and-restore-a-backup-with-tar-in-linux-590843)で検査とステージングを実践してください。
+[ファイルのパッケージ化と圧縮](https://labex.io/ja/labs/linux-file-packaging-and-compression-385413)で破棄可能なファイルを使って練習し、[tar でバックアップを作成・復元する](https://labex.io/ja/labs/comptia-create-and-restore-a-backup-with-tar-in-linux-590843)で検査とステージングを実践してください。
 
 ## まとめ
 

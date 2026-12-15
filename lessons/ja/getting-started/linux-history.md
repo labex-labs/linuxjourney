@@ -62,9 +62,9 @@ _2018年の Linus Torvalds。撮影：[Lf Asia](https://commons.wikimedia.org/wi
 
 **Linux の旅**を続けるため、次のハンズオンラボで基本コマンドを練習し、コマンドライン環境への自信を付けましょう。
 
-1. **[Linux 入門](https://labex.io/labs/linux-getting-started-with-linux-446315)** - `echo`、`date`、基本的な計算など、必須の端末コマンドから Linux の学習を始めます。まったくの初心者に最適です。
-2. **[初めての Linux ラボ](https://labex.io/labs/linux-your-first-linux-lab-270253)** - 定番の「Hello, World!」プログラムを Linux で実行し、いくつかの基本コマンドを学びます。
-3. **[自分用の端末挨拶を作る](https://labex.io/labs/linux-create-personalized-terminal-greeting-446322)** - 基本的な Linux 端末コマンドを使い、楽しいウェルカムメッセージを作る短いチャレンジです。
+1. **[Linux 入門](https://labex.io/ja/labs/linux-getting-started-with-linux-446315)** - `echo`、`date`、基本的な計算など、必須の端末コマンドから Linux の学習を始めます。まったくの初心者に最適です。
+2. **[初めての Linux ラボ](https://labex.io/ja/labs/linux-your-first-linux-lab-270253)** - 定番の「Hello, World!」プログラムを Linux で実行し、いくつかの基本コマンドを学びます。
+3. **[自分用の端末挨拶を作る](https://labex.io/ja/labs/linux-create-personalized-terminal-greeting-446322)** - 基本的な Linux 端末コマンドを使い、楽しいウェルカムメッセージを作る短いチャレンジです。
 
 ## まとめ
 

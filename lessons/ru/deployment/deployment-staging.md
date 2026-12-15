@@ -53,7 +53,7 @@ production   site@digest-A Public website
 ::option[После развёртывания проверить результат в другом браузере.]{#deployment-staging-correct-target-b explanation="Целевой адрес нужно исправить до начала изменений."}
 :::
 
-Практический пример CI/CD приведён в уроке [Непрерывное развёртывание в испытательном окружении](https://labex.io/tutorials/cd-deployment-to-staging-636593).
+Практический пример CI/CD приведён в уроке [Непрерывное развёртывание в испытательном окружении](https://labex.io/ru/tutorials/cd-deployment-to-staging-636593).
 
 ## Итоги
 

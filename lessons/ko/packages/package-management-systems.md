@@ -113,7 +113,7 @@ $ sudo dnf upgrade
 ::option[저장소 메타데이터 전용 압축 도구입니다.]{#package-management-systems-yum-compressor explanation="YUM과 DNF는 패키지 관리 인터페이스이며 독립형 압축 형식이 아닙니다."}
 :::
 
-[패키지 설치 및 제거하기](https://labex.io/labs/linux-installing-and-removing-packages-385380)에서 APT를 연습하고, [YUM으로 패키지 조회 및 업데이트하기](https://labex.io/labs/rhel-query-and-update-packages-with-yum-in-linux-590869)에서 DNF/YUM 계열 개념을 익혀 보십시오.
+[패키지 설치 및 제거하기](https://labex.io/ko/labs/linux-installing-and-removing-packages-385380)에서 APT를 연습하고, [YUM으로 패키지 조회 및 업데이트하기](https://labex.io/ko/labs/rhel-query-and-update-packages-with-yum-in-linux-590869)에서 DNF/YUM 계열 개념을 익혀 보십시오.
 
 ## 요약
 

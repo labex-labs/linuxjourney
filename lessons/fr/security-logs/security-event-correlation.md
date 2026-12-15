@@ -75,7 +75,7 @@ Sur `web-01`, la connexion a été acceptée et `sudo` a autorisé une commande 
 ::option[Un résultat pour la commande visée par cette demande précise.]{#security-event-correlation-completion-result .correct explanation="Une entrée correspondante peut indiquer comment la commande s’est terminée."}
 :::
 
-Pour vous exercer à filtrer et à comparer d’autres traces d’authentification et de sudo, essayez l’[analyse des journaux système](https://labex.io/tutorials/linux-system-log-analysis-656124).
+Pour vous exercer à filtrer et à comparer d’autres traces d’authentification et de sudo, essayez l’[analyse des journaux système](https://labex.io/fr/tutorials/linux-system-log-analysis-656124).
 
 ## Résumé
 

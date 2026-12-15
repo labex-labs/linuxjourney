@@ -53,7 +53,7 @@ Vérifiez le nom et l’adresse de la cible avant de lancer un déploiement. Ens
 ::option[Tester depuis un autre navigateur après le déploiement.]{#deployment-staging-correct-target-b explanation="La cible doit être corrigée avant de lancer la modification."}
 :::
 
-Pour un exemple pratique de CI/CD, consultez [Déploiement continu en préproduction](https://labex.io/tutorials/cd-deployment-to-staging-636593).
+Pour un exemple pratique de CI/CD, consultez [Déploiement continu en préproduction](https://labex.io/fr/tutorials/cd-deployment-to-staging-636593).
 
 ## Résumé
 

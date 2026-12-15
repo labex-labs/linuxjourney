@@ -99,9 +99,9 @@ Verwende einen erlaubten administrativen Befehl nur, wenn die Aufgabe ihn erford
 
 Probiere diese praktischen Labs aus, um die Verwaltung von Konten und Gruppen in einer kontrollierten Umgebung zu üben:
 
-1. **[Linux-Benutzerkonten mit useradd, usermod und userdel verwalten](https://labex.io/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** - Übe den vollständigen Lebenszyklus der Benutzerverwaltung, vom Erstellen und Absichern neuer Konten bis zu deren Änderung und Löschung.
-2. **[Linux-Gruppen mit groupadd, usermod und groupdel verwalten](https://labex.io/labs/comptia-manage-linux-groups-with-groupadd-usermod-and-groupdel-590836)** - Sammle praktische Erfahrung mit den zentralen Befehlszeilenwerkzeugen zur Gruppenverwaltung, einschließlich des Erstellens neuer Gruppen, der Änderung von Benutzermitgliedschaften und des Entfernens von Gruppen.
-3. **[Benutzerkonten und sudo-Berechtigungen unter Linux konfigurieren](https://labex.io/labs/comptia-configure-user-accounts-and-sudo-privileges-in-linux-590856)** - Lerne grundlegende Techniken zum Verwalten von Benutzerkonten und `sudo`-Berechtigungen, um die Sicherheit eines Linux-Systems zu erhöhen, darunter das Gewähren administrativer Rechte.
+1. **[Linux-Benutzerkonten mit useradd, usermod und userdel verwalten](https://labex.io/de/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** - Übe den vollständigen Lebenszyklus der Benutzerverwaltung, vom Erstellen und Absichern neuer Konten bis zu deren Änderung und Löschung.
+2. **[Linux-Gruppen mit groupadd, usermod und groupdel verwalten](https://labex.io/de/labs/comptia-manage-linux-groups-with-groupadd-usermod-and-groupdel-590836)** - Sammle praktische Erfahrung mit den zentralen Befehlszeilenwerkzeugen zur Gruppenverwaltung, einschließlich des Erstellens neuer Gruppen, der Änderung von Benutzermitgliedschaften und des Entfernens von Gruppen.
+3. **[Benutzerkonten und sudo-Berechtigungen unter Linux konfigurieren](https://labex.io/de/labs/comptia-configure-user-accounts-and-sudo-privileges-in-linux-590856)** - Lerne grundlegende Techniken zum Verwalten von Benutzerkonten und `sudo`-Berechtigungen, um die Sicherheit eines Linux-Systems zu erhöhen, darunter das Gewähren administrativer Rechte.
 
 ## Zusammenfassung
 

@@ -70,7 +70,7 @@ Für Nutzer, denen dieses Maß an Kontrolle wichtig ist, kann Gentoo ausgesproch
 
 ## Wer sollte Gentoo verwenden?
 
-Gentoo eignet sich am besten für fortgeschrittene Nutzer und engagierte Lernende, die detaillierte Konfiguration mögen und bereit sind, mehr Zeit in Einrichtung und Wartung zu investieren. Wenn du einen sanfteren Einstieg möchtest, ist eine Distribution wie [Ubuntu](https://labex.io/lesson/ubuntu) oder [Linux Mint](https://labex.io/lesson/linux-mint) gewöhnlich einfacher. Wenn du eine praxisnahe Distribution mit weniger Kompilieraufwand suchst, könnte [Arch Linux](https://labex.io/lesson/arch-linux) besser passen.
+Gentoo eignet sich am besten für fortgeschrittene Nutzer und engagierte Lernende, die detaillierte Konfiguration mögen und bereit sind, mehr Zeit in Einrichtung und Wartung zu investieren. Wenn du einen sanfteren Einstieg möchtest, ist eine Distribution wie [Ubuntu](https://labex.io/de/lesson/ubuntu) oder [Linux Mint](https://labex.io/de/lesson/linux-mint) gewöhnlich einfacher. Wenn du eine praxisnahe Distribution mit weniger Kompilieraufwand suchst, könnte [Arch Linux](https://labex.io/de/lesson/arch-linux) besser passen.
 
 ## Weiterführende Literatur
 
@@ -81,9 +81,9 @@ Gentoo eignet sich am besten für fortgeschrittene Nutzer und engagierte Lernend
 
 Zur Vorbereitung auf die tiefergehende technische Arbeit, die Gentoo häufig mit sich bringt, empfehlen wir diese LabEx-Kurse:
 
-1. **[Linux-Befehle online üben](https://labex.io/courses/linux-basic-commands-practice-online)** - Festige die Gewohnheiten auf der Befehlszeile, die bei der praktischen Arbeit mit Linux wichtig sind.
-2. **[Grundlagen der Shell-Skripterstellung](https://labex.io/courses/shell-scripting-fundamentals)** - Gewinne durch Shell-Automatisierung mehr Kontrolle über deine Umgebung.
-3. **[Werde Junior-Systemadministrator](https://labex.io/courses/become-a-junior-system-administrator)** - Schaffe eine breitere Grundlage in der Linux-Administration.
+1. **[Linux-Befehle online üben](https://labex.io/de/courses/linux-basic-commands-practice-online)** - Festige die Gewohnheiten auf der Befehlszeile, die bei der praktischen Arbeit mit Linux wichtig sind.
+2. **[Grundlagen der Shell-Skripterstellung](https://labex.io/de/courses/shell-scripting-fundamentals)** - Gewinne durch Shell-Automatisierung mehr Kontrolle über deine Umgebung.
+3. **[Werde Junior-Systemadministrator](https://labex.io/de/courses/become-a-junior-system-administrator)** - Schaffe eine breitere Grundlage in der Linux-Administration.
 
 ## Zusammenfassung
 

@@ -75,7 +75,7 @@ Em `web-01`, o login foi aceito e o `sudo` permitiu a execução de um comando d
 ::option[O resultado do comando solicitado naquele pedido específico.]{#security-event-correlation-completion-result .correct explanation="O resultado correspondente pode mostrar como o comando terminou."}
 :::
 
-Para praticar como filtrar e comparar outros registros de autenticação e do sudo, experimente a [análise de logs do sistema](https://labex.io/tutorials/linux-system-log-analysis-656124).
+Para praticar como filtrar e comparar outros registros de autenticação e do sudo, experimente a [análise de logs do sistema](https://labex.io/pt/tutorials/linux-system-log-analysis-656124).
 
 ## Resumo
 

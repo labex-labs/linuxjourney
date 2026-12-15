@@ -67,7 +67,7 @@ $ docker compose start toolbox
 ::option[Dans la liste des conteneurs d’un autre projet.]{#compose-services-stopped-service-b explanation="Toolbox appartient à ce projet."}
 :::
 
-Pour pratiquer encore les conteneurs et Compose, consultez les [exercices sur les commandes Docker](https://labex.io/courses/docker-command-labs).
+Pour pratiquer encore les conteneurs et Compose, consultez les [exercices sur les commandes Docker](https://labex.io/fr/courses/docker-command-labs).
 
 ## Résumé
 

@@ -60,7 +60,7 @@ jobs:
 ::option[두 번째 작업이 빌드를 기다리도록 needs를 설정합니다.]{#ci-jobs-steps-runners-separate-jobs-b explanation="needs는 순서를 정합니다. 빌드한 파일은 러너 사이에 따로 전송해야 합니다."}
 :::
 
-GitHub 저장소에 워크플로를 작성하고 실행하려면 [초보자를 위한 GitHub Actions](https://labex.io/courses/github-actions-for-beginners)를 실습해 보세요. 실습 과정에는 GitHub 계정이 필요합니다.
+GitHub 저장소에 워크플로를 작성하고 실행하려면 [초보자를 위한 GitHub Actions](https://labex.io/ko/courses/github-actions-for-beginners)를 실습해 보세요. 실습 과정에는 GitHub 계정이 필요합니다.
 
 ## 요약
 

@@ -53,7 +53,7 @@ production   site@digest-A Public website
 ::option[배포한 뒤 다른 브라우저로 테스트합니다.]{#deployment-staging-correct-target-b explanation="변경을 시작하기 전에 대상을 바로잡아야 합니다."}
 :::
 
-CI/CD 실습 예시는 [스테이징에 지속적으로 배포하기](https://labex.io/tutorials/cd-deployment-to-staging-636593)를 참고하세요.
+CI/CD 실습 예시는 [스테이징에 지속적으로 배포하기](https://labex.io/ko/tutorials/cd-deployment-to-staging-636593)를 참고하세요.
 
 ## 요약
 

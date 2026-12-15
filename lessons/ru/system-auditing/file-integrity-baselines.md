@@ -56,7 +56,7 @@ File                      Property  Previous  Current
 ::option[Исследовать необъяснённое изменение site.conf.]{#file-integrity-baselines-update-timing-c .correct explanation="Новый эталон утверждают после проверки текущего состояния."}
 :::
 
-Чтобы создать эталон и сравнить с ним файлы в учебной среде, пройдите урок [Мониторинг целостности файлов](https://labex.io/tutorials/linux-file-integrity-monitoring-fim-656122).
+Чтобы создать эталон и сравнить с ним файлы в учебной среде, пройдите урок [Мониторинг целостности файлов](https://labex.io/ru/tutorials/linux-file-integrity-monitoring-fim-656122).
 
 ## Итоги
 

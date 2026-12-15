@@ -100,7 +100,7 @@ O kernel precisa mover para outro lugar as páginas residentes naquela área. Se
 ::option[Uma área de swap inativa deve permanecer montada em `/swap`.]{#swap-space-mounted-path explanation="As áreas de swap não são sistemas de arquivos montados em diretórios."}
 :::
 
-Use o laboratório [Criação e Ativação de um Arquivo de Swap no Linux](https://labex.io/labs/comptia-create-and-activate-a-swap-file-in-linux-590858) em um ambiente controlado para praticar permissões de arquivos, ativação e persistência.
+Use o laboratório [Criação e Ativação de um Arquivo de Swap no Linux](https://labex.io/pt/labs/comptia-create-and-activate-a-swap-file-in-linux-590858) em um ambiente controlado para praticar permissões de arquivos, ativação e persistência.
 
 ## Resumo
 

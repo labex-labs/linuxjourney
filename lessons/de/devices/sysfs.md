@@ -85,7 +85,7 @@ Lies die dokumentierte ABI und den aktuellen Wert, ermittle, wie die Einstellung
 ::option[Der Schreibvorgang kann eine aktive Steuerfunktion des Kernels oder Treibers aufrufen.]{#sysfs-live-control .correct explanation="Beschreibbare Attribute sind aktive Schnittstellen und können das Geräteverhalten sofort verändern."}
 :::
 
-Nutze das Lab [Hardwaregeräte unter Linux erkunden](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861), um schreibgeschützt durch sysfs zu navigieren und es Geräteknoten zuzuordnen.
+Nutze das Lab [Hardwaregeräte unter Linux erkunden](https://labex.io/de/labs/comptia-explore-hardware-devices-in-linux-590861), um schreibgeschützt durch sysfs zu navigieren und es Geräteknoten zuzuordnen.
 
 ## Zusammenfassung
 

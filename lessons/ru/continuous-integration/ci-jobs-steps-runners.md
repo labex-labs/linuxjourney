@@ -60,7 +60,7 @@ jobs:
 ::option[Задать needs, чтобы второе задание дождалось сборки.]{#ci-jobs-steps-runners-separate-jobs-b explanation="Needs задаёт порядок выполнения. Файл сборки всё равно нужно передать между исполнителями."}
 :::
 
-Чтобы написать и запустить рабочий процесс в репозитории GitHub, попробуйте [курс GitHub Actions для начинающих](https://labex.io/courses/github-actions-for-beginners). Для практического курса нужна учётная запись GitHub.
+Чтобы написать и запустить рабочий процесс в репозитории GitHub, попробуйте [курс GitHub Actions для начинающих](https://labex.io/ru/courses/github-actions-for-beginners). Для практического курса нужна учётная запись GitHub.
 
 ## Итоги
 

@@ -99,7 +99,7 @@ $ top
 ::option[`ls -l`]{#ps-command-ls-files explanation="`ls -l` zeigt Dateisystemeinträge an und ist kein laufender Prozessmonitor."}
 :::
 
-Nutze für praktische Übungen [Linux-Prozesse verwalten und überwachen](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864), um Momentaufnahmen mit einem interaktiven Monitor zu vergleichen, oder erkunde Sortierung und Filterung im Lab [Linux-Befehl `top`](https://labex.io/labs/linux-linux-top-command-real-time-system-monitoring-388500).
+Nutze für praktische Übungen [Linux-Prozesse verwalten und überwachen](https://labex.io/de/labs/comptia-manage-and-monitor-linux-processes-590864), um Momentaufnahmen mit einem interaktiven Monitor zu vergleichen, oder erkunde Sortierung und Filterung im Lab [Linux-Befehl `top`](https://labex.io/de/labs/linux-linux-top-command-real-time-system-monitoring-388500).
 
 ## Zusammenfassung
 

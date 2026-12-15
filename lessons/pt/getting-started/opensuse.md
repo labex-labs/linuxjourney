@@ -40,7 +40,7 @@ Essa divisão confere ao openSUSE uma flexibilidade incomum. Os usuários podem 
 
 O openSUSE utiliza o formato de pacote RPM e ferramentas como o `zypper` para instalar, atualizar e remover softwares. Isso o coloca em uma família de pacotes diferente da do Debian e do Ubuntu, que utilizam pacotes `.deb` e o APT.
 
-Compreender as famílias de pacotes é útil ao comparar distribuições Linux. Se você deseja uma comparação mais ampla, consulte [Escolhendo uma Distribuição Linux](https://labex.io/lesson/choosing-a-linux-distribution).
+Compreender as famílias de pacotes é útil ao comparar distribuições Linux. Se você deseja uma comparação mais ampla, consulte [Escolhendo uma Distribuição Linux](https://labex.io/pt/lesson/choosing-a-linux-distribution).
 
 :::single-choice{#identify-zypper-role} Para que o `zypper` é usado no openSUSE?
 
@@ -81,9 +81,9 @@ O openSUSE é uma opção sólida para usuários que desejam flexibilidade no es
 
 Para continuar após esta introdução ao openSUSE, recomendamos estes cursos do LabEx:
 
-1. **[Início Rápido com Linux](https://labex.io/courses/quick-start-with-linux)** - Aprenda os fundamentos de Linux com prática guiada.
-2. **[Prática de Comandos Linux Online](https://labex.io/courses/linux-basic-commands-practice-online)** - Ganhe familiaridade com a linha de comando do Linux.
-3. **[Torne-se um Administrador de Sistemas Júnior](https://labex.io/courses/become-a-junior-system-administrator)** - Continue com tópicos mais amplos de administração de sistemas Linux.
+1. **[Início Rápido com Linux](https://labex.io/pt/courses/quick-start-with-linux)** - Aprenda os fundamentos de Linux com prática guiada.
+2. **[Prática de Comandos Linux Online](https://labex.io/pt/courses/linux-basic-commands-practice-online)** - Ganhe familiaridade com a linha de comando do Linux.
+3. **[Torne-se um Administrador de Sistemas Júnior](https://labex.io/pt/courses/become-a-junior-system-administrator)** - Continue com tópicos mais amplos de administração de sistemas Linux.
 
 ## Resumo
 

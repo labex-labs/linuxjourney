@@ -100,9 +100,9 @@ Use `-q` para suprimir esses cabeçalhos ou `-v` para mostrar um cabeçalho até
 
 Para praticar a visualização do início dos arquivos, experimente estes laboratórios:
 
-1. **[Comando head do Linux: Exibição do Início de Arquivos](https://labex.io/labs/linux-linux-head-command-file-beginning-display-214302)** — Aprenda a usar `head` para exibir as linhas iniciais de arquivos de texto e alterar a quantidade de linhas.
-2. **[Visualização de Arquivos de Log e Configuração no Linux](https://labex.io/labs/linux-viewing-log-and-configuration-files-in-linux-387914)** — Pratique habilidades para visualizar e percorrer arquivos de texto, inclusive logs e configurações do sistema, que frequentemente exigem comandos como `head`.
-3. **[Detecção Rápida de Ameaças](https://labex.io/labs/linux-rapid-threat-detection-387930)** — Aplique seu conhecimento de `head` e `tail` para extrair e analisar rapidamente entradas de logs em um cenário de segurança.
+1. **[Comando head do Linux: Exibição do Início de Arquivos](https://labex.io/pt/labs/linux-linux-head-command-file-beginning-display-214302)** — Aprenda a usar `head` para exibir as linhas iniciais de arquivos de texto e alterar a quantidade de linhas.
+2. **[Visualização de Arquivos de Log e Configuração no Linux](https://labex.io/pt/labs/linux-viewing-log-and-configuration-files-in-linux-387914)** — Pratique habilidades para visualizar e percorrer arquivos de texto, inclusive logs e configurações do sistema, que frequentemente exigem comandos como `head`.
+3. **[Detecção Rápida de Ameaças](https://labex.io/pt/labs/linux-rapid-threat-detection-387930)** — Aplique seu conhecimento de `head` e `tail` para extrair e analisar rapidamente entradas de logs em um cenário de segurança.
 
 ## Resumo
 

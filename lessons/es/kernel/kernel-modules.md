@@ -115,7 +115,7 @@ Nunca fuerces la descarga de un módulo en un sistema que necesites conservar. L
 ::option[`modprobe -r MODULE_NAME`]{#kernel-modules-modprobe-remove .correct explanation="El modo de retirada tiene en cuenta las relaciones de dependencia indexadas alrededor del módulo solicitado."}
 :::
 
-Utiliza [Gestionar módulos del kernel en Linux](https://labex.io/labs/comptia-manage-kernel-modules-in-linux-590865) para practicar con módulos que el laboratorio haya designado como seguros.
+Utiliza [Gestionar módulos del kernel en Linux](https://labex.io/es/labs/comptia-manage-kernel-modules-in-linux-590865) para practicar con módulos que el laboratorio haya designado como seguros.
 
 ## Resumen
 

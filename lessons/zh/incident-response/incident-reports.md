@@ -66,7 +66,7 @@ meta_keywords: "事件报告, 事件交接, 恢复证据, 待核实事项, 事�
 ::option[回滚后主页检查已恢复正常，受影响的请求总数仍然未知。]{#incident-reports-final-application-a .correct explanation="这样可以区分已经确认的恢复结果和尚无法由现有记录确定的总数。"}
 :::
 
-练习过数据包和主机证据后，可以试试更长的 [SOC 基础复习](https://labex.io/courses/project-soc-foundations-review)练习。
+练习过数据包和主机证据后，可以试试更长的 [SOC 基础复习](https://labex.io/zh/courses/project-soc-foundations-review)练习。
 
 ## 总结
 

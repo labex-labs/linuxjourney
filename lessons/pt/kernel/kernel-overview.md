@@ -73,7 +73,7 @@ Ao diagnosticar, pergunte qual camada é responsável: aplicativo, biblioteca, i
 ::option[Um arquivo de pacote que contém um driver.]{#kernel-overview-package-archive explanation="Pacotes podem fornecer software, mas uma syscall é uma interface de execução em tempo real."}
 :::
 
-Use [Gerenciar Módulos do Kernel no Linux](https://labex.io/labs/comptia-manage-kernel-modules-in-linux-590865) para observar uma parte modular do kernel em um ambiente controlado.
+Use [Gerenciar Módulos do Kernel no Linux](https://labex.io/pt/labs/comptia-manage-kernel-modules-in-linux-590865) para observar uma parte modular do kernel em um ambiente controlado.
 
 ## Resumo
 

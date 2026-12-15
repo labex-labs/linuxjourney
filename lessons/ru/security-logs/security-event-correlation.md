@@ -75,7 +75,7 @@ t=09:15:18Z source=sudo host=web-02 account=alex session=42 decision=allowed
 ::option[Запись о результате команды из этого конкретного запроса.]{#security-event-correlation-completion-result .correct explanation="Подходящая запись сообщит, как закончилась команда."}
 :::
 
-Чтобы потренироваться фильтровать и сопоставлять другие записи аутентификации и sudo, попробуйте [анализ системных журналов](https://labex.io/tutorials/linux-system-log-analysis-656124).
+Чтобы потренироваться фильтровать и сопоставлять другие записи аутентификации и sudo, попробуйте [анализ системных журналов](https://labex.io/ru/tutorials/linux-system-log-analysis-656124).
 
 ## Итоги
 

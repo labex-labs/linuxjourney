@@ -148,9 +148,9 @@ Esse comando seleciona linhas completas iguais a `cat`, `cats`, `dog` ou `dogs`.
 
 Para praticar a seleção com regex nas ferramentas de texto do Linux, experimente estes laboratórios:
 
-1. **[Pesquisa de Texto com grep no Linux](https://labex.io/labs/comptia-search-text-with-grep-in-linux-590841)** — Neste laboratório, você aprenderá a pesquisar textos em arquivos de um sistema Linux com o comando `grep`. Você realizará pesquisas básicas, exibirá números de linha, usará âncoras como `^` e `$` para corresponder a posições nas linhas e aplicará expressões regulares básicas e estendidas para correspondências complexas de padrões.
-2. **[Processamento de Texto e Expressões Regulares](https://labex.io/labs/linux-text-processing-and-regular-expressions-18003)** — Aprenda ferramentas como `grep`, `sed` e `awk` e use expressões regulares para manipular e corresponder textos.
-3. **[Extração de E-mails e Números](https://labex.io/labs/linux-extracting-mails-and-numbers-17991)** — Neste desafio, você aprenderá a usar `grep` e expressões regulares para extrair endereços de e-mail e números de um arquivo, demonstrando habilidades essenciais de processamento de texto no Linux.
+1. **[Pesquisa de Texto com grep no Linux](https://labex.io/pt/labs/comptia-search-text-with-grep-in-linux-590841)** — Neste laboratório, você aprenderá a pesquisar textos em arquivos de um sistema Linux com o comando `grep`. Você realizará pesquisas básicas, exibirá números de linha, usará âncoras como `^` e `$` para corresponder a posições nas linhas e aplicará expressões regulares básicas e estendidas para correspondências complexas de padrões.
+2. **[Processamento de Texto e Expressões Regulares](https://labex.io/pt/labs/linux-text-processing-and-regular-expressions-18003)** — Aprenda ferramentas como `grep`, `sed` e `awk` e use expressões regulares para manipular e corresponder textos.
+3. **[Extração de E-mails e Números](https://labex.io/pt/labs/linux-extracting-mails-and-numbers-17991)** — Neste desafio, você aprenderá a usar `grep` e expressões regulares para extrair endereços de e-mail e números de um arquivo, demonstrando habilidades essenciais de processamento de texto no Linux.
 
 ## Resumo
 

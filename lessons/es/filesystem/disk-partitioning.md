@@ -112,7 +112,7 @@ Algunos sistemas de archivos no pueden reducirse. El cifrado, LVM, RAID y los di
 ::option[Eliminar la tabla de particiones y dejar que el sistema de archivos la vuelva a crear.]{#disk-partitioning-delete-table explanation="Un sistema de archivos no reconstruye una tabla de particiones segura como parte de una reducción normal."}
 :::
 
-Utiliza [Gestionar particiones y sistemas de archivos de Linux](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845) en su disco virtual secundario designado; no lo sustituyas por un disco del equipo anfitrión.
+Utiliza [Gestionar particiones y sistemas de archivos de Linux](https://labex.io/es/labs/comptia-manage-linux-partitions-and-filesystems-590845) en su disco virtual secundario designado; no lo sustituyas por un disco del equipo anfitrión.
 
 ## Resumen
 

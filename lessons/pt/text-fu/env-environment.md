@@ -146,8 +146,8 @@ O Zsh normalmente usa `~/.zshrc`, enquanto o Fish usa uma sintaxe e configuraç�
 
 Para praticar a herança do ambiente e a configuração do shell, experimente estes laboratórios:
 
-1. **[Gerenciamento do Ambiente e da Configuração do Shell no Linux](https://labex.io/labs/comptia-manage-shell-environment-and-configuration-in-linux-590838)** — Pratique a criação e o gerenciamento de variáveis locais e de ambiente, entenda a herança e torne configurações persistentes modificando `.bashrc`.
-2. **[Variáveis de Ambiente no Linux](https://labex.io/labs/linux-environment-variables-in-linux-385274)** — Aprenda o conceito e o uso das variáveis de ambiente, como criá-las, modificá-las e gerenciá-las e seu papel na configuração do sistema.
+1. **[Gerenciamento do Ambiente e da Configuração do Shell no Linux](https://labex.io/pt/labs/comptia-manage-shell-environment-and-configuration-in-linux-590838)** — Pratique a criação e o gerenciamento de variáveis locais e de ambiente, entenda a herança e torne configurações persistentes modificando `.bashrc`.
+2. **[Variáveis de Ambiente no Linux](https://labex.io/pt/labs/linux-environment-variables-in-linux-385274)** — Aprenda o conceito e o uso das variáveis de ambiente, como criá-las, modificá-las e gerenciá-las e seu papel na configuração do sistema.
 
 ## Resumo
 

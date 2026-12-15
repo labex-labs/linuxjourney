@@ -56,7 +56,7 @@ Gleiche jede Abweichung mit einer genehmigten Änderung ab und prüfe, wie sich 
 ::option[Untersuche die ungeklärte Änderung an site.conf.]{#file-integrity-baselines-update-timing-c .correct explanation="Ein neuer Referenzstand sollte erst nach der Prüfung des aktuellen Zustands erstellt werden."}
 :::
 
-Mit [Überwachung der Dateiintegrität](https://labex.io/tutorials/linux-file-integrity-monitoring-fim-656122) kannst du in einer Übungsumgebung einen Referenzstand erstellen und Dateien damit vergleichen.
+Mit [Überwachung der Dateiintegrität](https://labex.io/de/tutorials/linux-file-integrity-monitoring-fim-656122) kannst du in einer Übungsumgebung einen Referenzstand erstellen und Dateien damit vergleichen.
 
 ## Zusammenfassung
 

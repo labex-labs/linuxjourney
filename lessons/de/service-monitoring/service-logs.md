@@ -61,7 +61,7 @@ Die Zeitüberschreitung zeigt, an welcher Stelle die Anfrage scheiterte. Welche 
 ::option[Ein bestimmter Datenträger der Datenbank ist ausgefallen.]{#service-logs-evidence-limit-b explanation="In den Einträgen gibt es keinen Hinweis auf einen Datenträger."}
 :::
 
-Mit [Protokolle für die Vorfallreaktion analysieren](https://labex.io/labs/linux-monitoring-and-incident-response-log-analysis-594586) kannst du üben, Dienstprotokolle auf einem Linux-Host abzufragen.
+Mit [Protokolle für die Vorfallreaktion analysieren](https://labex.io/de/labs/linux-monitoring-and-incident-response-log-analysis-594586) kannst du üben, Dienstprotokolle auf einem Linux-Host abzufragen.
 
 ## Zusammenfassung
 

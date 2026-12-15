@@ -73,7 +73,7 @@ upstream プロジェクトは元のソースコードを開発し、リリー�
 ::option[あらゆるディストリビューションの全パッケージを相互交換できる。]{#software-distribution-universal-compatibility explanation="ネイティブパッケージは引き続き、形式、リリース、アーキテクチャ、依存関係環境に結び付いています。"}
 :::
 
-[RPM でパッケージを管理する](https://labex.io/labs/rhel-managing-packages-with-rpm-in-linux-590868)ラボでパッケージのメタデータと整合性を調べるか、[ソースコードからソフトウェアをビルドする](https://labex.io/labs/comptia-build-software-from-source-code-in-linux-590853)ラボでソースワークフローと管理されたパッケージを比較してください。
+[RPM でパッケージを管理する](https://labex.io/ja/labs/rhel-managing-packages-with-rpm-in-linux-590868)ラボでパッケージのメタデータと整合性を調べるか、[ソースコードからソフトウェアをビルドする](https://labex.io/ja/labs/comptia-build-software-from-source-code-in-linux-590853)ラボでソースワークフローと管理されたパッケージを比較してください。
 
 ## まとめ
 

@@ -95,8 +95,8 @@ mkdir: created directory 'projects/app/src'
 
 Para praticar a criação e a organização de diretórios, experimente estes laboratórios:
 
-1. **[Comando mkdir do Linux: Criação de Diretórios](https://labex.io/labs/linux-linux-mkdir-command-directory-creating-209739)** — Aprenda a usar `mkdir` para criar diretórios, definir permissões e organizar o sistema de arquivos. O laboratório aborda o uso básico e avançado, incluindo diretórios aninhados.
-2. **[Configuração da Estrutura de um Novo Projeto](https://labex.io/labs/linux-setting-up-a-new-project-structure-387859)** — Pratique o gerenciamento de diretórios criando uma estrutura de projeto específica e navegando por ela com comandos essenciais como `mkdir` e `cd`.
+1. **[Comando mkdir do Linux: Criação de Diretórios](https://labex.io/pt/labs/linux-linux-mkdir-command-directory-creating-209739)** — Aprenda a usar `mkdir` para criar diretórios, definir permissões e organizar o sistema de arquivos. O laboratório aborda o uso básico e avançado, incluindo diretórios aninhados.
+2. **[Configuração da Estrutura de um Novo Projeto](https://labex.io/pt/labs/linux-setting-up-a-new-project-structure-387859)** — Pratique o gerenciamento de diretórios criando uma estrutura de projeto específica e navegando por ela com comandos essenciais como `mkdir` e `cd`.
 
 ## Resumo
 

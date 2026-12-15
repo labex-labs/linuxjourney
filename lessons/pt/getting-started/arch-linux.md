@@ -27,7 +27,7 @@ Ao contrário de distribuições com lançamentos principais agendados, o Arch s
 
 O Arch Linux é popular porque oferece aos usuários um alto grau de controle. Muitas pessoas o escolhem não por ser a distribuição Linux mais fácil, mas porque ele incentiva a compreensão do que está instalado, como o sistema é configurado e como as peças se encaixam.
 
-Isso torna o Arch uma recomendação comum para usuários intermediários e avançados curiosos, embora geralmente não seja a primeira distribuição sugerida para iniciantes que estão comparando opções em [Escolhendo uma Distribuição Linux](https://labex.io/lesson/choosing-a-linux-distribution).
+Isso torna o Arch uma recomendação comum para usuários intermediários e avançados curiosos, embora geralmente não seja a primeira distribuição sugerida para iniciantes que estão comparando opções em [Escolhendo uma Distribuição Linux](https://labex.io/pt/lesson/choosing-a-linux-distribution).
 
 :::single-choice{#match-arch-user} Qual usuário combina melhor com o Arch Linux?
 
@@ -40,7 +40,7 @@ Isso torna o Arch uma recomendação comum para usuários intermediários e avan
 
 O Arch usa um modelo de lançamento contínuo, portanto, os pacotes são atualizados constantemente. Isso dá aos usuários acesso a softwares atuais sem a necessidade de reinstalar o sistema a cada versão principal, mas também significa que as atualizações exigem mais atenção do que em distribuições conservadoras de lançamento pontual.
 
-Para usuários que desejam um sistema sempre atualizado, os lançamentos contínuos são uma grande atração. Para usuários que priorizam a máxima previsibilidade, uma distribuição como o [Debian](https://labex.io/lesson/debian) pode parecer mais confortável.
+Para usuários que desejam um sistema sempre atualizado, os lançamentos contínuos são uma grande atração. Para usuários que priorizam a máxima previsibilidade, uma distribuição como o [Debian](https://labex.io/pt/lesson/debian) pode parecer mais confortável.
 
 ## Pacman e gerenciamento de pacotes
 
@@ -83,9 +83,9 @@ Para iniciantes completos, o Arch geralmente é melhor como um passo posterior d
 
 Para construir a confiança na linha de comando que o Arch Linux exige, recomendamos estes cursos da LabEx:
 
-1. **[Prática de Comandos Linux Online](https://labex.io/courses/linux-basic-commands-practice-online)** - Fortaleça os hábitos de linha de comando essenciais em um ambiente Linux prático.
-2. **[Shell para Iniciantes](https://labex.io/courses/shell-for-beginners)** - Melhore sua familiaridade com o fluxo de trabalho do shell e do terminal.
-3. **[Fundamentos de Shell Scripting](https://labex.io/courses/shell-scripting-fundamentals)** - Aprofunde-se quando desejar mais controle sobre seu ambiente Linux.
+1. **[Prática de Comandos Linux Online](https://labex.io/pt/courses/linux-basic-commands-practice-online)** - Fortaleça os hábitos de linha de comando essenciais em um ambiente Linux prático.
+2. **[Shell para Iniciantes](https://labex.io/pt/courses/shell-for-beginners)** - Melhore sua familiaridade com o fluxo de trabalho do shell e do terminal.
+3. **[Fundamentos de Shell Scripting](https://labex.io/pt/courses/shell-scripting-fundamentals)** - Aprofunde-se quando desejar mais controle sobre seu ambiente Linux.
 
 ## Resumo
 

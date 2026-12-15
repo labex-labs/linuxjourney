@@ -59,7 +59,7 @@ $ tshark -r sample.pcap -Y 'ip.addr == 192.0.2.10'
 ::option[이 필터를 적용했을 때 이 캡처에서 DNS 패킷이 표시되지 않았습니다.]{#wireshark-display-filters-empty-capture-view-c .correct explanation="검토한 증거의 범위 안에서 결과를 설명했습니다."}
 :::
 
-브라우저 실습에서 다른 캡처를 살펴보려면 [초보자를 위한 Wireshark](https://labex.io/courses/quick-start-with-wireshark)의 표시 필터 연습을 해 보세요.
+브라우저 실습에서 다른 캡처를 살펴보려면 [초보자를 위한 Wireshark](https://labex.io/ko/courses/quick-start-with-wireshark)의 표시 필터 연습을 해 보세요.
 
 ## 요약
 

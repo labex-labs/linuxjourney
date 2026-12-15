@@ -115,7 +115,7 @@ modprobe は適切な場合、使われなくなった dependency も削除で�
 ::option[`modprobe -r MODULE_NAME`]{#kernel-modules-modprobe-remove .correct explanation="remove mode は要求 module 周辺の indexed dependency relationship を考慮します。"}
 :::
 
-ラボで安全と指定された module を使って練習するには、[Linux でカーネルモジュールを管理する](https://labex.io/labs/comptia-manage-kernel-modules-in-linux-590865)を利用できます。
+ラボで安全と指定された module を使って練習するには、[Linux でカーネルモジュールを管理する](https://labex.io/ja/labs/comptia-manage-kernel-modules-in-linux-590865)を利用できます。
 
 ## まとめ
 

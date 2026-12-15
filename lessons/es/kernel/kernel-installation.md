@@ -94,7 +94,7 @@ Eliminar archivos manualmente de `/boot` deja incoherentes los estados de los pa
 ::option[Una alternativa de funcionamiento comprobado que se pueda seleccionar mediante el cargador de arranque.]{#kernel-installation-known-good-fallback .correct explanation="La alternativa proporciona una vía de recuperación cuando el kernel nuevo falla con el hardware o las cargas de trabajo."}
 :::
 
-El laboratorio [Personalizar el menú de arranque de GRUB2](https://labex.io/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859) proporciona un entorno seguro para la recuperación en el que comprender varias entradas.
+El laboratorio [Personalizar el menú de arranque de GRUB2](https://labex.io/es/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859) proporciona un entorno seguro para la recuperación en el que comprender varias entradas.
 
 ## Resumen
 

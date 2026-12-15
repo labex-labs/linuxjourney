@@ -53,7 +53,7 @@ Um serviço interno da equipe pode ser destinado a uma única rede. Verifique o 
 ::option[Fazer uma requisição autorizada a partir da rede da equipe.]{#linux-listening-services-verify-from-client-c .correct explanation="Isso testa o caminho previsto."}
 :::
 
-Para verificar quais serviços estão em escuta em um host Linux, comece pela lição Audit Listening Services em [Segurança Linux para DevSecOps](https://labex.io/courses/linux-security-for-devsecops).
+Para verificar quais serviços estão em escuta em um host Linux, comece pela lição Audit Listening Services em [Segurança Linux para DevSecOps](https://labex.io/pt/courses/linux-security-for-devsecops).
 
 ## Resumo
 

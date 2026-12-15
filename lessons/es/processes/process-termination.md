@@ -71,7 +71,7 @@ El proceso adoptante pasa a ser responsable de recoger el estado de terminación
 ::option[Pierde permanentemente su PID y continúa de forma anónima.]{#process-termination-orphan-no-pid explanation="Un huérfano activo conserva su identidad de proceso mientras cambia su relación con el padre."}
 :::
 
-Usa el laboratorio [Gestionar y supervisar procesos de Linux](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) para observar códigos de salida y estados de procesos sin alterar una carga de producción.
+Usa el laboratorio [Gestionar y supervisar procesos de Linux](https://labex.io/es/labs/comptia-manage-and-monitor-linux-processes-590864) para observar códigos de salida y estados de procesos sin alterar una carga de producción.
 
 ## Resumen
 

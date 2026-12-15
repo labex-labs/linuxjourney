@@ -71,7 +71,7 @@ Der adoptierende Prozess wird für das Abholen des Beendigungsstatus verantwortl
 ::option[Er verliert dauerhaft seine PID und läuft anonym weiter.]{#process-termination-orphan-no-pid explanation="Ein lebender verwaister Prozess behält seine Prozessidentität, während sich seine Elternbeziehung ändert."}
 :::
 
-Nutze das Lab [Linux-Prozesse verwalten und überwachen](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864), um Beendigungscodes und Prozesszustände zu beobachten, ohne eine Produktivarbeitslast zu beeinträchtigen.
+Nutze das Lab [Linux-Prozesse verwalten und überwachen](https://labex.io/de/labs/comptia-manage-and-monitor-linux-processes-590864), um Beendigungscodes und Prozesszustände zu beobachten, ohne eine Produktivarbeitslast zu beeinträchtigen.
 
 ## Zusammenfassung
 

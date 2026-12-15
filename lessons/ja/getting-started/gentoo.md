@@ -68,7 +68,7 @@ Gentoo は性能や効率と結び付けられますが、より大きな利点�
 
 ## Gentoo を使うべき人
 
-詳細な設定を楽しみ、導入と保守に時間をかけられる上級者や意欲的な学習者に適します。穏やかな出発点には [Ubuntu](https://labex.io/lesson/ubuntu) や [Linux Mint](https://labex.io/lesson/linux-mint)、コンパイルを減らしつつ手を動かす体験には [Arch Linux](https://labex.io/lesson/arch-linux) が近い選択です。
+詳細な設定を楽しみ、導入と保守に時間をかけられる上級者や意欲的な学習者に適します。穏やかな出発点には [Ubuntu](https://labex.io/ja/lesson/ubuntu) や [Linux Mint](https://labex.io/ja/lesson/linux-mint)、コンパイルを減らしつつ手を動かす体験には [Arch Linux](https://labex.io/ja/lesson/arch-linux) が近い選択です。
 
 ## 関連資料
 
@@ -77,9 +77,9 @@ Gentoo は性能や効率と結び付けられますが、より大きな利点�
 - [Portage](https://wiki.gentoo.org/wiki/Portage)
 - [USE フラグ](https://wiki.gentoo.org/wiki/USE_flag)
 
-1. **[Linux コマンドのオンライン練習](https://labex.io/courses/linux-basic-commands-practice-online)** - 手を動かす Linux 作業に必要なコマンドライン習慣を伸ばします。
-2. **[シェルスクリプトの基礎](https://labex.io/courses/shell-scripting-fundamentals)** - シェル自動化を通じて環境をより制御します。
-3. **[ジュニアシステム管理者になる](https://labex.io/courses/become-a-junior-system-administrator)** - Linux 管理の幅広い基礎を築きます。
+1. **[Linux コマンドのオンライン練習](https://labex.io/ja/courses/linux-basic-commands-practice-online)** - 手を動かす Linux 作業に必要なコマンドライン習慣を伸ばします。
+2. **[シェルスクリプトの基礎](https://labex.io/ja/courses/shell-scripting-fundamentals)** - シェル自動化を通じて環境をより制御します。
+3. **[ジュニアシステム管理者になる](https://labex.io/ja/courses/become-a-junior-system-administrator)** - Linux 管理の幅広い基礎を築きます。
 
 ## まとめ
 

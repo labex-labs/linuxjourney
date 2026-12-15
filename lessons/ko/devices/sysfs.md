@@ -85,7 +85,7 @@ $ cat /sys/class/block/sda/size
 ::option[쓰기가 실시간 커널 또는 드라이버 제어를 호출할 수 있기 때문입니다.]{#sysfs-live-control .correct explanation="쓰기 가능한 속성은 활성 인터페이스이며 장치 동작을 즉시 바꿀 수 있습니다."}
 :::
 
-[리눅스 하드웨어 장치 살펴보기](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861)에서 sysfs를 읽기 전용으로 탐색하고 장치 노드와 연결해 보십시오.
+[리눅스 하드웨어 장치 살펴보기](https://labex.io/ko/labs/comptia-explore-hardware-devices-in-linux-590861)에서 sysfs를 읽기 전용으로 탐색하고 장치 노드와 연결해 보십시오.
 
 ## 요약
 

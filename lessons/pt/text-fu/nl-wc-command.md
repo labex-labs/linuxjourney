@@ -126,9 +126,9 @@ Outras opções controlam a formatação. Por exemplo, `-w 3` define a largura d
 
 Para praticar a contagem e a numeração de textos, experimente estes laboratórios:
 
-1. **[Comando wc do Linux: Contagem de Texto](https://labex.io/labs/linux-linux-wc-command-text-counting-219200)** — Pratique a contagem de palavras, linhas e caracteres em arquivos de texto com `wc`.
-2. **[Comando nl do Linux: Numeração de Linhas](https://labex.io/labs/linux-linux-nl-command-line-numbering-210988)** — Aprenda a numerar as linhas dos arquivos com `nl`.
-3. **[Contagem e Ordenação de Palavras](https://labex.io/labs/linux-word-count-and-sorting-388125)** — Aplique `wc` para contar linhas, palavras e caracteres e combine-o com ordenação em análises práticas.
+1. **[Comando wc do Linux: Contagem de Texto](https://labex.io/pt/labs/linux-linux-wc-command-text-counting-219200)** — Pratique a contagem de palavras, linhas e caracteres em arquivos de texto com `wc`.
+2. **[Comando nl do Linux: Numeração de Linhas](https://labex.io/pt/labs/linux-linux-nl-command-line-numbering-210988)** — Aprenda a numerar as linhas dos arquivos com `nl`.
+3. **[Contagem e Ordenação de Palavras](https://labex.io/pt/labs/linux-word-count-and-sorting-388125)** — Aplique `wc` para contar linhas, palavras e caracteres e combine-o com ordenação em análises práticas.
 
 ## Resumo
 

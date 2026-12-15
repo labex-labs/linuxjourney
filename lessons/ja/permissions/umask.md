@@ -84,7 +84,7 @@ umask は要求されたビットを削除するだけです。アプリケー�
 ::option[所有者がマスクされた権限を直ちに失う。]{#umask-existing-owner-loss explanation="プロセスの umask 変更は、既存ファイルのメタデータを操作するものではありません。"}
 :::
 
-隔離された環境で異なるマスクの下にファイルとディレクトリを作成し、`ls -ld` でモードを比較してください。[Linux のユーザー、グループ、ファイルパーミッション](https://labex.io/labs/linux-linux-user-group-and-file-permissions-18002)ラボが適した練習環境を提供します。
+隔離された環境で異なるマスクの下にファイルとディレクトリを作成し、`ls -ld` でモードを比較してください。[Linux のユーザー、グループ、ファイルパーミッション](https://labex.io/ja/labs/linux-linux-user-group-and-file-permissions-18002)ラボが適した練習環境を提供します。
 
 ## まとめ
 

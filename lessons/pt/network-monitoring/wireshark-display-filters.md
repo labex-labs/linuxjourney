@@ -59,7 +59,7 @@ Um resultado vazio indica que o filtro não encontrou pacotes correspondentes no
 ::option[O filtro não exibiu pacotes DNS nessa captura.]{#wireshark-display-filters-empty-capture-view-c .correct explanation="A afirmação se limita às evidências examinadas."}
 :::
 
-Para examinar outra captura em um laboratório no navegador, experimente o exercício sobre filtros de exibição em [Wireshark para iniciantes](https://labex.io/courses/quick-start-with-wireshark).
+Para examinar outra captura em um laboratório no navegador, experimente o exercício sobre filtros de exibição em [Wireshark para iniciantes](https://labex.io/pt/courses/quick-start-with-wireshark).
 
 ## Resumo
 

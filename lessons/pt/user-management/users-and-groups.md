@@ -99,9 +99,9 @@ Use um comando administrativo permitido somente quando a tarefa exigir e você c
 
 Para praticar a administração de contas e grupos em um ambiente controlado, experimente estes laboratórios:
 
-1. **[Gerenciamento de Contas Linux com useradd, usermod e userdel](https://labex.io/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** — Pratique todo o ciclo de administração de usuários, da criação e proteção à modificação e remoção.
-2. **[Gerenciamento de Grupos Linux com groupadd, usermod e groupdel](https://labex.io/labs/comptia-manage-linux-groups-with-groupadd-usermod-and-groupdel-590836)** — Obtenha experiência prática com os principais utilitários de linha de comando para administrar grupos, inclusive a criação de grupos, a modificação das associações de usuários e a remoção de grupos.
-3. **[Configuração de Contas e Privilégios sudo no Linux](https://labex.io/labs/comptia-configure-user-accounts-and-sudo-privileges-in-linux-590856)** — Aprenda técnicas essenciais para gerenciar contas de usuários e privilégios `sudo`, inclusive a concessão de permissões administrativas, a fim de melhorar a segurança de um sistema Linux.
+1. **[Gerenciamento de Contas Linux com useradd, usermod e userdel](https://labex.io/pt/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** — Pratique todo o ciclo de administração de usuários, da criação e proteção à modificação e remoção.
+2. **[Gerenciamento de Grupos Linux com groupadd, usermod e groupdel](https://labex.io/pt/labs/comptia-manage-linux-groups-with-groupadd-usermod-and-groupdel-590836)** — Obtenha experiência prática com os principais utilitários de linha de comando para administrar grupos, inclusive a criação de grupos, a modificação das associações de usuários e a remoção de grupos.
+3. **[Configuração de Contas e Privilégios sudo no Linux](https://labex.io/pt/labs/comptia-configure-user-accounts-and-sudo-privileges-in-linux-590856)** — Aprenda técnicas essenciais para gerenciar contas de usuários e privilégios `sudo`, inclusive a concessão de permissões administrativas, a fim de melhorar a segurança de um sistema Linux.
 
 ## Resumo
 

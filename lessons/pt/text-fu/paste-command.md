@@ -122,7 +122,7 @@ bob:viewer
 
 Para praticar a mesclagem de dados orientados por linhas, experimente este laboratório:
 
-1. **[Processamento Simples de Texto](https://labex.io/labs/linux-simple-text-processing-18004)** — Aprenda a usar comandos como `tr`, `col`, `join` e `paste` para manipular e analisar dados textuais com eficiência.
+1. **[Processamento Simples de Texto](https://labex.io/pt/labs/linux-simple-text-processing-18004)** — Aprenda a usar comandos como `tr`, `col`, `join` e `paste` para manipular e analisar dados textuais com eficiência.
 
 ## Resumo
 

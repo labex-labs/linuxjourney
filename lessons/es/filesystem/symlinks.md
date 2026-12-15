@@ -117,7 +117,7 @@ Los permisos mostrados como `lrwxrwxrwx` no son una concesión general de acceso
 ::option[Todos los enlaces duros del sistema de archivos.]{#symlinks-readlink-all-hard explanation="Descubrir enlaces duros exige búsquedas que conozcan los inodos y no guarda relación con el texto de destino del enlace simbólico."}
 :::
 
-Utiliza [Gestionar archivos y directorios en Linux](https://labex.io/labs/comptia-manage-files-and-directories-in-linux-590835) para practicar con enlaces en archivos desechables y comparar números de inodo.
+Utiliza [Gestionar archivos y directorios en Linux](https://labex.io/es/labs/comptia-manage-files-and-directories-in-linux-590835) para practicar con enlaces en archivos desechables y comparar números de inodo.
 
 ## Resumen
 

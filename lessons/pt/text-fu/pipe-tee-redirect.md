@@ -111,9 +111,9 @@ O arquivo contém os dados anteriores ao filtro de `grep`. Se quiser salvar apen
 
 Para praticar pipelines e cópias de fluxos, experimente estes laboratórios:
 
-1. **[Redirecionamento de Entrada e Saída no Linux](https://labex.io/labs/comptia-redirecting-input-and-output-in-linux-590840)** — Pratique o controle do fluxo de dados dos comandos manipulando a saída padrão (stdout), o erro padrão (stderr) e a entrada padrão (stdin) com operadores como `>`, `>>`, `2>` e o comando `tee`.
-2. **[Controle de Sequência e Pipeline](https://labex.io/labs/linux-sequence-control-and-pipeline-17994)** — Aprenda a controlar sequências de comandos, usar pipelines e aproveitar ferramentas de texto como `cut`, `grep`, `wc`, `sort` e `uniq`.
-3. **[Redirecionamento de Fluxos de Dados](https://labex.io/labs/linux-data-stream-redirection-17995)** — Aprenda a arte do redirecionamento de fluxos no Linux, incluindo a manipulação dos fluxos de entrada, saída e erro padrão, a combinação de saídas e o uso de `/dev/null`.
+1. **[Redirecionamento de Entrada e Saída no Linux](https://labex.io/pt/labs/comptia-redirecting-input-and-output-in-linux-590840)** — Pratique o controle do fluxo de dados dos comandos manipulando a saída padrão (stdout), o erro padrão (stderr) e a entrada padrão (stdin) com operadores como `>`, `>>`, `2>` e o comando `tee`.
+2. **[Controle de Sequência e Pipeline](https://labex.io/pt/labs/linux-sequence-control-and-pipeline-17994)** — Aprenda a controlar sequências de comandos, usar pipelines e aproveitar ferramentas de texto como `cut`, `grep`, `wc`, `sort` e `uniq`.
+3. **[Redirecionamento de Fluxos de Dados](https://labex.io/pt/labs/linux-data-stream-redirection-17995)** — Aprenda a arte do redirecionamento de fluxos no Linux, incluindo a manipulação dos fluxos de entrada, saída e erro padrão, a combinação de saídas e o uso de `/dev/null`.
 
 ## Resumo
 

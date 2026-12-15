@@ -115,7 +115,7 @@ Erzwinge niemals das Entladen eines Moduls auf einem System, das du erhalten mus
 ::option[`modprobe -r MODULE_NAME`]{#kernel-modules-modprobe-remove .correct explanation="Der Entfernungsmodus berücksichtigt die indizierten Abhängigkeitsbeziehungen rund um das angeforderte Modul."}
 :::
 
-Nutze [Kernelmodule unter Linux verwalten](https://labex.io/labs/comptia-manage-kernel-modules-in-linux-590865), um mit Modulen zu üben, die das Lab als sicher vorgesehen hat.
+Nutze [Kernelmodule unter Linux verwalten](https://labex.io/de/labs/comptia-manage-kernel-modules-in-linux-590865), um mit Modulen zu üben, die das Lab als sicher vorgesehen hat.
 
 ## Zusammenfassung
 

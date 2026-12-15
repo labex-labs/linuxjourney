@@ -94,7 +94,7 @@ $ systemctl --failed
 ::option[保留一个可由引导加载程序选择的已知可用备用内核。]{#kernel-installation-known-good-fallback .correct explanation="当新内核无法兼容硬件或工作负载时，备用内核能提供恢复通道。"}
 :::
 
-[自定义 GRUB2 启动菜单](https://labex.io/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859)实验提供了一个可安全恢复的环境，帮助你理解多个启动项。
+[自定义 GRUB2 启动菜单](https://labex.io/zh/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859)实验提供了一个可安全恢复的环境，帮助你理解多个启动项。
 
 ## 总结
 

@@ -80,7 +80,7 @@ Faça backup das regras locais, valide a sintaxe, observe um único dispositivo 
 ::option[Todos os nós de dispositivos existentes, independentemente de eventos ou correspondências.]{#udev-all-existing explanation="Uma recarga por si só não garante a reavaliação imediata de todos os dispositivos atuais."}
 :::
 
-Use o laboratório [Exploração de Dispositivos de Hardware no Linux](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861) para relacionar propriedades de `udevadm`, caminhos do sysfs e links de `/dev` em um ambiente controlado.
+Use o laboratório [Exploração de Dispositivos de Hardware no Linux](https://labex.io/pt/labs/comptia-explore-hardware-devices-in-linux-590861) para relacionar propriedades de `udevadm`, caminhos do sysfs e links de `/dev` em um ambiente controlado.
 
 ## Resumo
 

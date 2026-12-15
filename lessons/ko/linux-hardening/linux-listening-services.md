@@ -53,7 +53,7 @@ IPv4 로컬 주소 `0.0.0.0:8091`은 서비스가 호스트의 모든 IPv4 인�
 ::option[직원 네트워크에서 승인된 요청을 보냅니다.]{#linux-listening-services-verify-from-client-c .correct explanation="실제로 사용하려는 경로를 검사할 수 있습니다."}
 :::
 
-Linux 호스트에서 연결을 기다리는 서비스를 확인하는 실습은 [DevSecOps를 위한 Linux 보안](https://labex.io/courses/linux-security-for-devsecops)의 수신 서비스 감사부터 시작하세요.
+Linux 호스트에서 연결을 기다리는 서비스를 확인하는 실습은 [DevSecOps를 위한 Linux 보안](https://labex.io/ko/courses/linux-security-for-devsecops)의 수신 서비스 감사부터 시작하세요.
 
 ## 요약
 

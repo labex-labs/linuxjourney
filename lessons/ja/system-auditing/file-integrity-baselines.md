@@ -56,7 +56,7 @@ File                      Property  Previous  Current
 ::option[理由が分からない site.conf の変更を調査します。]{#file-integrity-baselines-update-timing-c .correct explanation="現状を確認したうえで、新しいベースラインを作ります。"}
 :::
 
-練習環境で整合性の基準を作って比較するには、[ファイル整合性監視](https://labex.io/tutorials/linux-file-integrity-monitoring-fim-656122)を試してください。
+練習環境で整合性の基準を作って比較するには、[ファイル整合性監視](https://labex.io/ja/tutorials/linux-file-integrity-monitoring-fim-656122)を試してください。
 
 ## まとめ
 

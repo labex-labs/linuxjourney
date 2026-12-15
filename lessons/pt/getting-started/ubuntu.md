@@ -40,7 +40,7 @@ Outra razão pela qual o Ubuntu é tão visível é que funciona em muitos ambie
 
 O Ubuntu é uma distribuição baseada no Debian, o que significa que herda grande parte do seu modelo de gestão de pacotes e abordagem de empacotamento de software do Debian. Se aprender como o `apt` funciona no Ubuntu, esse conhecimento também o ajudará a compreender outros sistemas baseados em Debian.
 
-Ao mesmo tempo, o Ubuntu não é apenas "Debian com um desktop". Tem o seu próprio cronograma de lançamentos, padrões, modelo de suporte e ecossistema. Se deseja compará-lo com outras opções, consulte [Escolher uma Distribuição Linux](https://labex.io/lesson/choosing-a-linux-distribution) ou saiba mais sobre o [Debian](https://labex.io/lesson/debian).
+Ao mesmo tempo, o Ubuntu não é apenas "Debian com um desktop". Tem o seu próprio cronograma de lançamentos, padrões, modelo de suporte e ecossistema. Se deseja compará-lo com outras opções, consulte [Escolher uma Distribuição Linux](https://labex.io/pt/lesson/choosing-a-linux-distribution) ou saiba mais sobre o [Debian](https://labex.io/pt/lesson/debian).
 
 ## Lançamentos do Ubuntu
 
@@ -89,9 +89,9 @@ Para utilizadores que desejam uma distribuição Linux amigável para iniciantes
 
 Para continuar a aprender após esta introdução ao Ubuntu, recomendamos estes cursos LabEx:
 
-1. **[Início Rápido com Linux](https://labex.io/courses/quick-start-with-linux)** - Construa uma base prática em fundamentos de Linux e habilidades de linha de comando.
-2. **[Linux para Iniciantes](https://labex.io/courses/linux-for-noobs)** - Siga um caminho amigável para iniciantes para compreender o básico do Linux passo a passo.
-3. **[Torne-se um Administrador de Sistemas Júnior](https://labex.io/courses/become-a-junior-system-administrator)** - Continue com habilidades práticas de administração Linux quando estiver confortável com o básico.
+1. **[Início Rápido com Linux](https://labex.io/pt/courses/quick-start-with-linux)** - Construa uma base prática em fundamentos de Linux e habilidades de linha de comando.
+2. **[Linux para Iniciantes](https://labex.io/pt/courses/linux-for-noobs)** - Siga um caminho amigável para iniciantes para compreender o básico do Linux passo a passo.
+3. **[Torne-se um Administrador de Sistemas Júnior](https://labex.io/pt/courses/become-a-junior-system-administrator)** - Continue com habilidades práticas de administração Linux quando estiver confortável com o básico.
 
 ## Resumo
 

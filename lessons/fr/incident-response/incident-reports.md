@@ -66,7 +66,7 @@ Un rapport peut avoir à consigner un contrôle de rétablissement et un impact 
 ::option[Le contrôle de la page d’accueil a réussi après le retour à la version précédente et le nombre total de requêtes touchées reste inconnu.]{#incident-reports-final-application-a .correct explanation="Le rapport distingue le résultat vérifié du décompte que les données actuelles ne fournissent pas."}
 :::
 
-Pour un exercice plus long après vous être entraîné à examiner les paquets et les traces d’hôte, consultez [Révision des bases du SOC](https://labex.io/courses/project-soc-foundations-review).
+Pour un exercice plus long après vous être entraîné à examiner les paquets et les traces d’hôte, consultez [Révision des bases du SOC](https://labex.io/fr/courses/project-soc-foundations-review).
 
 ## Résumé
 

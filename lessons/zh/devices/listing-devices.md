@@ -96,7 +96,7 @@ $ lsblk -o NAME,TYPE,SIZE,MODEL,SERIAL,TRAN,FSTYPE,MOUNTPOINTS
 ::option[能；`lspci` 会自动安装合适的驱动程序。]{#listing-devices-installs-driver explanation="该命令是清单工具，不会安装驱动程序软件包。"}
 :::
 
-可通过[在 Linux 中探索硬件设备](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861)，在同一台受控主机上比较这些子系统视图。
+可通过[在 Linux 中探索硬件设备](https://labex.io/zh/labs/comptia-explore-hardware-devices-in-linux-590861)，在同一台受控主机上比较这些子系统视图。
 
 ## 总结
 

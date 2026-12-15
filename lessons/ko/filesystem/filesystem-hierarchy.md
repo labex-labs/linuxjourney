@@ -96,7 +96,7 @@ $ ls -ld /*
 ::option[`/opt`]{#filesystem-hierarchy-opt explanation="`/opt`에는 선택적인 추가 애플리케이션 트리가 있습니다."}
 :::
 
-[리눅스 파일 시스템 탐색하기](https://labex.io/labs/comptia-navigate-the-filesystem-in-linux-590971)에서 이러한 경로를 검사하고, [리눅스에서 파일과 명령 찾기](https://labex.io/labs/comptia-find-files-and-commands-in-linux-590834)에서 추측한 위치에 의존하지 않는 방법을 연습해 보십시오.
+[리눅스 파일 시스템 탐색하기](https://labex.io/ko/labs/comptia-navigate-the-filesystem-in-linux-590971)에서 이러한 경로를 검사하고, [리눅스에서 파일과 명령 찾기](https://labex.io/ko/labs/comptia-find-files-and-commands-in-linux-590834)에서 추측한 위치에 의존하지 않는 방법을 연습해 보십시오.
 
 ## 요약
 

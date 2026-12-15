@@ -105,7 +105,7 @@ Rekursive Änderungen erfordern besondere Vorsicht. Zeige den Zielbaum vorab an,
 ::option[Es ändert ausschließlich den Gruppeneigentümer der Datei.]{#modifying-permissions-777-group explanation="`chmod` ändert Modusbits; Gruppeneigentum wird mit einem Werkzeug wie `chgrp` oder `chown` geändert."}
 :::
 
-Nutze für praktische Übungen in einer isolierten Umgebung das Lab [Linux-Benutzer, -Gruppen und Dateiberechtigungen](https://labex.io/labs/linux-linux-user-group-and-file-permissions-18002) und prüfe jeden Modus vor und nach seiner Änderung.
+Nutze für praktische Übungen in einer isolierten Umgebung das Lab [Linux-Benutzer, -Gruppen und Dateiberechtigungen](https://labex.io/de/labs/linux-linux-user-group-and-file-permissions-18002) und prüfe jeden Modus vor und nach seiner Änderung.
 
 ## Zusammenfassung
 

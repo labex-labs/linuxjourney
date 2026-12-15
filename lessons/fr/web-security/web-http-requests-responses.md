@@ -68,7 +68,7 @@ Une réponse `404` indique que le serveur n’a pas trouvé la ressource demand�
 ::option[Il faut demander /welcome pour connaître son résultat.]{#web-http-requests-responses-health-scope-c .correct explanation="Les deux chemins peuvent se comporter différemment."}
 :::
 
-Pour vous entraîner à vérifier les en-têtes de réponse et la connexion, essayez [Tester la connexion à un serveur avec curl sous Linux](https://labex.io/tutorials/linux-how-to-test-server-connectivity-with-curl-in-linux-415082).
+Pour vous entraîner à vérifier les en-têtes de réponse et la connexion, essayez [Tester la connexion à un serveur avec curl sous Linux](https://labex.io/fr/tutorials/linux-how-to-test-server-connectivity-with-curl-in-linux-415082).
 
 ## Résumé
 

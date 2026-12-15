@@ -115,7 +115,7 @@ Nunca force a remoção em um sistema que precisa preservar. Falhas ou atividade
 ::option[`modprobe -r MODULE_NAME`]{#kernel-modules-modprobe-remove .correct explanation="O modo de remoção considera as dependências indexadas em torno do módulo solicitado."}
 :::
 
-Use [Gerenciar Módulos do Kernel no Linux](https://labex.io/labs/comptia-manage-kernel-modules-in-linux-590865) para praticar com módulos definidos como seguros pelo laboratório.
+Use [Gerenciar Módulos do Kernel no Linux](https://labex.io/pt/labs/comptia-manage-kernel-modules-in-linux-590865) para praticar com módulos definidos como seguros pelo laboratório.
 
 ## Resumo
 

@@ -27,7 +27,7 @@ Arch Linux は、利用者による制御と手を動かす作業で知られる
 
 高い制御性を提供し、何が導入され、どう設定され、各部分がどう組み合わさるかを理解するよう促します。最も簡単だからではなく、学べるから選ぶ人が多くいます。
 
-好奇心のある中級・上級者によく勧められますが、[Linux ディストリビューションの選び方](https://labex.io/lesson/choosing-a-linux-distribution) で初心者へ最初に提案されることは通常ありません。
+好奇心のある中級・上級者によく勧められますが、[Linux ディストリビューションの選び方](https://labex.io/ja/lesson/choosing-a-linux-distribution) で初心者へ最初に提案されることは通常ありません。
 
 :::single-choice{#match-arch-user} Arch Linux に最もよく合う利用者はどれですか？
 
@@ -40,7 +40,7 @@ Arch Linux は、利用者による制御と手を動かす作業で知られる
 
 パッケージを継続的に更新するため、各メジャーリリースで再インストールせず最新ソフトウェアを利用できます。一方、保守的なポイントリリースより更新へ注意が必要です。
 
-常に新しいシステムを望む人には魅力的ですが、最大限の予測可能性を求める人には [Debian](https://labex.io/lesson/debian) の方が快適かもしれません。
+常に新しいシステムを望む人には魅力的ですが、最大限の予測可能性を求める人には [Debian](https://labex.io/ja/lesson/debian) の方が快適かもしれません。
 
 ## Pacman とパッケージ管理
 
@@ -77,9 +77,9 @@ Pacman は Arch のパッケージマネージャーで、ソフトウェアを�
 - [Pacman](https://wiki.archlinux.org/title/Pacman)
 - [Arch Linux インストールガイド](https://wiki.archlinux.org/title/Installation_guide)
 
-1. **[Linux コマンドのオンライン練習](https://labex.io/courses/linux-basic-commands-practice-online)** - 実践的な Linux 環境に必要なコマンドライン習慣を伸ばします。
-2. **[初心者のためのシェル](https://labex.io/courses/shell-for-beginners)** - シェルと端末作業への慣れを深めます。
-3. **[シェルスクリプトの基礎](https://labex.io/courses/shell-scripting-fundamentals)** - Linux 環境をさらに制御するために学びます。
+1. **[Linux コマンドのオンライン練習](https://labex.io/ja/courses/linux-basic-commands-practice-online)** - 実践的な Linux 環境に必要なコマンドライン習慣を伸ばします。
+2. **[初心者のためのシェル](https://labex.io/ja/courses/shell-for-beginners)** - シェルと端末作業への慣れを深めます。
+3. **[シェルスクリプトの基礎](https://labex.io/ja/courses/shell-scripting-fundamentals)** - Linux 環境をさらに制御するために学びます。
 
 ## まとめ
 

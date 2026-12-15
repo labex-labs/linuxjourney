@@ -88,7 +88,7 @@ Nimm eine begrenzte Änderung an der Konfigurationsquelle vor, führe den von de
 ::option[Eine spätere Neuerzeugung kann die manuelle Änderung überschreiben.]{#bootloader-regeneration-overwrites .correct explanation="Dauerhafte Einstellungen gehören im Allgemeinen in die Konfigurationsquellen und den Erzeugungsablauf der Distribution."}
 :::
 
-Verwende das Lab [GRUB2-Bootmenü anpassen](https://labex.io/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859) nur in seiner wiederherstellbaren Lab-Umgebung.
+Verwende das Lab [GRUB2-Bootmenü anpassen](https://labex.io/de/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859) nur in seiner wiederherstellbaren Lab-Umgebung.
 
 ## Zusammenfassung
 

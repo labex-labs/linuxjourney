@@ -96,7 +96,7 @@ Son convenciones, no concesiones de permisos. Montar otro sistema de archivos so
 ::option[`/opt`]{#filesystem-hierarchy-opt explanation="`/opt` contiene árboles de aplicaciones adicionales opcionales."}
 :::
 
-Utiliza [Navegar por el sistema de archivos en Linux](https://labex.io/labs/comptia-navigate-the-filesystem-in-linux-590971) para examinar estas rutas y [Encontrar archivos y órdenes en Linux](https://labex.io/labs/comptia-find-files-and-commands-in-linux-590834) para no depender de ubicaciones adivinadas.
+Utiliza [Navegar por el sistema de archivos en Linux](https://labex.io/es/labs/comptia-navigate-the-filesystem-in-linux-590971) para examinar estas rutas y [Encontrar archivos y órdenes en Linux](https://labex.io/es/labs/comptia-find-files-and-commands-in-linux-590834) para no depender de ubicaciones adivinadas.
 
 ## Resumen
 

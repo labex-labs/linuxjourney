@@ -113,7 +113,7 @@ Verwende `dnf` in der aktuellen Fedora- und RHEL-Dokumentation. Ein Befehl `yum`
 ::option[Für einen Komprimierer ausschließlich für Paketquellenmetadaten.]{#package-management-systems-yum-compressor explanation="YUM und DNF sind Paketverwaltungsschnittstellen und keine eigenständigen Komprimierungsformate."}
 :::
 
-Übe APT in [Pakete installieren und entfernen](https://labex.io/labs/linux-installing-and-removing-packages-385380) und Konzepte der DNF-/YUM-Familie in [Pakete mit YUM abfragen und aktualisieren](https://labex.io/labs/rhel-query-and-update-packages-with-yum-in-linux-590869).
+Übe APT in [Pakete installieren und entfernen](https://labex.io/de/labs/linux-installing-and-removing-packages-385380) und Konzepte der DNF-/YUM-Familie in [Pakete mit YUM abfragen und aktualisieren](https://labex.io/de/labs/rhel-query-and-update-packages-with-yum-in-linux-590869).
 
 ## Zusammenfassung
 

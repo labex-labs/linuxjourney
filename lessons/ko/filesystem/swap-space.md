@@ -100,7 +100,7 @@ $ sudo swapoff /dev/VERIFIED-SWAP-TARGET
 ::option[비활성 스왑 영역을 `/swap`에 계속 마운트해야 하기 때문입니다.]{#swap-space-mounted-path explanation="스왑 영역은 디렉터리에 마운트하는 파일 시스템이 아닙니다."}
 :::
 
-제어된 환경에서 [리눅스 스왑 파일 생성 및 활성화하기](https://labex.io/labs/comptia-create-and-activate-a-swap-file-in-linux-590858)를 사용해 파일 권한, 활성화 및 영구 적용을 연습해 보십시오.
+제어된 환경에서 [리눅스 스왑 파일 생성 및 활성화하기](https://labex.io/ko/labs/comptia-create-and-activate-a-swap-file-in-linux-590858)를 사용해 파일 권한, 활성화 및 영구 적용을 연습해 보십시오.
 
 ## 요약
 

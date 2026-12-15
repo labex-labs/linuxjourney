@@ -76,7 +76,7 @@ PID `3245` へ nice 値 `10` を要求します。PID は再利用されるた�
 ::option[`renice`]{#process-niceness-tool-renice .correct explanation="オプションに従い、既存の PID、プロセスグループ、ユーザーを対象にします。"}
 :::
 
-[Linux プロセスの管理と監視](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) では nice 値の表示と変更を練習できます。アイドルなシステムで差を期待せず、競合する CPU バウンドタスクを比較してください。
+[Linux プロセスの管理と監視](https://labex.io/ja/labs/comptia-manage-and-monitor-linux-processes-590864) では nice 値の表示と変更を練習できます。アイドルなシステムで差を期待せず、競合する CPU バウンドタスクを比較してください。
 
 ## まとめ
 

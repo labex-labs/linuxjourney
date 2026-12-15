@@ -110,7 +110,7 @@ Las implementaciones de tar pueden trabajar con compresores como bzip2 y xz, que
 ::option[Sí; tar cifra cada miembro antes de que gzip lo reciba.]{#tar-gzip-tar-encrypt explanation="Tar archiva miembros, pero no cifra automáticamente su contenido."}
 :::
 
-Practica con archivos desechables en [Empaquetado y compresión de archivos](https://labex.io/labs/linux-file-packaging-and-compression-385413) y después aplica la inspección y la preparación en [Crear y restaurar una copia de seguridad con tar](https://labex.io/labs/comptia-create-and-restore-a-backup-with-tar-in-linux-590843).
+Practica con archivos desechables en [Empaquetado y compresión de archivos](https://labex.io/es/labs/linux-file-packaging-and-compression-385413) y después aplica la inspección y la preparación en [Crear y restaurar una copia de seguridad con tar](https://labex.io/es/labs/comptia-create-and-restore-a-backup-with-tar-in-linux-590843).
 
 ## Resumen
 

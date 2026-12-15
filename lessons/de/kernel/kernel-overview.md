@@ -73,7 +73,7 @@ Frage bei der Fehlersuche, welcher Schicht das Verhalten gehört: Anwendung, Bib
 ::option[Ein Paketarchiv, das einen Gerätetreiber enthält.]{#kernel-overview-package-archive explanation="Pakete können Software ausliefern, doch ein Systemaufruf ist eine Ausführungsschnittstelle zur Laufzeit."}
 :::
 
-Nutze [Kernelmodule unter Linux verwalten](https://labex.io/labs/comptia-manage-kernel-modules-in-linux-590865), um einen modularen Teil des Kernels in einer kontrollierten Umgebung zu beobachten.
+Nutze [Kernelmodule unter Linux verwalten](https://labex.io/de/labs/comptia-manage-kernel-modules-in-linux-590865), um einen modularen Teil des Kernels in einer kontrollierten Umgebung zu beobachten.
 
 ## Zusammenfassung
 

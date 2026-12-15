@@ -59,7 +59,7 @@ $ tshark -r sample.pcap -Y 'ip.addr == 192.0.2.10'
 ::option[Фильтр не показал пакетов DNS в этом дампе.]{#wireshark-display-filters-empty-capture-view-c .correct explanation="Такой вывод ограничен данными, которые вы проверили."}
 :::
 
-Чтобы изучить другой дамп в браузерной лаборатории, выполните упражнение на фильтры отображения в курсе [Wireshark для начинающих](https://labex.io/courses/quick-start-with-wireshark).
+Чтобы изучить другой дамп в браузерной лаборатории, выполните упражнение на фильтры отображения в курсе [Wireshark для начинающих](https://labex.io/ru/courses/quick-start-with-wireshark).
 
 ## Итоги
 

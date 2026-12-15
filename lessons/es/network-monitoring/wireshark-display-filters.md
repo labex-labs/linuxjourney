@@ -59,7 +59,7 @@ Si el resultado está vacío, el filtro no encontró paquetes coincidentes en el
 ::option[Este filtro no mostró paquetes DNS en esta captura.]{#wireshark-display-filters-empty-capture-view-c .correct explanation="La afirmación se limita a las pruebas que examinaste."}
 :::
 
-Para examinar otra captura en un laboratorio desde el navegador, prueba el ejercicio de filtros de visualización de [Wireshark para principiantes](https://labex.io/courses/quick-start-with-wireshark).
+Para examinar otra captura en un laboratorio desde el navegador, prueba el ejercicio de filtros de visualización de [Wireshark para principiantes](https://labex.io/es/courses/quick-start-with-wireshark).
 
 ## Resumen
 

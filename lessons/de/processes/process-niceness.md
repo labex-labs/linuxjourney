@@ -80,7 +80,7 @@ Dies fordert den Nice-Wert `10` für PID `3245` an. Prüfe zuerst das Ziel, da P
 ::option[`renice`]{#process-niceness-tool-renice .correct explanation="`renice` richtet sich abhängig von seinen Optionen an eine bestehende PID, Prozessgruppe oder einen Benutzer."}
 :::
 
-Das Lab [Linux-Prozesse verwalten und überwachen](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) bietet eine kontrollierte Umgebung zum Anzeigen und Ändern von Nice-Werten. Vergleiche konkurrierende CPU-intensive Aufgaben, statt auf einem untätigen System einen sichtbaren Unterschied zu erwarten.
+Das Lab [Linux-Prozesse verwalten und überwachen](https://labex.io/de/labs/comptia-manage-and-monitor-linux-processes-590864) bietet eine kontrollierte Umgebung zum Anzeigen und Ändern von Nice-Werten. Vergleiche konkurrierende CPU-intensive Aufgaben, statt auf einem untätigen System einen sichtbaren Unterschied zu erwarten.
 
 ## Zusammenfassung
 

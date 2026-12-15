@@ -68,7 +68,7 @@ $ curl -i http://127.0.0.1:8094/health.txt
 ::option[결과를 알려면 /welcome에 요청을 보내야 합니다.]{#web-http-requests-responses-health-scope-c .correct explanation="두 경로에서 서로 다르게 동작할 수 있습니다."}
 :::
 
-응답 헤더와 연결 상태를 확인하는 연습은 [Linux에서 curl로 서버 연결 확인하기](https://labex.io/tutorials/linux-how-to-test-server-connectivity-with-curl-in-linux-415082)를 참고하세요.
+응답 헤더와 연결 상태를 확인하는 연습은 [Linux에서 curl로 서버 연결 확인하기](https://labex.io/ko/tutorials/linux-how-to-test-server-connectivity-with-curl-in-linux-415082)를 참고하세요.
 
 ## 요약
 

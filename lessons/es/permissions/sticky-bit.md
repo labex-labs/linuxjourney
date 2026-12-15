@@ -79,7 +79,7 @@ Sticky no concede acceso de escritura ni búsqueda; solo restringe la eliminaci�
 ::option[No; los permisos normales de escritura y búsqueda siguen controlando el acceso.]{#sticky-bit-no-write-grant .correct explanation="Sticky restringe ciertas operaciones de eliminación y cambio de nombre, pero no añade permisos normales que falten."}
 :::
 
-Para practicar, crea un directorio compartido desechable, establece un modo normal adecuado y el bit sticky y prueba después la eliminación de entradas con dos usuarios sin privilegios. El laboratorio [Eliminar y mover archivos](https://labex.io/labs/linux-delete-and-move-files-7777) permite reforzar las operaciones subyacentes de cambio de nombre y eliminación.
+Para practicar, crea un directorio compartido desechable, establece un modo normal adecuado y el bit sticky y prueba después la eliminación de entradas con dos usuarios sin privilegios. El laboratorio [Eliminar y mover archivos](https://labex.io/es/labs/linux-delete-and-move-files-7777) permite reforzar las operaciones subyacentes de cambio de nombre y eliminación.
 
 ## Resumen
 

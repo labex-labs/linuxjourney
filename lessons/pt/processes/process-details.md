@@ -76,7 +76,7 @@ Quando um processo termina, o kernel libera a maioria de seus recursos privados,
 ::option[Seu arquivo executável fica permanentemente bloqueado pelo kernel.]{#process-details-zombie-file-lock explanation="O estado zumbi diz respeito à contabilização do encerramento entre pai e filho, não ao bloqueio permanente do executável."}
 :::
 
-Use o laboratório [Gerenciamento e Monitoramento de Processos Linux](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) para iniciar várias instâncias e comparar seus PIDs e estados. O laboratório [Comando `top` do Linux](https://labex.io/labs/linux-linux-top-command-real-time-system-monitoring-388500) oferece uma visualização dinâmica das métricas de escalonamento e recursos.
+Use o laboratório [Gerenciamento e Monitoramento de Processos Linux](https://labex.io/pt/labs/comptia-manage-and-monitor-linux-processes-590864) para iniciar várias instâncias e comparar seus PIDs e estados. O laboratório [Comando `top` do Linux](https://labex.io/pt/labs/linux-linux-top-command-real-time-system-monitoring-388500) oferece uma visualização dinâmica das métricas de escalonamento e recursos.
 
 ## Resumo
 

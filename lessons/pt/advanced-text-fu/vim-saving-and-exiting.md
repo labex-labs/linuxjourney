@@ -107,7 +107,7 @@ Quando várias janelas ou buffers estão envolvidos, um comando pode fechar apen
 
 Para praticar a gravação e a saída em um arquivo descartável, experimente este laboratório:
 
-1. **[Edição de Arquivos de Texto no Linux com Vim e Nano](https://labex.io/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** — Pratique a criação de arquivos, a edição de texto, o salvamento de arquivos e a navegação tanto com Vim quanto com Nano. Este laboratório consolidará sua compreensão das operações básicas do Vim, inclusive como salvar e sair.
+1. **[Edição de Arquivos de Texto no Linux com Vim e Nano](https://labex.io/pt/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** — Pratique a criação de arquivos, a edição de texto, o salvamento de arquivos e a navegação tanto com Vim quanto com Nano. Este laboratório consolidará sua compreensão das operações básicas do Vim, inclusive como salvar e sair.
 
 ## Resumo
 

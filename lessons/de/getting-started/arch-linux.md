@@ -27,7 +27,7 @@ Anders als Distributionen mit geplanten Hauptversionen folgt Arch einem Rolling-
 
 Arch Linux ist beliebt, weil es Nutzern ein hohes Maß an Kontrolle gibt. Viele entscheiden sich nicht für Arch, weil es die einfachste Linux-Distribution wäre, sondern weil es sie dazu anregt zu verstehen, was installiert ist, wie das System konfiguriert wird und wie die einzelnen Teile zusammenspielen.
 
-Dadurch wird Arch neugierigen Nutzern mit mittlerer oder fortgeschrittener Erfahrung häufig empfohlen, auch wenn es gewöhnlich nicht die erste Distribution ist, die Einsteigern beim Vergleich in [Eine Linux-Distribution auswählen](https://labex.io/lesson/choosing-a-linux-distribution) vorgeschlagen wird.
+Dadurch wird Arch neugierigen Nutzern mit mittlerer oder fortgeschrittener Erfahrung häufig empfohlen, auch wenn es gewöhnlich nicht die erste Distribution ist, die Einsteigern beim Vergleich in [Eine Linux-Distribution auswählen](https://labex.io/de/lesson/choosing-a-linux-distribution) vorgeschlagen wird.
 
 :::single-choice{#match-arch-user} Welcher Nutzer passt am besten zu Arch Linux?
 
@@ -40,7 +40,7 @@ Dadurch wird Arch neugierigen Nutzern mit mittlerer oder fortgeschrittener Erfah
 
 Arch verwendet ein Rolling-Release-Modell, sodass Pakete fortlaufend aktualisiert werden. Damit erhalten Nutzer aktuelle Software, ohne das System für jede Hauptversion neu installieren zu müssen. Die Aktualisierungen erfordern jedoch mehr Aufmerksamkeit als bei konservativen Distributionen mit Einzelveröffentlichungen.
 
-Für Nutzer, die ein dauerhaft aktuelles System möchten, sind Rolling Releases sehr attraktiv. Wer dagegen größtmögliche Vorhersehbarkeit bevorzugt, fühlt sich mit einer Distribution wie [Debian](https://labex.io/lesson/debian) möglicherweise wohler.
+Für Nutzer, die ein dauerhaft aktuelles System möchten, sind Rolling Releases sehr attraktiv. Wer dagegen größtmögliche Vorhersehbarkeit bevorzugt, fühlt sich mit einer Distribution wie [Debian](https://labex.io/de/lesson/debian) möglicherweise wohler.
 
 ## Pacman und Paketverwaltung
 
@@ -83,9 +83,9 @@ Für vollständige Einsteiger eignet sich Arch gewöhnlich besser als späterer 
 
 Um die von Arch Linux erwartete Sicherheit auf der Befehlszeile aufzubauen, empfehlen wir diese LabEx-Kurse:
 
-1. **[Linux-Befehle online üben](https://labex.io/courses/linux-basic-commands-practice-online)** - Festige die Gewohnheiten auf der Befehlszeile, die in einer praxisnahen Linux-Umgebung wichtig sind.
-2. **[Shell für Einsteiger](https://labex.io/courses/shell-for-beginners)** - Werde sicherer im Umgang mit der Shell und den Arbeitsabläufen im Terminal.
-3. **[Grundlagen der Shell-Skripterstellung](https://labex.io/courses/shell-scripting-fundamentals)** - Vertiefe dein Wissen, sobald du mehr Kontrolle über deine Linux-Umgebung möchtest.
+1. **[Linux-Befehle online üben](https://labex.io/de/courses/linux-basic-commands-practice-online)** - Festige die Gewohnheiten auf der Befehlszeile, die in einer praxisnahen Linux-Umgebung wichtig sind.
+2. **[Shell für Einsteiger](https://labex.io/de/courses/shell-for-beginners)** - Werde sicherer im Umgang mit der Shell und den Arbeitsabläufen im Terminal.
+3. **[Grundlagen der Shell-Skripterstellung](https://labex.io/de/courses/shell-scripting-fundamentals)** - Vertiefe dein Wissen, sobald du mehr Kontrolle über deine Linux-Umgebung möchtest.
 
 ## Zusammenfassung
 

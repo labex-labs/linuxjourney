@@ -33,7 +33,7 @@ Das unterscheidet RHEL von Distributionen, bei denen die Gemeinschaft an erster 
 
 RHEL ist eng mit dem breiteren Red-Hat-Ökosystem verbunden. Fedora ist das Gemeinschaftsprojekt, in dem viele neue Technologien zuerst erscheinen, während RHEL das Unternehmensprodukt mit einer konservativeren Veröffentlichungsphilosophie ist. Diese Beziehung erklärt, warum Fedora aktueller und RHEL stärker kontrolliert wirkt.
 
-Wenn du die beiden Wege vergleichen möchtest, sieh dir [Fedora](https://labex.io/lesson/fedora) an. Einen breiteren Überblick über Distributionsfamilien bietet [Eine Linux-Distribution auswählen](https://labex.io/lesson/choosing-a-linux-distribution).
+Wenn du die beiden Wege vergleichen möchtest, sieh dir [Fedora](https://labex.io/de/lesson/fedora) an. Einen breiteren Überblick über Distributionsfamilien bietet [Eine Linux-Distribution auswählen](https://labex.io/de/lesson/choosing-a-linux-distribution).
 
 :::single-choice{#compare-fedora-and-rhel} In welcher Beziehung steht Fedora im Red-Hat-Ökosystem zu RHEL?
 
@@ -83,9 +83,9 @@ Wenn du Linux für den Unternehmenseinsatz lernen möchtest, gehört RHEL zu den
 
 Um nach dieser Einführung in RHEL weiterzulernen, empfehlen wir diese LabEx-Kurse:
 
-1. **[Zertifizierungslabs zur Red Hat System Administration (RH124)](https://labex.io/courses/red-hat-system-administration-rh124-labs)** - Beginne mit praktischen Übungen zur Administration von RHEL.
-2. **[Übungsaufgaben für die RHCSA-Zertifizierungsprüfung](https://labex.io/courses/rhcsa-certification-exam-practice-exercises)** - Festige die praktischen Fähigkeiten, die üblicherweise mit der RHEL-Administration verbunden sind.
-3. **[Paketverwaltung mit RPM und DNF](https://labex.io/courses/rpm-and-dnf-package-management)** - Übe Konzepte der Paketverwaltung mit RPM und DNF.
+1. **[Zertifizierungslabs zur Red Hat System Administration (RH124)](https://labex.io/de/courses/red-hat-system-administration-rh124-labs)** - Beginne mit praktischen Übungen zur Administration von RHEL.
+2. **[Übungsaufgaben für die RHCSA-Zertifizierungsprüfung](https://labex.io/de/courses/rhcsa-certification-exam-practice-exercises)** - Festige die praktischen Fähigkeiten, die üblicherweise mit der RHEL-Administration verbunden sind.
+3. **[Paketverwaltung mit RPM und DNF](https://labex.io/de/courses/rpm-and-dnf-package-management)** - Übe Konzepte der Paketverwaltung mit RPM und DNF.
 
 ## Zusammenfassung
 

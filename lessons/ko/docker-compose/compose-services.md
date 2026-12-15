@@ -67,7 +67,7 @@ $ docker compose start toolbox
 ::option[다른 프로젝트의 컨테이너 목록에서 확인합니다.]{#compose-services-stopped-service-b explanation="toolbox는 이 프로젝트에 속합니다."}
 :::
 
-컨테이너와 Compose를 더 연습하려면 [Docker 명령 실습](https://labex.io/courses/docker-command-labs)을 참고하세요.
+컨테이너와 Compose를 더 연습하려면 [Docker 명령 실습](https://labex.io/ko/courses/docker-command-labs)을 참고하세요.
 
 ## 요약
 

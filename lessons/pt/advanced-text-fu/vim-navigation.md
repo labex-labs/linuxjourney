@@ -105,7 +105,7 @@ O comando `:42`, seguido de Enter, é outra forma de ir à linha 42.
 
 Para praticar a navegação pelo teclado enquanto edita um arquivo descartável, experimente este laboratório:
 
-1. **[Edição de Arquivos de Texto no Linux com Vim e Nano](https://labex.io/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** — Pratique a criação, edição, gravação e navegação de arquivos com Vim e Nano em um ambiente Linux real.
+1. **[Edição de Arquivos de Texto no Linux com Vim e Nano](https://labex.io/pt/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** — Pratique a criação, edição, gravação e navegação de arquivos com Vim e Nano em um ambiente Linux real.
 
 ## Resumo
 

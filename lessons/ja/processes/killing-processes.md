@@ -90,7 +90,7 @@ $ kill -KILL 12445
 ::option[プログラムにアプリケーションレベルの後始末を行う機会がない。]{#killing-processes-kill-no-cleanup .correct explanation="ユーザー空間のハンドラーを呼ばず、カーネルが終了を強制します。"}
 :::
 
-隔離環境で自分が開始したプロセスだけを使ってシグナル選択を練習してください。[Linux プロセスの管理と監視](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) は確認と終了の制御された手順を提供します。
+隔離環境で自分が開始したプロセスだけを使ってシグナル選択を練習してください。[Linux プロセスの管理と監視](https://labex.io/ja/labs/comptia-manage-and-monitor-linux-processes-590864) は確認と終了の制御された手順を提供します。
 
 ## まとめ
 

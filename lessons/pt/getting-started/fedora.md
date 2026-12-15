@@ -40,7 +40,7 @@ Também é conhecido por oferecer uma experiência padrão limpa. O Fedora Works
 
 O Fedora desempenha um papel importante no ecossistema da Red Hat. Novas tecnologias e mudanças geralmente aparecem primeiro no Fedora, e parte desse trabalho influencia posteriormente o Red Hat Enterprise Linux (RHEL). Esse relacionamento ajuda a explicar por que o Fedora parece mais atual, enquanto o RHEL é mais conservador e focado no mercado corporativo.
 
-Se você deseja comparar o Fedora com opções orientadas a empresas, veja [Red Hat Enterprise Linux](https://labex.io/lesson/red-hat-enterprise-linux). Se você ainda está comparando famílias de distribuições, [Escolhendo uma Distribuição Linux](https://labex.io/lesson/choosing-a-linux-distribution) oferece uma visão geral mais ampla.
+Se você deseja comparar o Fedora com opções orientadas a empresas, veja [Red Hat Enterprise Linux](https://labex.io/pt/lesson/red-hat-enterprise-linux). Se você ainda está comparando famílias de distribuições, [Escolhendo uma Distribuição Linux](https://labex.io/pt/lesson/choosing-a-linux-distribution) oferece uma visão geral mais ampla.
 
 :::single-choice{#explain-fedora-upstream-role} O que significa a relação upstream do Fedora com o RHEL?
 
@@ -96,9 +96,9 @@ Para usuários que desejam uma distribuição Linux moderna e não se importam e
 
 Para desenvolver habilidades reais em Linux após aprender sobre o Fedora, recomendamos estes cursos do LabEx:
 
-1. **[Início Rápido com Linux](https://labex.io/courses/quick-start-with-linux)** - Cobre fundamentos de Linux que se aplicam a muitas distribuições.
-2. **[Prática de Comandos Linux Online](https://labex.io/courses/linux-basic-commands-practice-online)** - Fortaleça hábitos de linha de comando importantes no trabalho diário com Linux.
-3. **[Gerenciamento de Pacotes RPM e DNF](https://labex.io/courses/rpm-and-dnf-package-management)** - Pratique conceitos de gerenciamento de pacotes relacionados a RPM e DNF.
+1. **[Início Rápido com Linux](https://labex.io/pt/courses/quick-start-with-linux)** - Cobre fundamentos de Linux que se aplicam a muitas distribuições.
+2. **[Prática de Comandos Linux Online](https://labex.io/pt/courses/linux-basic-commands-practice-online)** - Fortaleça hábitos de linha de comando importantes no trabalho diário com Linux.
+3. **[Gerenciamento de Pacotes RPM e DNF](https://labex.io/pt/courses/rpm-and-dnf-package-management)** - Pratique conceitos de gerenciamento de pacotes relacionados a RPM e DNF.
 
 ## Resumo
 

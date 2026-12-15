@@ -71,7 +71,7 @@ Primeiro, leia os diagnósticos do gerenciador de pacotes, atualize apenas os me
 ::option[Ela impede que o pacote contenha bibliotecas compartilhadas.]{#package-dependencies-no-libraries explanation="Um arquivo de pacote pode conter bibliotecas independentemente da ferramenta usada para instalá-lo."}
 :::
 
-Use [Gerenciar Bibliotecas Compartilhadas no Linux](https://labex.io/labs/comptia-manage-shared-libraries-in-linux-590867) para inspecionar relações em tempo de execução e depois compare-as com os metadados de pacotes em [Gerenciamento de Pacotes com RPM](https://labex.io/labs/rhel-managing-packages-with-rpm-in-linux-590868).
+Use [Gerenciar Bibliotecas Compartilhadas no Linux](https://labex.io/pt/labs/comptia-manage-shared-libraries-in-linux-590867) para inspecionar relações em tempo de execução e depois compare-as com os metadados de pacotes em [Gerenciamento de Pacotes com RPM](https://labex.io/pt/labs/rhel-managing-packages-with-rpm-in-linux-590868).
 
 ## Resumo
 

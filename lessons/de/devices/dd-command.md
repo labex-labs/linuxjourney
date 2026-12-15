@@ -102,7 +102,7 @@ Bewirb Überschreibdurchläufe mit `dd` nicht als garantiert sichere Löschung f
 ::option[Dass der Prozess seinen normalen Beendigungspfad erreicht hat.]{#dd-command-normal-exit explanation="Ein Status null zeigt einen normalen Erfolg auf Befehlsebene an, nicht jedoch die semantische Richtigkeit der ausgewählten Ziele."}
 :::
 
-Übe ausschließlich mit gewöhnlichen Dateien oder entbehrlichen virtuellen Datenträgern, bevor du rohe Hardware berührst. Die Partitions- und Dateisystemkonzepte im Lab [Linux-Partitionen und Dateisysteme verwalten](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845) liefern wichtigen Kontext.
+Übe ausschließlich mit gewöhnlichen Dateien oder entbehrlichen virtuellen Datenträgern, bevor du rohe Hardware berührst. Die Partitions- und Dateisystemkonzepte im Lab [Linux-Partitionen und Dateisysteme verwalten](https://labex.io/de/labs/comptia-manage-linux-partitions-and-filesystems-590845) liefern wichtigen Kontext.
 
 ## Zusammenfassung
 

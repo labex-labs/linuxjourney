@@ -95,7 +95,7 @@ NVMe 장치는 일반적으로 `/dev/sdX`라고 부르지 않으며 NVMe 하위 
 ::option[`/dev/null`을 읽을 때처럼 즉시 파일 끝이 반환됩니다.]{#device-names-zero-eof explanation="`/dev/zero`는 계속 바이트를 생성하지만 `/dev/null`의 읽기는 파일 끝을 반환합니다."}
 :::
 
-파티션 작업을 시도하기 전에 [리눅스 하드웨어 장치 살펴보기](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861)에서 이름, 영구 링크 및 `lsblk` 관계를 비교해 보십시오.
+파티션 작업을 시도하기 전에 [리눅스 하드웨어 장치 살펴보기](https://labex.io/ko/labs/comptia-explore-hardware-devices-in-linux-590861)에서 이름, 영구 링크 및 `lsblk` 관계를 비교해 보십시오.
 
 ## 요약
 

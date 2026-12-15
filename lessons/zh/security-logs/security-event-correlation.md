@@ -75,7 +75,7 @@ t=09:15:18Z source=sudo host=web-02 account=alex session=42 decision=allowed
 ::option[这条特定请求所对应的命令结果。]{#security-event-correlation-completion-result .correct explanation="匹配的结果记录可以说明命令是怎样结束的。"}
 :::
 
-想练习筛选和比较另一组身份验证及 sudo 记录，可以试试 [系统日志分析](https://labex.io/tutorials/linux-system-log-analysis-656124)。
+想练习筛选和比较另一组身份验证及 sudo 记录，可以试试 [系统日志分析](https://labex.io/zh/tutorials/linux-system-log-analysis-656124)。
 
 ## 总结
 

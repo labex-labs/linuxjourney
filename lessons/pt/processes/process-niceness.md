@@ -80,7 +80,7 @@ Esse comando solicita o valor nice `10` para o PID `3245`. Verifique primeiro o 
 ::option[`renice`]{#process-niceness-tool-renice .correct explanation="`renice` atua sobre um PID, grupo de processos ou usuário existente, conforme suas opções."}
 :::
 
-O laboratório [Gerenciamento e Monitoramento de Processos Linux](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) oferece um ambiente controlado para visualizar e alterar valores nice. Compare tarefas limitadas pela CPU em disputa, em vez de esperar uma diferença visível em um sistema ocioso.
+O laboratório [Gerenciamento e Monitoramento de Processos Linux](https://labex.io/pt/labs/comptia-manage-and-monitor-linux-processes-590864) oferece um ambiente controlado para visualizar e alterar valores nice. Compare tarefas limitadas pela CPU em disputa, em vez de esperar uma diferença visível em um sistema ocioso.
 
 ## Resumo
 

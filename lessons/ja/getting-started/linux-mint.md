@@ -25,13 +25,13 @@ Linux Mint は、快適で親しみやすく使いやすい、デスクトップ
 
 ## Linux Mint が人気の理由
 
-デスクトップ体験が分かりやすく、追加設定をあまりせず、親しみやすく安定した Linux を使いたい人に選ばれます。取り組みやすいという評価も、広い [Linux ディストロの選び方](https://labex.io/lesson/choosing-a-linux-distribution) で自然に推奨される理由です。
+デスクトップ体験が分かりやすく、追加設定をあまりせず、親しみやすく安定した Linux を使いたい人に選ばれます。取り組みやすいという評価も、広い [Linux ディストロの選び方](https://labex.io/ja/lesson/choosing-a-linux-distribution) で自然に推奨される理由です。
 
 ## Linux Mint と Ubuntu
 
 主要な Linux Mint エディションは Ubuntu LTS をパッケージの基盤にし、大きなソフトウェアエコシステムと成熟した管理機能を利用します。Linux Mint Debian Edition（LMDE）は Debian を直接基盤とする別のエディションです。どちらも Debian 系の基盤へ Mint 独自のデスクトップ体験を加えます。
 
-系統の関係は [Ubuntu](https://labex.io/lesson/ubuntu) と [Debian](https://labex.io/lesson/debian) を参照してください。
+系統の関係は [Ubuntu](https://labex.io/ja/lesson/ubuntu) と [Debian](https://labex.io/ja/lesson/debian) を参照してください。
 
 :::single-choice{#identify-main-mint-base} 主要な Linux Mint エディションのパッケージ基盤はどれですか？
 
@@ -79,9 +79,9 @@ Linux Mint は主にデスクトップとノート PC 向けです。Cinnamon �
 - [Linux Mint インストールガイド](https://linuxmint-installation-guide.readthedocs.io/en/latest/)
 - [Linux Mint ユーザーガイド](https://linuxmint-user-guide.readthedocs.io/en/latest/)
 
-1. **[Linux クイックスタート](https://labex.io/courses/quick-start-with-linux)** - ガイド付き演習で Linux の基礎を学びます。
-2. **[初心者のための Linux](https://labex.io/courses/linux-for-noobs)** - 初心者向けの Linux コースを実践しながら進めます。
-3. **[Linux 端末の基礎](https://labex.io/courses/linux-terminal-basics)** - 初心者向けの速度で端末操作への自信を付けます。
+1. **[Linux クイックスタート](https://labex.io/ja/courses/quick-start-with-linux)** - ガイド付き演習で Linux の基礎を学びます。
+2. **[初心者のための Linux](https://labex.io/ja/courses/linux-for-noobs)** - 初心者向けの Linux コースを実践しながら進めます。
+3. **[Linux 端末の基礎](https://labex.io/ja/courses/linux-terminal-basics)** - 初心者向けの速度で端末操作への自信を付けます。
 
 ## まとめ
 

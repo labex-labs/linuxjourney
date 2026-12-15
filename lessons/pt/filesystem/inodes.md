@@ -100,7 +100,7 @@ Use ferramentas de diagnóstico específicas do sistema de arquivos apenas em mo
 ::option[Cada proprietário de arquivo escolhe separadamente o layout de cada inode.]{#inodes-owner-layout explanation="A implementação e o formato do sistema de arquivos determinam a estrutura dos metadados."}
 :::
 
-Use o laboratório [Gerenciamento de Arquivos e Diretórios no Linux](https://labex.io/labs/comptia-manage-files-and-directories-in-linux-590835) para comparar números de inodes e contagens de links em arquivos descartáveis.
+Use o laboratório [Gerenciamento de Arquivos e Diretórios no Linux](https://labex.io/pt/labs/comptia-manage-files-and-directories-in-linux-590835) para comparar números de inodes e contagens de links em arquivos descartáveis.
 
 ## Resumo
 

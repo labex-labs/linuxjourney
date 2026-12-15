@@ -102,7 +102,7 @@ No anuncies pasadas de sobrescritura con `dd` como un borrado seguro garantizado
 ::option[Que el proceso alcanzó su vía normal de terminación.]{#dd-command-normal-exit explanation="Un estado cero sí indica éxito al nivel de la orden, aunque no la corrección semántica de los destinos elegidos."}
 :::
 
-Practica únicamente con archivos normales o discos virtuales desechables antes de tocar hardware sin procesar. Los conceptos de particiones y sistemas de archivos de [Gestionar particiones y sistemas de archivos de Linux](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845) proporcionan contexto esencial.
+Practica únicamente con archivos normales o discos virtuales desechables antes de tocar hardware sin procesar. Los conceptos de particiones y sistemas de archivos de [Gestionar particiones y sistemas de archivos de Linux](https://labex.io/es/labs/comptia-manage-linux-partitions-and-filesystems-590845) proporcionan contexto esencial.
 
 ## Resumen
 

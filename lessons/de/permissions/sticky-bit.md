@@ -79,7 +79,7 @@ Sticky gewährt weder Schreib- noch Suchzugriff; es schränkt nur das Entfernen 
 ::option[Nein; gewöhnliche Schreib- und Suchberechtigungen steuern den Zugriff weiterhin.]{#sticky-bit-no-write-grant .correct explanation="Sticky schränkt bestimmte Entfernungs- und Umbenennungsvorgänge ein, fügt aber keine fehlenden gewöhnlichen Berechtigungen hinzu."}
 :::
 
-Erstelle zum Üben ein entbehrliches gemeinsam genutztes Verzeichnis, setze einen passenden gewöhnlichen Modus und das Sticky-Bit und teste anschließend das Entfernen von Einträgen als zwei unprivilegierte Benutzer. Das Lab [Dateien löschen und verschieben](https://labex.io/labs/linux-delete-and-move-files-7777) kann die zugrunde liegenden Umbenennungs- und Löschvorgänge festigen.
+Erstelle zum Üben ein entbehrliches gemeinsam genutztes Verzeichnis, setze einen passenden gewöhnlichen Modus und das Sticky-Bit und teste anschließend das Entfernen von Einträgen als zwei unprivilegierte Benutzer. Das Lab [Dateien löschen und verschieben](https://labex.io/de/labs/linux-delete-and-move-files-7777) kann die zugrunde liegenden Umbenennungs- und Löschvorgänge festigen.
 
 ## Zusammenfassung
 

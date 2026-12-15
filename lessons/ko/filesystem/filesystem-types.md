@@ -83,7 +83,7 @@ $ findmnt -o TARGET,SOURCE,FSTYPE,OPTIONS
 ::option[`cat /proc/filesystems | sort --unique`]{#filesystem-types-rm-proc explanation="이 명령은 적용된 마운트 소스와 옵션이 아니라 커널이 지원하는 파일 시스템 유형을 보고합니다."}
 :::
 
-폐기 가능한 저장 장치에서 [리눅스 파티션과 파일 시스템 관리하기](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845)를 사용해 유형, 마운트 옵션 및 검색 뷰를 비교해 보십시오.
+폐기 가능한 저장 장치에서 [리눅스 파티션과 파일 시스템 관리하기](https://labex.io/ko/labs/comptia-manage-linux-partitions-and-filesystems-590845)를 사용해 유형, 마운트 옵션 및 검색 뷰를 비교해 보십시오.
 
 ## 요약
 

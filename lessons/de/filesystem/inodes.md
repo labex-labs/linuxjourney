@@ -100,7 +100,7 @@ Verwende dateisystemspezifische Diagnosewerkzeuge nur in schreibgeschützten ode
 ::option[Jede Inode-Struktur wird getrennt vom Dateieigentümer ausgewählt.]{#inodes-owner-layout explanation="Dateisystemimplementierung und -format bestimmen die Metadatenstruktur."}
 :::
 
-Nutze das Lab [Dateien und Verzeichnisse unter Linux verwalten](https://labex.io/labs/comptia-manage-files-and-directories-in-linux-590835), um Inode-Nummern und Linkanzahlen an entbehrlichen Dateien zu vergleichen.
+Nutze das Lab [Dateien und Verzeichnisse unter Linux verwalten](https://labex.io/de/labs/comptia-manage-files-and-directories-in-linux-590835), um Inode-Nummern und Linkanzahlen an entbehrlichen Dateien zu vergleichen.
 
 ## Zusammenfassung
 

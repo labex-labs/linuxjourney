@@ -115,7 +115,7 @@ modprobe 可以根据情况移除不再使用的依赖项。当普通引用跟�
 ::option[`modprobe -r MODULE_NAME`]{#kernel-modules-modprobe-remove .correct explanation="移除模式会考虑请求模块周围已建立索引的依赖关系。"}
 :::
 
-可通过[在 Linux 中管理内核模块](https://labex.io/labs/comptia-manage-kernel-modules-in-linux-590865)，练习操作实验指定的安全模块。
+可通过[在 Linux 中管理内核模块](https://labex.io/zh/labs/comptia-manage-kernel-modules-in-linux-590865)，练习操作实验指定的安全模块。
 
 ## 总结
 

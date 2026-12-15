@@ -62,9 +62,9 @@ _Linus Torvalds im Jahr 2018. Foto: [Lf Asia](https://commons.wikimedia.org/wiki
 
 Setze deine **Linux-Reise** mit diesen praktischen Labs fort, um grundlegende Befehle zu üben und Sicherheit in der Befehlszeilenumgebung aufzubauen.
 
-1. **[Erste Schritte mit Linux](https://labex.io/labs/linux-getting-started-with-linux-446315)** – Beginne deine Linux-Reise mit grundlegenden Terminalbefehlen wie `echo`, `date` und einfachen Berechnungen. Ideal für vollständige Einsteiger.
-2. **[Dein erstes Linux-Lab](https://labex.io/labs/linux-your-first-linux-lab-270253)** – Dieses einführende Lab führt dich durch das klassische „Hello, World!“-Programm unter Linux und vermittelt einige grundlegende Befehle.
-3. **[Eine persönliche Terminalbegrüßung erstellen](https://labex.io/labs/linux-create-personalized-terminal-greeting-446322)** – Eine kurze unterhaltsame Aufgabe, in der du mit grundlegenden Linux-Terminalbefehlen eine ansprechende Willkommensnachricht erstellst.
+1. **[Erste Schritte mit Linux](https://labex.io/de/labs/linux-getting-started-with-linux-446315)** – Beginne deine Linux-Reise mit grundlegenden Terminalbefehlen wie `echo`, `date` und einfachen Berechnungen. Ideal für vollständige Einsteiger.
+2. **[Dein erstes Linux-Lab](https://labex.io/de/labs/linux-your-first-linux-lab-270253)** – Dieses einführende Lab führt dich durch das klassische „Hello, World!“-Programm unter Linux und vermittelt einige grundlegende Befehle.
+3. **[Eine persönliche Terminalbegrüßung erstellen](https://labex.io/de/labs/linux-create-personalized-terminal-greeting-446322)** – Eine kurze unterhaltsame Aufgabe, in der du mit grundlegenden Linux-Terminalbefehlen eine ansprechende Willkommensnachricht erstellst.
 
 ## Zusammenfassung
 

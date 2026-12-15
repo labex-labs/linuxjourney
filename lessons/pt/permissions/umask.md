@@ -84,7 +84,7 @@ Para tornar persistente um valor de sua preferência, configure-o no login, shel
 ::option[Seu proprietário perde imediatamente as permissões mascaradas.]{#umask-existing-owner-loss explanation="Alterar o umask de um processo não é uma operação sobre os metadados de arquivos existentes."}
 :::
 
-Para praticar, crie arquivos e diretórios sob diferentes máscaras em um ambiente isolado e compare seus modos com `ls -ld`. O laboratório [Usuários, Grupos e Permissões de Arquivos no Linux](https://labex.io/labs/linux-linux-user-group-and-file-permissions-18002) oferece um ambiente apropriado para permissões.
+Para praticar, crie arquivos e diretórios sob diferentes máscaras em um ambiente isolado e compare seus modos com `ls -ld`. O laboratório [Usuários, Grupos e Permissões de Arquivos no Linux](https://labex.io/pt/labs/linux-linux-user-group-and-file-permissions-18002) oferece um ambiente apropriado para permissões.
 
 ## Resumo
 

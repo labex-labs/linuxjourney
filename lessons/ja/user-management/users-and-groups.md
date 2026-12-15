@@ -99,9 +99,9 @@ $ sudo -l
 
 管理された環境でアカウントとグループの管理を練習するには、次のハンズオンラボを利用できます。
 
-1. **[useradd、usermod、userdel で Linux ユーザーアカウントを管理する](https://labex.io/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** - 新規アカウントの作成と保護から変更、削除まで、ユーザー管理のライフサイクル全体を練習します。
-2. **[groupadd、usermod、groupdel で Linux グループを管理する](https://labex.io/labs/comptia-manage-linux-groups-with-groupadd-usermod-and-groupdel-590836)** - 新規グループの作成、ユーザー所属の変更、グループの削除など、グループ管理の主要なコマンドラインユーティリティーを実践します。
-3. **[Linux でユーザーアカウントと sudo 権限を設定する](https://labex.io/labs/comptia-configure-user-accounts-and-sudo-privileges-in-linux-590856)** - 管理権限の付与を含め、Linux システムのセキュリティを高めるユーザーアカウントと `sudo` 権限の重要な管理方法を学びます。
+1. **[useradd、usermod、userdel で Linux ユーザーアカウントを管理する](https://labex.io/ja/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** - 新規アカウントの作成と保護から変更、削除まで、ユーザー管理のライフサイクル全体を練習します。
+2. **[groupadd、usermod、groupdel で Linux グループを管理する](https://labex.io/ja/labs/comptia-manage-linux-groups-with-groupadd-usermod-and-groupdel-590836)** - 新規グループの作成、ユーザー所属の変更、グループの削除など、グループ管理の主要なコマンドラインユーティリティーを実践します。
+3. **[Linux でユーザーアカウントと sudo 権限を設定する](https://labex.io/ja/labs/comptia-configure-user-accounts-and-sudo-privileges-in-linux-590856)** - 管理権限の付与を含め、Linux システムのセキュリティを高めるユーザーアカウントと `sudo` 権限の重要な管理方法を学びます。
 
 ## まとめ
 

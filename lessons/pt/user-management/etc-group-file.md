@@ -113,9 +113,9 @@ Se o reparo manual do banco de dados local for inevitável, use `vigr` para o bl
 
 Para praticar o gerenciamento de grupos locais em um ambiente controlado, experimente estes laboratórios práticos:
 
-1. **[Gerenciamento de Contas de Usuário Linux com useradd, usermod e userdel](https://labex.io/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** — Pratique todo o ciclo de administração de usuários, desde a criação e proteção de novas contas até sua modificação e exclusão.
-2. **[Gerenciamento de Grupos Linux com groupadd, usermod e groupdel](https://labex.io/labs/comptia-manage-linux-groups-with-groupadd-usermod-and-groupdel-590836)** — Adquira experiência prática com os principais utilitários de linha de comando para administração de grupos, incluindo `groupadd`, `usermod` e `groupdel`.
-3. **[Adição de Novo Usuário e Grupo](https://labex.io/labs/linux-add-new-user-and-group-17987)** — Simule a inclusão de novos membros de uma equipe em um servidor, criando contas de usuário, configurando grupos personalizados e gerenciando associações.
+1. **[Gerenciamento de Contas de Usuário Linux com useradd, usermod e userdel](https://labex.io/pt/labs/comptia-manage-linux-user-accounts-with-useradd-usermod-and-userdel-590837)** — Pratique todo o ciclo de administração de usuários, desde a criação e proteção de novas contas até sua modificação e exclusão.
+2. **[Gerenciamento de Grupos Linux com groupadd, usermod e groupdel](https://labex.io/pt/labs/comptia-manage-linux-groups-with-groupadd-usermod-and-groupdel-590836)** — Adquira experiência prática com os principais utilitários de linha de comando para administração de grupos, incluindo `groupadd`, `usermod` e `groupdel`.
+3. **[Adição de Novo Usuário e Grupo](https://labex.io/pt/labs/linux-add-new-user-and-group-17987)** — Simule a inclusão de novos membros de uma equipe em um servidor, criando contas de usuário, configurando grupos personalizados e gerenciando associações.
 
 ## Resumo
 

@@ -60,7 +60,7 @@ jobs:
 ::option[needs を設定して、二番目のジョブがビルドを待つようにします。]{#ci-jobs-steps-runners-separate-jobs-b explanation="needs は実行順を決めます。ビルドしたファイルはランナー間で別に転送する必要があります。"}
 :::
 
-GitHub リポジトリでワークフローを書いて実行するには、[初めての GitHub Actions](https://labex.io/courses/github-actions-for-beginners)をお試しください。この実習コースでは GitHub アカウントが必要です。
+GitHub リポジトリでワークフローを書いて実行するには、[初めての GitHub Actions](https://labex.io/ja/courses/github-actions-for-beginners)をお試しください。この実習コースでは GitHub アカウントが必要です。
 
 ## まとめ
 

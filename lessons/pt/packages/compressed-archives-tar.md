@@ -110,7 +110,7 @@ As implementações de tar podem trabalhar com compactadores como bzip2 e xz, no
 ::option[Sim; o tar criptografa cada membro antes de o gzip recebê-lo.]{#tar-gzip-tar-encrypt explanation="O tar arquiva os membros, mas não criptografa automaticamente seu conteúdo."}
 :::
 
-Pratique com arquivos descartáveis em [Empacotamento e Compactação de Arquivos](https://labex.io/labs/linux-file-packaging-and-compression-385413) e depois aplique a inspeção e a preparação em [Criar e Restaurar um Backup com tar](https://labex.io/labs/comptia-create-and-restore-a-backup-with-tar-in-linux-590843).
+Pratique com arquivos descartáveis em [Empacotamento e Compactação de Arquivos](https://labex.io/pt/labs/linux-file-packaging-and-compression-385413) e depois aplique a inspeção e a preparação em [Criar e Restaurar um Backup com tar](https://labex.io/pt/labs/comptia-create-and-restore-a-backup-with-tar-in-linux-590843).
 
 ## Resumo
 

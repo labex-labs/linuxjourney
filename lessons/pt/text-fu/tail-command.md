@@ -107,9 +107,9 @@ Quando nenhum arquivo é indicado, `tail` lê stdin e pode selecionar o final da
 
 Para praticar a visualização e o acompanhamento do final dos arquivos, experimente estes laboratórios:
 
-1. **[Comando tail do Linux: Exibição do Final de Arquivos](https://labex.io/labs/linux-linux-tail-command-file-end-display-214303)** — Aprenda a usar `tail` para visualizar e monitorar o final de arquivos de texto, inclusive com `-f` para atualizações em tempo real.
-2. **[Visualização de Arquivos de Log e Configuração no Linux](https://labex.io/labs/linux-viewing-log-and-configuration-files-in-linux-387914)** — Pratique o uso de `tail`, junto com `cat` e `more`, para visualizar e percorrer logs e arquivos de configuração.
-3. **[Detecção Rápida de Ameaças](https://labex.io/labs/linux-rapid-threat-detection-387930)** — Use `tail` para extrair e analisar rapidamente entradas recentes de logs em um cenário de segurança.
+1. **[Comando tail do Linux: Exibição do Final de Arquivos](https://labex.io/pt/labs/linux-linux-tail-command-file-end-display-214303)** — Aprenda a usar `tail` para visualizar e monitorar o final de arquivos de texto, inclusive com `-f` para atualizações em tempo real.
+2. **[Visualização de Arquivos de Log e Configuração no Linux](https://labex.io/pt/labs/linux-viewing-log-and-configuration-files-in-linux-387914)** — Pratique o uso de `tail`, junto com `cat` e `more`, para visualizar e percorrer logs e arquivos de configuração.
+3. **[Detecção Rápida de Ameaças](https://labex.io/pt/labs/linux-rapid-threat-detection-387930)** — Use `tail` para extrair e analisar rapidamente entradas recentes de logs em um cenário de segurança.
 
 ## Resumo
 

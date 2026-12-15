@@ -105,7 +105,7 @@ Los cambios recursivos requieren especial cuidado. Previsualiza el árbol de des
 ::option[Modifica únicamente la propiedad de grupo del archivo.]{#modifying-permissions-777-group explanation="`chmod` cambia bits de modo; la propiedad de grupo se cambia con una herramienta como `chgrp` o `chown`."}
 :::
 
-Para practicar en un entorno aislado, usa el laboratorio [Usuarios, grupos y permisos de archivos en Linux](https://labex.io/labs/linux-linux-user-group-and-file-permissions-18002) y consulta cada modo antes y después de cambiarlo.
+Para practicar en un entorno aislado, usa el laboratorio [Usuarios, grupos y permisos de archivos en Linux](https://labex.io/es/labs/linux-linux-user-group-and-file-permissions-18002) y consulta cada modo antes y después de cambiarlo.
 
 ## Resumen
 

@@ -74,7 +74,7 @@ $ command > /dev/null
 ::option[Linux 会把每次设备写入都转换成只读列表。]{#dev-directory-write-listing explanation="写入语义由驱动程序决定；内核不会普遍将写入转换成列表。"}
 :::
 
-可通过[在 Linux 中探索硬件设备](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861)，在受控环境中进行只读检查。
+可通过[在 Linux 中探索硬件设备](https://labex.io/zh/labs/comptia-explore-hardware-devices-in-linux-590861)，在受控环境中进行只读检查。
 
 ## 总结
 

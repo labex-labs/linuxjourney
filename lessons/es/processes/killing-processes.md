@@ -90,7 +90,7 @@ Otras señales solo tienen significado según el contrato del programa receptor.
 ::option[No ofrece al programa ninguna oportunidad de limpieza en el nivel de aplicación.]{#killing-processes-kill-no-cleanup .correct explanation="El kernel impone la terminación sin invocar un manejador de señales del espacio de usuario."}
 :::
 
-Practica la selección de señales únicamente con procesos que hayas iniciado en un entorno aislado. El laboratorio [Gestionar y supervisar procesos de Linux](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) ofrece un flujo controlado de inspección y terminación.
+Practica la selección de señales únicamente con procesos que hayas iniciado en un entorno aislado. El laboratorio [Gestionar y supervisar procesos de Linux](https://labex.io/es/labs/comptia-manage-and-monitor-linux-processes-590864) ofrece un flujo controlado de inspección y terminación.
 
 ## Resumen
 

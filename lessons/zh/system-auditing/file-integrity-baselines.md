@@ -56,7 +56,7 @@ File                      Property  Previous  Current
 ::option[调查 site.conf 中原因不明的改动。]{#file-integrity-baselines-update-timing-c .correct explanation="确认当前状态之后，才能接受新的基线。"}
 :::
 
-想在练习环境中创建并比较完整性基线，可以试试 [文件完整性监测](https://labex.io/tutorials/linux-file-integrity-monitoring-fim-656122)。
+想在练习环境中创建并比较完整性基线，可以试试 [文件完整性监测](https://labex.io/zh/tutorials/linux-file-integrity-monitoring-fim-656122)。
 
 ## 总结
 

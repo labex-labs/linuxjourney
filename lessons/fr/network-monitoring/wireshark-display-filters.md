@@ -59,7 +59,7 @@ Un résultat vide signifie que le filtre n’a trouvé aucun paquet correspondan
 ::option[Ce filtre n’a affiché aucun paquet DNS dans cette capture.]{#wireshark-display-filters-empty-capture-view-c .correct explanation="Le constat reste limité aux données examinées."}
 :::
 
-Pour examiner une autre capture dans un environnement accessible depuis le navigateur, essayez l’exercice sur les filtres d’affichage dans [Wireshark pour débutants](https://labex.io/courses/quick-start-with-wireshark).
+Pour examiner une autre capture dans un environnement accessible depuis le navigateur, essayez l’exercice sur les filtres d’affichage dans [Wireshark pour débutants](https://labex.io/fr/courses/quick-start-with-wireshark).
 
 ## Résumé
 

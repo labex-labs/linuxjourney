@@ -18,7 +18,7 @@ Das bedeutet nicht, dass jeder eine solche Distribution benötigt. Viele Sicherh
 
 ## Benötigst du eine sicherheitsorientierte Distribution?
 
-Wenn du Linux zum ersten Mal lernst, ist eine Sicherheitsdistribution nicht immer der beste Ausgangspunkt. In vielen Fällen eignet sich eine einsteigerfreundliche Distribution wie [Ubuntu](https://labex.io/lesson/ubuntu) oder eine stabile Distribution wie [Debian](https://labex.io/lesson/debian) besser als erster Schritt. Später kannst du jederzeit Werkzeuge hinzufügen oder in eine spezialisiertere Umgebung wechseln, sobald du die Grundlagen beherrschst.
+Wenn du Linux zum ersten Mal lernst, ist eine Sicherheitsdistribution nicht immer der beste Ausgangspunkt. In vielen Fällen eignet sich eine einsteigerfreundliche Distribution wie [Ubuntu](https://labex.io/de/lesson/ubuntu) oder eine stabile Distribution wie [Debian](https://labex.io/de/lesson/debian) besser als erster Schritt. Später kannst du jederzeit Werkzeuge hinzufügen oder in eine spezialisiertere Umgebung wechseln, sobald du die Grundlagen beherrschst.
 
 Sicherheitsdistributionen sind am sinnvollsten, wenn du bereits weißt, warum du sie benötigst. Vielleicht möchtest du etwa einen sofort einsatzbereiten Werkzeugsatz für Penetrationstests, ein datenschutzorientiertes Live-System oder eine große Sammlung offensiver Sicherheitswerkzeuge, ohne die Umgebung selbst zusammenstellen zu müssen.
 
@@ -93,7 +93,7 @@ Damit ist Tails eine wichtige sicherheitsorientierte Linux-Distribution, allerdi
 
 Wenn du die bekannteste Distribution für Penetrationstests möchtest, beginne mit **Kali Linux**. Wenn du eine Sicherheitsdistribution mit stärkerem Schwerpunkt auf Datenschutz und schlankem Betrieb suchst, sieh dir **Parrot OS** an. Wenn du bereits sicher mit Arch umgehen kannst und eine riesige Paketquelle mit Sicherheitswerkzeugen möchtest, ist **BlackArch** die fortgeschrittene Option. Wenn dir Anonymität und das Vermeiden von Spuren am wichtigsten sind, wähle **Tails**.
 
-Für die meisten Lernenden ist es nicht der beste Weg, alle Sicherheitsdistributionen auf einmal zu installieren. Wähle eine, die zu deinem tatsächlichen Ziel passt, und baue dann praktische Fähigkeiten rund um sie auf. Wenn du noch allgemeine Linux-Optionen vergleichst, bietet [Eine Linux-Distribution auswählen](https://labex.io/lesson/choosing-a-linux-distribution) einen breiteren Überblick.
+Für die meisten Lernenden ist es nicht der beste Weg, alle Sicherheitsdistributionen auf einmal zu installieren. Wähle eine, die zu deinem tatsächlichen Ziel passt, und baue dann praktische Fähigkeiten rund um sie auf. Wenn du noch allgemeine Linux-Optionen vergleichst, bietet [Eine Linux-Distribution auswählen](https://labex.io/de/lesson/choosing-a-linux-distribution) einen breiteren Überblick.
 
 ## Weiterführende Literatur
 
@@ -105,9 +105,9 @@ Für die meisten Lernenden ist es nicht der beste Weg, alle Sicherheitsdistribut
 
 Um nach dem Vergleich sicherheitsorientierter Linux-Distributionen weiterzulernen, empfehlen wir diese LabEx-Kurse:
 
-1. **[Kali Linux für Einsteiger](https://labex.io/courses/kali-linux-for-beginners)** - Beginne mit einer geführten Einführung in Kali Linux und seine typischen Einsatzgebiete.
-2. **[Penetrationstests für Einsteiger](https://labex.io/courses/penetration-testing-for-beginners)** - Schaffe eine praktische Grundlage in den Konzepten offensiver Sicherheit.
-3. **[Nmap für Einsteiger](https://labex.io/courses/nmap-for-beginners)** - Lerne eines der verbreitetsten Werkzeuge in sicherheitsorientierten Linux-Umgebungen kennen.
+1. **[Kali Linux für Einsteiger](https://labex.io/de/courses/kali-linux-for-beginners)** - Beginne mit einer geführten Einführung in Kali Linux und seine typischen Einsatzgebiete.
+2. **[Penetrationstests für Einsteiger](https://labex.io/de/courses/penetration-testing-for-beginners)** - Schaffe eine praktische Grundlage in den Konzepten offensiver Sicherheit.
+3. **[Nmap für Einsteiger](https://labex.io/de/courses/nmap-for-beginners)** - Lerne eines der verbreitetsten Werkzeuge in sicherheitsorientierten Linux-Umgebungen kennen.
 
 ## Zusammenfassung
 

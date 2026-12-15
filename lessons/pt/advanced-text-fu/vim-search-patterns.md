@@ -100,7 +100,7 @@ Quando o destaque das pesquisas está ativo, `:nohlsearch` limpa os destaques vi
 
 Para praticar a navegação e a pesquisa do Vim em um arquivo controlado, experimente este laboratório:
 
-1. **[Edição de Arquivos de Texto no Linux com Vim e Nano](https://labex.io/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** — Pratique a criação, edição, gravação, navegação e pesquisa de arquivos com Vim e Nano.
+1. **[Edição de Arquivos de Texto no Linux com Vim e Nano](https://labex.io/pt/labs/comptia-edit-text-files-in-linux-with-vim-and-nano-591076)** — Pratique a criação, edição, gravação, navegação e pesquisa de arquivos com Vim e Nano.
 
 ## Resumo
 

@@ -88,7 +88,7 @@ Realiza un cambio limitado en la fuente, ejecuta la orden de regeneración docum
 ::option[Porque una regeneración posterior puede sobrescribir el cambio manual.]{#bootloader-regeneration-overwrites .correct explanation="Los ajustes persistentes suelen corresponder a las fuentes de configuración y al flujo de generación de la distribución."}
 :::
 
-Utiliza [Personalizar el menú de arranque de GRUB2](https://labex.io/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859) únicamente en su entorno de laboratorio con capacidad de recuperación.
+Utiliza [Personalizar el menú de arranque de GRUB2](https://labex.io/es/labs/comptia-customize-the-grub2-boot-menu-in-linux-590859) únicamente en su entorno de laboratorio con capacidad de recuperación.
 
 ## Resumen
 

@@ -53,7 +53,7 @@ production   site@digest-A Public website
 ::option[部署后换一个浏览器测试。]{#deployment-staging-correct-target-b explanation="在执行变更之前就应该纠正目标。"}
 :::
 
-想动手尝试 CI/CD 示例，可以参阅 [持续部署到预发布环境](https://labex.io/tutorials/cd-deployment-to-staging-636593)。
+想动手尝试 CI/CD 示例，可以参阅 [持续部署到预发布环境](https://labex.io/zh/tutorials/cd-deployment-to-staging-636593)。
 
 ## 总结
 

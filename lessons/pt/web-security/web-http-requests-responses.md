@@ -68,7 +68,7 @@ Uma resposta `404` informa que o servidor não encontrou o recurso solicitado ou
 ::option[Você precisa consultar /welcome para saber o resultado.]{#web-http-requests-responses-health-scope-c .correct explanation="Os caminhos podem se comportar de maneiras diferentes."}
 :::
 
-Para praticar a verificação de cabeçalhos de resposta e de conectividade, faça [Como testar a conexão com um servidor usando curl no Linux](https://labex.io/tutorials/linux-how-to-test-server-connectivity-with-curl-in-linux-415082).
+Para praticar a verificação de cabeçalhos de resposta e de conectividade, faça [Como testar a conexão com um servidor usando curl no Linux](https://labex.io/pt/tutorials/linux-how-to-test-server-connectivity-with-curl-in-linux-415082).
 
 ## Resumo
 

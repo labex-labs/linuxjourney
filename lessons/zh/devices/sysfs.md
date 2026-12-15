@@ -85,7 +85,7 @@ $ cat /sys/class/block/sda/size
 ::option[写入可能调用实时内核或驱动程序控制。]{#sysfs-live-control .correct explanation="可写属性是活动接口，可能立即改变设备行为。"}
 :::
 
-可通过[在 Linux 中探索硬件设备](https://labex.io/labs/comptia-explore-hardware-devices-in-linux-590861)，以只读方式浏览 sysfs，并将其与设备节点关联。
+可通过[在 Linux 中探索硬件设备](https://labex.io/zh/labs/comptia-explore-hardware-devices-in-linux-590861)，以只读方式浏览 sysfs，并将其与设备节点关联。
 
 ## 总结
 

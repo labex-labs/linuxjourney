@@ -40,7 +40,7 @@ Ubuntu は Linux を日常利用しやすくすることを目指します。洗
 
 Ubuntu は Debian ベースで、パッケージ管理モデルとソフトウェアのパッケージ化方式の多くを引き継ぎます。Ubuntu で `apt` を学ぶと、ほかの Debian ベースシステムの理解にも役立ちます。
 
-ただし、Ubuntu は単なる「デスクトップ付き Debian」ではありません。独自のリリース日程、既定値、サポートモデル、エコシステムがあります。比較には [Linux ディストリビューションの選び方](https://labex.io/lesson/choosing-a-linux-distribution) と [Debian](https://labex.io/lesson/debian) を参照してください。
+ただし、Ubuntu は単なる「デスクトップ付き Debian」ではありません。独自のリリース日程、既定値、サポートモデル、エコシステムがあります。比較には [Linux ディストリビューションの選び方](https://labex.io/ja/lesson/choosing-a-linux-distribution) と [Debian](https://labex.io/ja/lesson/debian) を参照してください。
 
 ## Ubuntu のリリース
 
@@ -83,9 +83,9 @@ Debian ベースの Ubuntu は `.deb` パッケージ形式と `apt` パッケ�
 - [Ubuntu のリリースサイクル](https://ubuntu.com/releaseendoflife)
 - [Ubuntu リリースの文書](https://ubuntu.com/project/docs/release-team/ubuntu-releases/)
 
-1. **[Linux クイックスタート](https://labex.io/courses/quick-start-with-linux)** - Linux とコマンドライン技能の実用的な基礎を築きます。
-2. **[初心者のための Linux](https://labex.io/courses/linux-for-noobs)** - 初心者向けの順序で Linux の基本を学びます。
-3. **[ジュニアシステム管理者になる](https://labex.io/courses/become-a-junior-system-administrator)** - 基本に慣れた後、実用的な Linux 管理技能へ進みます。
+1. **[Linux クイックスタート](https://labex.io/ja/courses/quick-start-with-linux)** - Linux とコマンドライン技能の実用的な基礎を築きます。
+2. **[初心者のための Linux](https://labex.io/ja/courses/linux-for-noobs)** - 初心者向けの順序で Linux の基本を学びます。
+3. **[ジュニアシステム管理者になる](https://labex.io/ja/courses/become-a-junior-system-administrator)** - 基本に慣れた後、実用的な Linux 管理技能へ進みます。
 
 ## まとめ
 

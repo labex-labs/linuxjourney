@@ -91,7 +91,7 @@ APT는 서명된 저장소 릴리스 메타데이터를 검증한 다음, 내려
 ::option[모든 네이티브 패키지를 소스 아카이브로 변환하기 때문입니다.]{#package-repositories-convert-source explanation="저장소를 추가하면 사용 가능한 패키지 소스가 바뀔 뿐, 기존 패키지의 기본 형식은 바뀌지 않습니다."}
 :::
 
-[리눅스에서 소프트웨어 설치하기](https://labex.io/labs/linux-software-installation-on-linux-18005)에서 저장소를 이용한 설치를 연습하거나, [YUM으로 패키지 조회 및 업데이트하기](https://labex.io/labs/rhel-query-and-update-packages-with-yum-in-linux-590869)에서 레드햇 계열 작업 흐름과 비교해 보십시오. 정확한 APT 구문은 로컬 `sources.list(5)` 설명서를 참고하십시오.
+[리눅스에서 소프트웨어 설치하기](https://labex.io/ko/labs/linux-software-installation-on-linux-18005)에서 저장소를 이용한 설치를 연습하거나, [YUM으로 패키지 조회 및 업데이트하기](https://labex.io/ko/labs/rhel-query-and-update-packages-with-yum-in-linux-590869)에서 레드햇 계열 작업 흐름과 비교해 보십시오. 정확한 APT 구문은 로컬 `sources.list(5)` 설명서를 참고하십시오.
 
 ## 요약
 

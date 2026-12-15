@@ -79,7 +79,7 @@ Chaque exécution réussie de `docker run` crée un conteneur. Si vous réutilis
 ::option[La commande démarre un autre conteneur nommé demo.]{#docker-run-command-second-new .correct explanation="Docker crée un nouveau conteneur à partir de l’image et lui attribue le nom demo."}
 :::
 
-Pour vous entraîner à démarrer un conteneur et à lire sa sortie, essayez [Votre premier atelier Docker](https://labex.io/labs/docker-your-first-docker-lab-92719).
+Pour vous entraîner à démarrer un conteneur et à lire sa sortie, essayez [Votre premier atelier Docker](https://labex.io/fr/labs/docker-your-first-docker-lab-92719).
 
 ## Résumé
 

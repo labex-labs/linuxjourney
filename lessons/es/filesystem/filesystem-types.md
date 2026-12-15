@@ -83,7 +83,7 @@ Otras vistas son `df -T` para contabilizar el espacio montado, `lsblk -f` para d
 ::option[`cat /proc/filesystems | sort --unique`]{#filesystem-types-rm-proc explanation="Esta orden comunica tipos compatibles con el kernel, no las fuentes y opciones de montaje efectivas."}
 :::
 
-Utiliza [Gestionar particiones y sistemas de archivos de Linux](https://labex.io/labs/comptia-manage-linux-partitions-and-filesystems-590845) sobre almacenamiento desechable para comparar tipos, opciones de montaje y vistas de descubrimiento.
+Utiliza [Gestionar particiones y sistemas de archivos de Linux](https://labex.io/es/labs/comptia-manage-linux-partitions-and-filesystems-590845) sobre almacenamiento desechable para comparar tipos, opciones de montaje y vistas de descubrimiento.
 
 ## Resumen
 

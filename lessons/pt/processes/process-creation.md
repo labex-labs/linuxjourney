@@ -75,7 +75,7 @@ Quando um pai termina antes de seu filho, o filho é reparentalizado para um sub
 ::option[Ele é o primeiro processo de seu namespace de PIDs e possui responsabilidades semelhantes às de um init.]{#process-creation-pid-one-init .correct explanation="O PID 1 sustenta a supervisão e a coleta de processos do espaço do usuário dentro de um namespace de PIDs."}
 :::
 
-O laboratório [Gerenciamento e Monitoramento de Processos Linux](https://labex.io/labs/comptia-manage-and-monitor-linux-processes-590864) permite observar os IDs de pais e filhos durante a execução de comandos em primeiro e segundo plano.
+O laboratório [Gerenciamento e Monitoramento de Processos Linux](https://labex.io/pt/labs/comptia-manage-and-monitor-linux-processes-590864) permite observar os IDs de pais e filhos durante a execução de comandos em primeiro e segundo plano.
 
 ## Resumo
 
