@@ -140,12 +140,8 @@ jobs:
           fi
 
           cd ../labex-cli
-          SYNC_COMMAND=(python ../linuxjourney/.github/scripts/sync-lessons.py)
-          SYNC_COMMAND+=("${COURSE_ARGS[@]}" "${LESSON_ARGS[@]}")
-          if (( ${#LESSON_ARGS[@]} > 0 )); then
-            SYNC_COMMAND+=(--all-langs)
-          fi
-          "${SYNC_COMMAND[@]}"
+          python ../linuxjourney/.github/scripts/sync-lessons.py \
+            "${COURSE_ARGS[@]}" "${LESSON_ARGS[@]}"
 
       - name: Notify completion
         run: |
